@@ -1,0 +1,28 @@
+# Python & uv
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Secrets & local config
+.env
+
+# Large media & generated run artifacts
+workspace/input_movies/*
+!workspace/input_movies/.gitkeep
+workspace/voice_studio/*
+!workspace/voice_studio/.gitkeep
+workspace/bgm/*
+!workspace/bgm/.gitkeep
+workspace/runs/*
+!workspace/runs/.gitkeep
+
+# Optional local mem0 / vector stores
+.qdrant/
+*.db
+*.sqlite3
+

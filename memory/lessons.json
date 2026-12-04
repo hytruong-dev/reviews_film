@@ -1,0 +1,280 @@
+[
+  {
+    "lesson_id": "seed-001",
+    "created_at": "2026-12-03T00:00:00Z",
+    "stage": "script",
+    "severity": "error",
+    "mistake": "Kể lể cốt truyện thuần túy từ đầu đến cuối khiến video giống tóm tắt phim và dễ bị đánh dấu tái sử dụng nội dung.",
+    "rule_to_follow": "Mỗi phân đoạn kể diễn biến phải kèm ít nhất 1-2 câu bình luận, đặt câu hỏi hoặc phân tích tâm lý nhân vật theo tinh thần Fair Use.",
+    "tags": [
+      "fair-use",
+      "editorial",
+      "commentary"
+    ],
+    "source_run_id": "seed",
+    "times_applied": 9
+  },
+  {
+    "lesson_id": "seed-002",
+    "created_at": "2026-12-03T00:00:00Z",
+    "stage": "script",
+    "severity": "warning",
+    "mistake": "Mở đầu 30 giây đầu dài dòng chào hỏi hoặc đọc tên diễn viên/đạo diễn quá lâu khiến khán giả thoát video sớm.",
+    "rule_to_follow": "Đoạn hook đầu tiên phải đi thẳng vào nghịch lý, cú twist hoặc câu hỏi gây tò mò nhất của phim trong vòng 20-30 giây đầu.",
+    "tags": [
+      "hook",
+      "retention",
+      "youtube"
+    ],
+    "source_run_id": "seed",
+    "times_applied": 9
+  },
+  {
+    "lesson_id": "seed-003",
+    "created_at": "2026-12-03T00:00:00Z",
+    "stage": "edit",
+    "severity": "error",
+    "mistake": "Để một đoạn clip gốc chạy liên tục quá 4 giây hoặc giữ âm thanh nhạc nền gốc của phim gây dính bản quyền Content ID.",
+    "rule_to_follow": "Mọi đoạn clip gốc bắt buộc cắt <= 4.0 giây liên tục, tắt âm thanh gốc mặc định, phóng nhẹ khung hình (1.06x) và tăng nhẹ tốc độ (1.03x).",
+    "tags": [
+      "copyright",
+      "content-id",
+      "editing"
+    ],
+    "source_run_id": "seed",
+    "times_applied": 9
+  },
+  {
+    "lesson_id": "seed-004",
+    "created_at": "2026-12-03T00:00:00Z",
+    "stage": "script",
+    "severity": "error",
+    "mistake": "Sử dụng từ ngữ nhạy cảm trực diện (bạo lực cực đoan, chất cấm, tự hại) khiến video bị YouTube gắn nhãn vàng tiền.",
+    "rule_to_follow": "Tránh hoàn toàn các từ trong danh sách monetization_taboo_words; diễn đạt giảm nhẹ hoặc ẩn dụ khi mô tả cảnh nhạy cảm.",
+    "tags": [
+      "monetization",
+      "policy",
+      "script"
+    ],
+    "source_run_id": "seed",
+    "times_applied": 9
+  },
+  {
+    "lesson_id": "seed-005",
+    "created_at": "2026-12-03T00:00:00Z",
+    "stage": "qa",
+    "severity": "warning",
+    "mistake": "Lời bình đang nói về cảnh hành động/hội thoại nhưng hình ảnh minh họa lại chiếu nhầm cảnh tĩnh hoặc sai nhân vật.",
+    "rule_to_follow": "Mọi segment kịch bản phải gán đúng target_scene_ids tương ứng với nội dung mô tả trong scene_map.json.",
+    "tags": [
+      "visual-sync",
+      "qa",
+      "editorial"
+    ],
+    "source_run_id": "seed",
+    "times_applied": 9
+  },
+  {
+    "lesson_id": "les-94a06ea5",
+    "created_at": "2026-12-03T09:15:13Z",
+    "stage": "edit",
+    "severity": "error",
+    "mistake": "[QA:av_duration_sync] Độ lệch thời lượng hình/tiếng: 0.70s (ngưỡng <= 0.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'av_duration_sync': Độ lệch thời lượng hình/tiếng: 0.70s (ngưỡng <= 0.50s).",
+    "tags": [
+      "technical",
+      "av_duration_sync",
+      "qa-auto"
+    ],
+    "source_run_id": "y_sep_la_y_troi_ep03",
+    "times_applied": 7
+  },
+  {
+    "lesson_id": "les-8a75431a",
+    "created_at": "2026-12-03T09:15:13Z",
+    "stage": "edit",
+    "severity": "warning",
+    "mistake": "[QA:freeze_frames] Phát hiện khung hình bị đứng 1.97s (ngưỡng 1.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'freeze_frames': Phát hiện khung hình bị đứng 1.97s (ngưỡng 1.50s).",
+    "tags": [
+      "technical",
+      "freeze_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "y_sep_la_y_troi_ep03",
+    "times_applied": 7
+  },
+  {
+    "lesson_id": "les-e64973d4",
+    "created_at": "2026-12-03T09:28:44Z",
+    "stage": "script",
+    "severity": "warning",
+    "mistake": "Video review quá ngắn (4.4 phút cho tập 57 phút), cần chi tiết tỉ mỉ đạt hơn 1/3 thời lượng gốc (~20 phút)",
+    "rule_to_follow": "Khắc phục triệt để vấn đề đã ghi nhận: Video review quá ngắn (4.4 phút cho tập 57 phút), cần chi tiết tỉ mỉ đạt hơn 1/3 thời lượng gốc (~20 phút)",
+    "tags": [
+      "human_review",
+      "feedback"
+    ],
+    "source_run_id": "y_sep_la_y_troi_ep03",
+    "times_applied": 7
+  },
+  {
+    "lesson_id": "les-bb27a244",
+    "created_at": "2026-12-03T09:28:44Z",
+    "stage": "script",
+    "severity": "warning",
+    "mistake": "Voice và hình ảnh bị lệch nhịp do đảo vòng lặp cảnh và trượt thời gian tích lũy giữa các đoạn",
+    "rule_to_follow": "Khắc phục triệt để vấn đề đã ghi nhận: Voice và hình ảnh bị lệch nhịp do đảo vòng lặp cảnh và trượt thời gian tích lũy giữa các đoạn",
+    "tags": [
+      "human_review",
+      "feedback"
+    ],
+    "source_run_id": "y_sep_la_y_troi_ep03",
+    "times_applied": 6
+  },
+  {
+    "lesson_id": "les-75ecd7ee",
+    "created_at": "2026-12-03T09:28:46Z",
+    "stage": "edit",
+    "severity": "error",
+    "mistake": "Đảo vòng lặp cảnh ping-pong và ghép tách biệt video/audio làm hình ảnh lệch nhịp so với giọng đọc.",
+    "rule_to_follow": "Bắt buộc cắt sub-clip tăng dần đơn điệu theo thứ tự thời gian và khóa đồng bộ thời lượng hình–tiếng theo từng phân đoạn (sai số tích lũy <= 1 khung hình).",
+    "tags": [],
+    "source_run_id": "manual",
+    "times_applied": 7
+  },
+  {
+    "lesson_id": "les-960620bb",
+    "created_at": "2026-12-03T10:02:15Z",
+    "stage": "edit",
+    "severity": "error",
+    "mistake": "[QA:black_frames] Phát hiện đoạn khung hình đen dài 0.57s (ngưỡng 0.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'black_frames': Phát hiện đoạn khung hình đen dài 0.57s (ngưỡng 0.50s).",
+    "tags": [
+      "technical",
+      "black_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "y_sep_la_y_troi_ep03_full",
+    "times_applied": 6
+  },
+  {
+    "lesson_id": "les-77e08167",
+    "created_at": "2026-12-03T18:11:39Z",
+    "stage": "edit",
+    "severity": "error",
+    "mistake": "[QA:black_frames] Phát hiện đoạn khung hình đen dài 1.37s (ngưỡng 0.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'black_frames': Phát hiện đoạn khung hình đen dài 1.37s (ngưỡng 0.50s).",
+    "tags": [
+      "technical",
+      "black_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "y_sep_la_y_troi_ep03_full",
+    "times_applied": 4
+  },
+  {
+    "lesson_id": "les-588b64ca",
+    "created_at": "2026-12-03T18:11:39Z",
+    "stage": "edit",
+    "severity": "warning",
+    "mistake": "[QA:freeze_frames] Phát hiện khung hình bị đứng 2.33s (ngưỡng 1.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'freeze_frames': Phát hiện khung hình bị đứng 2.33s (ngưỡng 1.50s).",
+    "tags": [
+      "technical",
+      "freeze_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "y_sep_la_y_troi_ep03_full",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-34ac785c",
+    "created_at": "2026-12-03T18:27:51Z",
+    "stage": "edit",
+    "severity": "warning",
+    "mistake": "[QA:freeze_frames] Phát hiện khung hình bị đứng 2.17s (ngưỡng 1.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'freeze_frames': Phát hiện khung hình bị đứng 2.17s (ngưỡng 1.50s).",
+    "tags": [
+      "technical",
+      "freeze_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "y_sep_la_y_troi_ep03_full",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-9d10d8f2",
+    "created_at": "2026-12-04T03:39:17Z",
+    "stage": "edit",
+    "severity": "error",
+    "mistake": "Các sub-clip trong cùng phân cảnh hoặc giữa 2 phân cảnh liền kề dùng chung scene bị chồng lấn nguồn, gây lặp đi lặp lại cùng một đoạn hình.",
+    "rule_to_follow": "Luôn phân bổ sub-clip tuyến tính và theo dõi các khoảng source_start_sec..source_end_sec đã dùng trên toàn video để không bao giờ cắt trùng hoặc tua lùi lặp cảnh.",
+    "tags": [],
+    "source_run_id": "manual",
+    "times_applied": 1
+  },
+  {
+    "lesson_id": "les-a28aa746",
+    "created_at": "2026-12-04T03:47:55Z",
+    "stage": "edit",
+    "severity": "error",
+    "mistake": "[QA:black_frames] Phát hiện đoạn khung hình đen dài 0.53s (ngưỡng 0.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'black_frames': Phát hiện đoạn khung hình đen dài 0.53s (ngưỡng 0.50s).",
+    "tags": [
+      "technical",
+      "black_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "y_sep_la_y_troi_ep03_full",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-3bd00d19",
+    "created_at": "2026-12-04T03:47:55Z",
+    "stage": "edit",
+    "severity": "warning",
+    "mistake": "[QA:freeze_frames] Phát hiện khung hình bị đứng 2.00s (ngưỡng 1.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'freeze_frames': Phát hiện khung hình bị đứng 2.00s (ngưỡng 1.50s).",
+    "tags": [
+      "technical",
+      "freeze_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "y_sep_la_y_troi_ep03_full",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-d4b137f0",
+    "created_at": "2026-12-04T08:02:42Z",
+    "stage": "script",
+    "severity": "warning",
+    "mistake": "Hook mở đầu dài dòng (20-30s) làm tốn thời gian vào phim.",
+    "rule_to_follow": "Viết hook cực ngắn gọn 8-12 giây (tối đa 14s), đắt giá và không spoil kết cục.",
+    "tags": [],
+    "source_run_id": "manual",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-c27f81d3",
+    "created_at": "2026-12-04T08:02:44Z",
+    "stage": "edit",
+    "severity": "warning",
+    "mistake": "Đốt phụ đề dưới và chèn thanh đen top/bottom che khung hình khi người dùng không yêu cầu.",
+    "rule_to_follow": "Mặc định xuất video full khung 1920x1080 không thanh đen top/bottom và không phụ đề (--no-subtitles), trừ khi người dùng yêu cầu khác.",
+    "tags": [],
+    "source_run_id": "manual",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-80f461cb",
+    "created_at": "2026-12-04T08:02:46Z",
+    "stage": "edit",
+    "severity": "error",
+    "mistake": "Giọng TTS mặc định đọc chậm còn khoảng lặng thừa, thiếu nhịp dồn dập cuốn hút và tuyệt đối không clone giọng sinh trắc của người khác.",
+    "rule_to_follow": "Mặc định dùng giọng nữ VieNeu-TTS ('Trúc Ly') chế độ fast-review (tempo 1.15, cắt khoảng lặng, nén -14.7 LUFS ~335-345 WPM); không bao giờ clone giọng từ video bên thứ ba.",
+    "tags": [],
+    "source_run_id": "manual",
+    "times_applied": 0
+  }
+]

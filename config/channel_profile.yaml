@@ -1,0 +1,42 @@
+channel_name: "Góc Review Phim"
+language: "vi"
+persona: "Người kể chuyện điện ảnh thông minh, hài hước vừa phải, phân tích sâu sắc tâm lý nhân vật và cài cắm góc nhìn cá nhân."
+target_review_minutes_min: 18
+target_review_minutes_max: 28
+hook_duration_seconds_min: 7
+hook_duration_seconds_max: 14
+words_per_minute_vi: 335
+
+narrative_structure:
+  - section: "hook"
+    goal: "Mở đầu cực ngắn 8-12 giây đi thẳng vào tình huống nghẹt thở hoặc nghịch lý đắt giá nhất phim (không spoil kết cục)."
+  - section: "intro"
+    goal: "Giới thiệu tên phim, thể loại, bối cảnh chính và lý do bộ phim đáng xem hoặc gây tranh cãi."
+  - section: "act1"
+    goal: "Thiết lập thế giới nhân vật, biến cố khởi đầu và bình luận động cơ nhân vật."
+  - section: "act2"
+    goal: "Chuỗi cao trào, nút thắt tâm lý, phân tích chi tiết ẩn dụ hoặc logic kịch bản."
+  - section: "act3"
+    goal: "Cao trào cuối, giải quyết xung đột (giữ tinh tế và đưa góc nhìn cá nhân)."
+  - section: "ending"
+    goal: "Tổng kết bài học, điểm mạnh/điểm yếu và chấm điểm khách quan trên thang 10."
+  - section: "outro"
+    goal: "Kêu gọi khán giả bình luận quan điểm cá nhân và gợi ý video tiếp theo."
+
+monetization_taboo_words:
+  - "tự tử"
+  - "chặt đầu"
+  - "hiếp dâm"
+  - "ma túy"
+  - "máu me bê bết"
+  - "giết người hàng loạt"
+
+style_rules:
+  - "Luôn xen kẽ bình luận, nhận xét cá nhân vào giữa các đoạn kể cốt truyện (tối thiểu 35% nội dung là phân tích/nhận định, không tóm tắt thuần túy)."
+  - "Nội dung review chi tiết, tỉ mỉ, đầy đủ mạch truyện (> 1/3 thời lượng phim gốc) để người chưa xem vẫn hiểu trọn vẹn."
+  - "Hook mở đầu ngắn gọn, chất lượng cao (8-12 giây), vào thẳng điểm hút."
+  - "Mặc định dùng giọng nữ VieNeu-TTS ('Trúc Ly') nhịp nhanh gọn ~335-345 WPM, không khoảng lặng chết, -14.5 LUFS."
+  - "Mặc định xuất video full khung 1920x1080 không thanh che top/bottom và không đốt phụ đề (--no-subtitles), trừ khi người dùng yêu cầu khác."
+  - "Câu văn ngắn gọn, dễ đọc thành tiếng cho Voice Studio, tránh câu ghép quá 30 từ."
+  - "Mỗi phân đoạn phải gắn với các scene_id có thật trong scene_map.json."
+

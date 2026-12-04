@@ -1,0 +1,112 @@
+{
+  "version": "v2",
+  "created_at": "2026-12-04T03:47:58Z",
+  "optimization_mode": "rule_distillation",
+  "total_lessons_incorporated": 17,
+  "total_feedback_entries": 1,
+  "active_rules": [
+    {
+      "id": "seed-001",
+      "stage": "script",
+      "severity": "error",
+      "rule": "Mỗi phân đoạn kể diễn biến phải kèm ít nhất 1-2 câu bình luận, đặt câu hỏi hoặc phân tích tâm lý nhân vật theo tinh thần Fair Use."
+    },
+    {
+      "id": "seed-002",
+      "stage": "script",
+      "severity": "warning",
+      "rule": "Đoạn hook đầu tiên phải đi thẳng vào nghịch lý, cú twist hoặc câu hỏi gây tò mò nhất của phim trong vòng 20-30 giây đầu."
+    },
+    {
+      "id": "seed-003",
+      "stage": "edit",
+      "severity": "error",
+      "rule": "Mọi đoạn clip gốc bắt buộc cắt <= 4.0 giây liên tục, tắt âm thanh gốc mặc định, phóng nhẹ khung hình (1.06x) và tăng nhẹ tốc độ (1.03x)."
+    },
+    {
+      "id": "seed-004",
+      "stage": "script",
+      "severity": "error",
+      "rule": "Tránh hoàn toàn các từ trong danh sách monetization_taboo_words; diễn đạt giảm nhẹ hoặc ẩn dụ khi mô tả cảnh nhạy cảm."
+    },
+    {
+      "id": "seed-005",
+      "stage": "qa",
+      "severity": "warning",
+      "rule": "Mọi segment kịch bản phải gán đúng target_scene_ids tương ứng với nội dung mô tả trong scene_map.json."
+    },
+    {
+      "id": "les-94a06ea5",
+      "stage": "edit",
+      "severity": "error",
+      "rule": "Kiểm tra và khắc phục lỗi 'av_duration_sync': Độ lệch thời lượng hình/tiếng: 0.70s (ngưỡng <= 0.50s)."
+    },
+    {
+      "id": "les-8a75431a",
+      "stage": "edit",
+      "severity": "warning",
+      "rule": "Kiểm tra và khắc phục lỗi 'freeze_frames': Phát hiện khung hình bị đứng 1.97s (ngưỡng 1.50s)."
+    },
+    {
+      "id": "les-e64973d4",
+      "stage": "script",
+      "severity": "warning",
+      "rule": "Khắc phục triệt để vấn đề đã ghi nhận: Video review quá ngắn (4.4 phút cho tập 57 phút), cần chi tiết tỉ mỉ đạt hơn 1/3 thời lượng gốc (~20 phút)"
+    },
+    {
+      "id": "les-bb27a244",
+      "stage": "script",
+      "severity": "warning",
+      "rule": "Khắc phục triệt để vấn đề đã ghi nhận: Voice và hình ảnh bị lệch nhịp do đảo vòng lặp cảnh và trượt thời gian tích lũy giữa các đoạn"
+    },
+    {
+      "id": "les-75ecd7ee",
+      "stage": "edit",
+      "severity": "error",
+      "rule": "Bắt buộc cắt sub-clip tăng dần đơn điệu theo thứ tự thời gian và khóa đồng bộ thời lượng hình–tiếng theo từng phân đoạn (sai số tích lũy <= 1 khung hình)."
+    },
+    {
+      "id": "les-960620bb",
+      "stage": "edit",
+      "severity": "error",
+      "rule": "Kiểm tra và khắc phục lỗi 'black_frames': Phát hiện đoạn khung hình đen dài 0.57s (ngưỡng 0.50s)."
+    },
+    {
+      "id": "les-77e08167",
+      "stage": "edit",
+      "severity": "error",
+      "rule": "Kiểm tra và khắc phục lỗi 'black_frames': Phát hiện đoạn khung hình đen dài 1.37s (ngưỡng 0.50s)."
+    },
+    {
+      "id": "les-588b64ca",
+      "stage": "edit",
+      "severity": "warning",
+      "rule": "Kiểm tra và khắc phục lỗi 'freeze_frames': Phát hiện khung hình bị đứng 2.33s (ngưỡng 1.50s)."
+    },
+    {
+      "id": "les-34ac785c",
+      "stage": "edit",
+      "severity": "warning",
+      "rule": "Kiểm tra và khắc phục lỗi 'freeze_frames': Phát hiện khung hình bị đứng 2.17s (ngưỡng 1.50s)."
+    },
+    {
+      "id": "les-9d10d8f2",
+      "stage": "edit",
+      "severity": "error",
+      "rule": "Luôn phân bổ sub-clip tuyến tính và theo dõi các khoảng source_start_sec..source_end_sec đã dùng trên toàn video để không bao giờ cắt trùng hoặc tua lùi lặp cảnh."
+    },
+    {
+      "id": "les-a28aa746",
+      "stage": "edit",
+      "severity": "error",
+      "rule": "Kiểm tra và khắc phục lỗi 'black_frames': Phát hiện đoạn khung hình đen dài 0.53s (ngưỡng 0.50s)."
+    },
+    {
+      "id": "les-3bd00d19",
+      "stage": "edit",
+      "severity": "warning",
+      "rule": "Kiểm tra và khắc phục lỗi 'freeze_frames': Phát hiện khung hình bị đứng 2.00s (ngưỡng 1.50s)."
+    }
+  ],
+  "dspy_demos": []
+}
