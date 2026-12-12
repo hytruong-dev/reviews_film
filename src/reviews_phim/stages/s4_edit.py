@@ -101,6 +101,79 @@ def build_copyright_safe_edit_plan(
             candidate_scenes = [fallback_pool[seg_idx % len(fallback_pool)]]
 
         effective_max_target = max(0.5, max_clip / max(1.0, policy.speed_factor))
+
+        # Path 1: Beat-locked visual_cues (sub-second phrase-to-shot synchronization)
+        if seg.visual_cues:
+            raw_cue_durs = [max(0.25, c.end_offset_sec - c.start_offset_sec) for c in seg.visual_cues]
+            raw_sum = max(0.1, sum(raw_cue_durs))
+            scale_t = target_total / raw_sum
+            for c_idx, cue in enumerate(seg.visual_cues):
+                cue_target_dur = raw_cue_durs[c_idx] * scale_t
+                k_sub = max(1, math.ceil(cue_target_dur / effective_max_target))
+                sub_dur = cue_target_dur / k_sub
+                if k_sub > 1 and sub_dur < min_clip and cue_target_dur >= min_clip:
+                    k_sub = max(1, int(cue_target_dur // min_clip))
+                    if cue_target_dur / k_sub > effective_max_target:
+                        k_sub = math.ceil(cue_target_dur / effective_max_target)
+                    sub_dur = cue_target_dur / k_sub
+
+                src_needed = min(max_clip, sub_dur * policy.speed_factor)
+                c_s = float(cue.source_start_sec)
+                c_e = max(c_s + 0.3, float(cue.source_end_sec))
+                free_blocks = _free_intervals(c_s, c_e, used_intervals, min_len=min(0.25, src_needed))
+                caps = [int((be - bs) // src_needed) for bs, be in free_blocks]
+
+                cue_ranges: list[tuple[float, float]] = []
+                if sum(caps) >= k_sub:
+                    counts = _allocate_counts_across_capacities(caps, k_sub)
+                    for (bs, be), k in zip(free_blocks, counts):
+                        if k <= 0:
+                            continue
+                        surplus = max(0.0, (be - bs) - k * src_needed)
+                        if k == 1:
+                            offset = min(0.15, surplus * 0.1) if surplus < src_needed * 1.1 else surplus * 0.35
+                            s_t = bs + offset
+                            cue_ranges.append((s_t, min(be, s_t + src_needed)))
+                        else:
+                            gap = surplus / (k + 1)
+                            for j in range(k):
+                                s_t = bs + (j + 1) * gap + j * src_needed
+                                cue_ranges.append((s_t, min(be, s_t + src_needed)))
+                else:
+                    # Keep strictly inside the cue's intended source shot without spilling to unrelated scenes
+                    avail = max(0.3, c_e - c_s)
+                    if avail >= k_sub * 0.35:
+                        each_src = min(src_needed, avail / k_sub)
+                        for j in range(k_sub):
+                            s_t = c_s + j * each_src
+                            e_t = min(c_e, s_t + min(src_needed, max(0.25, each_src)))
+                            cue_ranges.append((s_t, e_t))
+                    else:
+                        cue_ranges.append((c_s, min(c_e, c_s + src_needed)))
+                        while len(cue_ranges) < k_sub:
+                            cue_ranges.append((c_s, min(c_e, c_s + src_needed)))
+
+                for src_start, src_end in cue_ranges:
+                    s_round = round(src_start, 3)
+                    e_round = round(src_end, 3)
+                    if e_round - s_round < 0.25:
+                        e_round = round(s_round + max(0.25, src_end - src_start), 3)
+                    used_intervals.append((s_round, e_round))
+                    clip_idx += 1
+                    clips.append(
+                        EditClip(
+                            clip_index=clip_idx,
+                            segment_id=seg.segment_id,
+                            source_start_sec=s_round,
+                            source_end_sec=e_round,
+                            target_duration_sec=round(sub_dur, 3),
+                            zoom_factor=policy.zoom_factor,
+                            speed_factor=policy.speed_factor,
+                            subtitle_text=seg.narration_text,
+                        )
+                    )
+            continue
+
         num_subclips = max(1, math.ceil(target_total / effective_max_target))
         sub_dur = target_total / num_subclips
         if num_subclips > 1 and sub_dur < min_clip and target_total >= min_clip:

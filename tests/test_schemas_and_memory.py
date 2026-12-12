@@ -5,7 +5,7 @@ from __future__ import annotations
 from pathlib import Path
 
 from reviews_phim.config import AppSettings, CopyrightPolicy, load_channel_profile, load_copyright_policy
-from reviews_phim.schemas import QACheckItem, QAReport, ReviewScript, SceneItem, SceneMap, ScriptSegment
+from reviews_phim.schemas import QACheckItem, QAReport, ReviewScript, SceneItem, SceneMap, ScriptSegment, VisualCue
 from reviews_phim.stages.s2_script import (
     CriticDecision,
     ScriptGraphState,
@@ -184,6 +184,55 @@ def test_copyright_safe_edit_plan_never_repeats_or_overlaps_clips() -> None:
             f"Clips {c1.clip_index} and {c2.clip_index} overlap: "
             f"[{c1.source_start_sec}-{c1.source_end_sec}] vs [{c2.source_start_sec}-{c2.source_end_sec}]"
         )
+
+
+def test_visual_cues_lock_exact_phrase_to_source_window() -> None:
+    policy = CopyrightPolicy(max_continuous_clip_seconds=4.0, min_clip_seconds=1.5, speed_factor=1.03)
+    scene_map = SceneMap(
+        movie_title="Test Movie",
+        movie_path="movie.mp4",
+        duration_sec=90.0,
+        fps=30.0,
+        width=1920,
+        height=1080,
+        scenes=[
+            SceneItem(scene_id="scene_001", start_sec=0.0, end_sec=30.0, duration_sec=30.0),
+            SceneItem(scene_id="scene_002", start_sec=30.0, end_sec=60.0, duration_sec=30.0),
+            SceneItem(scene_id="scene_003", start_sec=60.0, end_sec=90.0, duration_sec=30.0),
+        ],
+    )
+    script = ReviewScript(
+        movie_title="Test Movie",
+        segments=[
+            ScriptSegment(
+                segment_id="001",
+                section="act2",
+                narration_text="Câu 1 cảnh xanh tối. Câu 2 hồi tưởng bánh kem. Câu 3 đuổi ra ngoài.",
+                estimated_duration_sec=12.0,
+                actual_audio_duration_sec=12.0,
+                target_scene_ids=["scene_001", "scene_002", "scene_003"],
+                visual_cues=[
+                    VisualCue(start_offset_sec=0.0, end_offset_sec=4.0, source_start_sec=62.0, source_end_sec=70.0, note="Phòng xanh tối"),
+                    VisualCue(start_offset_sec=4.0, end_offset_sec=8.0, source_start_sec=35.0, source_end_sec=45.0, note="Bánh kem hồi tưởng"),
+                    VisualCue(start_offset_sec=8.0, end_offset_sec=12.0, source_start_sec=12.0, source_end_sec=20.0, note="Đuổi ra ngoài"),
+                ],
+            )
+        ],
+    )
+    plan = build_copyright_safe_edit_plan(script, scene_map, policy, Path("out.mp4"))
+    assert len(plan.clips) >= 3
+    # Verify exact beat order: first cue clips are 62..70s, second 35..45s, third 12..20s
+    t = 0.0
+    for c in plan.clips:
+        mid_t = t + c.target_duration_sec / 2.0
+        if mid_t < 4.0:
+            assert 62.0 <= c.source_start_sec and c.source_end_sec <= 70.0
+        elif mid_t < 8.0:
+            assert 35.0 <= c.source_start_sec and c.source_end_sec <= 45.0
+        else:
+            assert 12.0 <= c.source_start_sec and c.source_end_sec <= 20.0
+        t += c.target_duration_sec
+    assert abs(t - 12.0) < 0.05
 
 
 def test_langgraph_reflection_loops_on_failure() -> None:

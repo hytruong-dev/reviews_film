@@ -12,7 +12,7 @@
       "commentary"
     ],
     "source_run_id": "seed",
-    "times_applied": 9
+    "times_applied": 12
   },
   {
     "lesson_id": "seed-002",
@@ -27,7 +27,7 @@
       "youtube"
     ],
     "source_run_id": "seed",
-    "times_applied": 9
+    "times_applied": 12
   },
   {
     "lesson_id": "seed-003",
@@ -42,7 +42,7 @@
       "editing"
     ],
     "source_run_id": "seed",
-    "times_applied": 9
+    "times_applied": 12
   },
   {
     "lesson_id": "seed-004",
@@ -57,7 +57,7 @@
       "script"
     ],
     "source_run_id": "seed",
-    "times_applied": 9
+    "times_applied": 12
   },
   {
     "lesson_id": "seed-005",
@@ -72,7 +72,7 @@
       "editorial"
     ],
     "source_run_id": "seed",
-    "times_applied": 9
+    "times_applied": 10
   },
   {
     "lesson_id": "les-94a06ea5",
@@ -87,7 +87,7 @@
       "qa-auto"
     ],
     "source_run_id": "y_sep_la_y_troi_ep03",
-    "times_applied": 7
+    "times_applied": 10
   },
   {
     "lesson_id": "les-8a75431a",
@@ -141,7 +141,7 @@
     "rule_to_follow": "Bắt buộc cắt sub-clip tăng dần đơn điệu theo thứ tự thời gian và khóa đồng bộ thời lượng hình–tiếng theo từng phân đoạn (sai số tích lũy <= 1 khung hình).",
     "tags": [],
     "source_run_id": "manual",
-    "times_applied": 7
+    "times_applied": 10
   },
   {
     "lesson_id": "les-960620bb",
@@ -156,7 +156,7 @@
       "qa-auto"
     ],
     "source_run_id": "y_sep_la_y_troi_ep03_full",
-    "times_applied": 6
+    "times_applied": 9
   },
   {
     "lesson_id": "les-77e08167",
@@ -171,7 +171,7 @@
       "qa-auto"
     ],
     "source_run_id": "y_sep_la_y_troi_ep03_full",
-    "times_applied": 4
+    "times_applied": 7
   },
   {
     "lesson_id": "les-588b64ca",
@@ -212,7 +212,7 @@
     "rule_to_follow": "Luôn phân bổ sub-clip tuyến tính và theo dõi các khoảng source_start_sec..source_end_sec đã dùng trên toàn video để không bao giờ cắt trùng hoặc tua lùi lặp cảnh.",
     "tags": [],
     "source_run_id": "manual",
-    "times_applied": 1
+    "times_applied": 4
   },
   {
     "lesson_id": "les-a28aa746",
@@ -227,7 +227,7 @@
       "qa-auto"
     ],
     "source_run_id": "y_sep_la_y_troi_ep03_full",
-    "times_applied": 0
+    "times_applied": 3
   },
   {
     "lesson_id": "les-3bd00d19",
@@ -275,6 +275,32 @@
     "rule_to_follow": "Mặc định dùng giọng nữ VieNeu-TTS ('Trúc Ly') chế độ fast-review (tempo 1.15, cắt khoảng lặng, nén -14.7 LUFS ~335-345 WPM); không bao giờ clone giọng từ video bên thứ ba.",
     "tags": [],
     "source_run_id": "manual",
+    "times_applied": 3
+  },
+  {
+    "lesson_id": "les-45025cea",
+    "created_at": "2026-12-11T18:33:24Z",
+    "stage": "edit",
+    "severity": "warning",
+    "mistake": "[QA:freeze_frames] Phát hiện khung hình bị đứng 2.07s (ngưỡng 1.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'freeze_frames': Phát hiện khung hình bị đứng 2.07s (ngưỡng 1.50s).",
+    "tags": [
+      "technical",
+      "freeze_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "y_sep_la_y_troi_ep03_full",
     "times_applied": 0
+  },
+  {
+    "lesson_id": "les-7cff89b9",
+    "created_at": "2026-12-11T18:33:25Z",
+    "stage": "qa",
+    "severity": "error",
+    "mistake": "Chỉ kiểm tra độ lệch tổng cuối video mà không kiểm tra khớp nhịp từng câu thoại/phân đoạn và chỉ xem 20 khung ảnh mẫu dễ bỏ sót lệch hình–tiếng giữa phim (như phút thứ 6).",
+    "rule_to_follow": "Bắt buộc khóa visual_cues theo từng cụm câu cho các đoạn nhiều nhịp và chạy đủ per_segment_av_sync, visual_beat_alignment, audio_continuity cùng bộ qa_audit_sheets toàn bộ phân đoạn.",
+    "tags": [],
+    "source_run_id": "manual",
+    "times_applied": 2
   }
 ]

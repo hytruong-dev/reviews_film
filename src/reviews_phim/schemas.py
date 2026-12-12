@@ -43,12 +43,23 @@ class SceneMap(BaseModel):
 SectionType = Literal["hook", "intro", "act1", "act2", "act3", "ending", "outro"]
 
 
+class VisualCue(BaseModel):
+    """Exact beat-level audio-to-source alignment inside a narration segment."""
+
+    start_offset_sec: float = Field(ge=0.0)
+    end_offset_sec: float = Field(gt=0.0)
+    source_start_sec: float = Field(ge=0.0)
+    source_end_sec: float = Field(gt=0.0)
+    note: str = ""
+
+
 class ScriptSegment(BaseModel):
     segment_id: str
     section: SectionType
     narration_text: str
     estimated_duration_sec: float
     target_scene_ids: list[str] = Field(default_factory=list)
+    visual_cues: list[VisualCue] = Field(default_factory=list)
     visual_notes: str = ""
     emotion_tone: str = "engaging"
     voice_file: str | None = None
@@ -110,6 +121,7 @@ class QAReport(BaseModel):
     ai_visual_sync_feedback: str = ""
     recommended_fixes: list[str] = Field(default_factory=list)
     qa_storyboard_path: str = ""
+    qa_audit_sheet_paths: list[str] = Field(default_factory=list)
 
 
 LessonStage = Literal["analyze", "script", "edit", "qa", "youtube"]

@@ -14,7 +14,7 @@ from pydantic import BaseModel, Field
 
 from reviews_phim.config import AppSettings, CopyrightPolicy, load_copyright_policy
 from reviews_phim.media_utils import create_analysis_proxy, probe_media
-from reviews_phim.schemas import EditPlan, QACheckItem, QAReport, ReviewScript
+from reviews_phim.schemas import EditPlan, QACheckItem, QAReport, ReviewScript, SceneMap
 from reviews_phim.stages.s1_analyze import _fmt_mmss, _load_label_font
 from reviews_phim.stages.s6_learn import LessonStore, ingest_qa_failures
 
@@ -187,6 +187,198 @@ def _check_copyright_guardrails(edit_plan: EditPlan, policy: CopyrightPolicy) ->
     return checks
 
 
+def _check_audio_dead_silence(video_path: Path, total_dur: float, max_silence_sec: float = 1.6) -> QACheckItem:
+    stderr = _run_ffmpeg_stderr(
+        [
+            "ffmpeg",
+            "-i",
+            str(video_path),
+            "-af",
+            f"silencedetect=n=-38dB:d={max_silence_sec:.2f}",
+            "-vn",
+            "-f",
+            "null",
+            "-",
+        ]
+    )
+    internal_gaps: list[tuple[float, float]] = []
+    for m in re.finditer(r"silence_end:\s*([0-9.]+)\s*\|\s*silence_duration:\s*([0-9.]+)", stderr):
+        end_t = float(m.group(1))
+        dur = float(m.group(2))
+        start_t = end_t - dur
+        if start_t >= 0.5 and end_t <= max(1.0, total_dur - 1.0):
+            internal_gaps.append((start_t, dur))
+    worst = max(internal_gaps, key=lambda x: x[1], default=None)
+    passed = worst is None
+    return QACheckItem(
+        name="audio_continuity",
+        category="technical",
+        passed=passed,
+        severity="info" if passed else "warning",
+        timestamp_sec=worst[0] if worst else None,
+        details=(
+            f"Giọng đọc liên mạch, không có khoảng lặng chết > {max_silence_sec:.1f}s."
+            if passed
+            else f"Phát hiện {len(internal_gaps)} khoảng lặng dài bất thường (lâu nhất {worst[1]:.2f}s @ {_fmt_mmss(worst[0])})."
+        ),
+    )
+
+
+def _check_per_segment_av_sync(
+    run_dir: Path,
+    script: ReviewScript | None,
+    edit_plan: EditPlan | None,
+    max_drift_sec: float = 0.15,
+) -> QACheckItem:
+    if not script or not script.segments or not edit_plan or not edit_plan.clips:
+        return QACheckItem(
+            name="per_segment_av_sync",
+            category="technical",
+            passed=True,
+            severity="info",
+            details="Bỏ qua kiểm tra lệch từng phân đoạn vì thiếu edit_plan/synced_script.",
+        )
+
+    clips_by_seg: dict[str, list] = {}
+    for c in edit_plan.clips:
+        clips_by_seg.setdefault(c.segment_id, []).append(c)
+
+    plan_drift_issues: list[str] = []
+    audio_cursor = 0.0
+    plan_cursor = 0.0
+    locked_cursor = 0.0
+    max_observed_drift = 0.0
+    tmp_dir = run_dir / "tmp_render"
+    has_locked = tmp_dir.exists() and (tmp_dir / f"seg_{script.segments[0].segment_id}_locked.mp4").exists()
+
+    for seg in script.segments:
+        adur = float(seg.actual_audio_duration_sec or seg.estimated_duration_sec or 0.0)
+        seg_clips = clips_by_seg.get(seg.segment_id, [])
+        pdur = sum(c.target_duration_sec for c in seg_clips)
+        audio_cursor += adur
+        plan_cursor += pdur
+        drift_plan = abs(plan_cursor - audio_cursor)
+        max_observed_drift = max(max_observed_drift, drift_plan)
+        if drift_plan > max_drift_sec or abs(pdur - adur) > max_drift_sec:
+            plan_drift_issues.append(f"seg {seg.segment_id} @ {_fmt_mmss(audio_cursor)} (lệch {drift_plan:.2f}s)")
+        if has_locked:
+            locked_p = tmp_dir / f"seg_{seg.segment_id}_locked.mp4"
+            if locked_p.exists():
+                locked_cursor += probe_media(locked_p).duration_sec
+                drift_locked = abs(locked_cursor - audio_cursor)
+                max_observed_drift = max(max_observed_drift, drift_locked)
+                if drift_locked > max_drift_sec:
+                    plan_drift_issues.append(f"locked seg {seg.segment_id} @ {_fmt_mmss(audio_cursor)} (lệch {drift_locked:.2f}s)")
+
+    passed = len(plan_drift_issues) == 0
+    return QACheckItem(
+        name="per_segment_av_sync",
+        category="technical",
+        passed=passed,
+        severity="info" if passed else "error",
+        details=(
+            f"Đồng bộ từng phân đoạn {len(script.segments)}/{len(script.segments)} khớp chuẩn (lệch tối đa {max_observed_drift:.3f}s <= {max_drift_sec:.2f}s)."
+            if passed
+            else f"Phát hiện {len(plan_drift_issues)} phân đoạn lệch nhịp âm-hình: {', '.join(plan_drift_issues[:4])}."
+        ),
+    )
+
+
+def _check_visual_beat_alignment(
+    script: ReviewScript | None,
+    edit_plan: EditPlan | None,
+    scene_map: SceneMap | None,
+) -> QACheckItem:
+    if not script or not script.segments or not edit_plan or not edit_plan.clips:
+        return QACheckItem(
+            name="visual_beat_alignment",
+            category="editorial",
+            passed=True,
+            severity="info",
+            details="Bỏ qua kiểm tra khớp nhịp cảnh vì thiếu dữ liệu kịch bản/edit_plan.",
+        )
+
+    avoid_ranges: list[tuple[str, float, float]] = []
+    if scene_map:
+        for sc in scene_map.scenes:
+            if sc.copyright_risk_note.startswith("AVOID"):
+                avoid_ranges.append((sc.scene_id, sc.start_sec, sc.end_sec))
+
+    clips_by_seg: dict[str, list] = {}
+    for c in edit_plan.clips:
+        clips_by_seg.setdefault(c.segment_id, []).append(c)
+
+    hard_errors: list[str] = []
+    soft_warnings: list[str] = []
+    prev_seq_end: float | None = None
+    cued_count = 0
+
+    for seg in script.segments:
+        seg_clips = clips_by_seg.get(seg.segment_id, [])
+        if not seg_clips:
+            hard_errors.append(f"seg {seg.segment_id} không có clip nào")
+            continue
+
+        # 1. Check no clip overlaps AVOID scenes
+        for c in seg_clips:
+            for a_id, a_s, a_e in avoid_ranges:
+                if min(c.source_end_sec, a_e) - max(c.source_start_sec, a_s) > 0.25:
+                    hard_errors.append(f"seg {seg.segment_id} clip {c.clip_index} dính cảnh AVOID {a_id}")
+
+        adur = float(seg.actual_audio_duration_sec or seg.estimated_duration_sec or 3.0)
+        if seg.visual_cues:
+            cued_count += 1
+            for c in seg_clips:
+                in_any_cue = any(
+                    c.source_start_sec >= cue.source_start_sec - 0.35
+                    and c.source_end_sec <= cue.source_end_sec + 0.35
+                    for cue in seg.visual_cues
+                )
+                if not in_any_cue:
+                    hard_errors.append(f"seg {seg.segment_id} clip {c.clip_index} trượt khỏi vùng visual_cues")
+            # Verify monotonic visual cues when not explicit flashback
+            for i in range(len(seg.visual_cues)):
+                if seg.visual_cues[i].end_offset_sec <= seg.visual_cues[i].start_offset_sec:
+                    hard_errors.append(f"seg {seg.segment_id} cue {i+1} có thời lượng <= 0")
+        elif seg.section in ("act1", "act2", "act3"):
+            src_s = seg_clips[0].source_start_sec
+            src_e = seg_clips[-1].source_end_sec
+            span = src_e - src_s
+            if span > max(55.0, adur * 3.5):
+                soft_warnings.append(f"seg {seg.segment_id} trải rộng {span:.0f}s cho {adur:.0f}s thoại (nên gán visual_cues)")
+            if prev_seq_end is not None and src_s < prev_seq_end - 2.5:
+                soft_warnings.append(f"seg {seg.segment_id} nhảy lùi nguồn ({src_s:.0f}s < {prev_seq_end:.0f}s)")
+            prev_seq_end = src_e
+        if not seg.visual_cues and seg.section in ("act1", "act2", "act3"):
+            pass
+        elif seg.section in ("act1", "act2", "act3"):
+            prev_seq_end = seg_clips[-1].source_end_sec
+
+    if hard_errors:
+        return QACheckItem(
+            name="visual_beat_alignment",
+            category="editorial",
+            passed=False,
+            severity="error",
+            details=f"Sai lệch beat hình-tiếng nghiêm trọng ({len(hard_errors)}): {', '.join(hard_errors[:4])}.",
+        )
+    if soft_warnings:
+        return QACheckItem(
+            name="visual_beat_alignment",
+            category="editorial",
+            passed=False,
+            severity="warning",
+            details=f"Cảnh báo đồng bộ chi tiết ({len(soft_warnings)} đoạn chưa gắn visual_cues hẹp): {', '.join(soft_warnings[:4])}.",
+        )
+    return QACheckItem(
+        name="visual_beat_alignment",
+        category="editorial",
+        passed=True,
+        severity="info",
+        details=f"Toàn bộ {len(script.segments)} phân đoạn ({cued_count} đoạn khóa từng câu visual_cues) khớp đúng diễn biến hình-tiếng, 0 cảnh AVOID.",
+    )
+
+
 def generate_qa_storyboard(
     video_path: Path,
     script: ReviewScript | None,
@@ -248,13 +440,93 @@ def generate_qa_storyboard(
     return out_path
 
 
+def generate_qa_audit_sheets(
+    video_path: Path,
+    script: ReviewScript | None,
+    edit_plan: EditPlan | None,
+    out_dir: Path,
+    per_sheet: int = 12,
+    thumb_w: int = 480,
+    thumb_h: int = 270,
+) -> list[Path]:
+    """Render full-coverage per-segment (START/MID/END) audit sheets stamped with output & source times."""
+    if not script or not script.segments:
+        return []
+    out_dir.mkdir(parents=True, exist_ok=True)
+    clips_by_seg: dict[str, list] = {}
+    if edit_plan:
+        for c in edit_plan.clips:
+            clips_by_seg.setdefault(c.segment_id, []).append(c)
+
+    info = probe_media(video_path)
+    total_dur = max(0.5, info.duration_sec)
+    seg_rows: list[tuple[str, str, str, float, float, float, float, float]] = []
+    cursor = 0.0
+    for seg in script.segments:
+        dur = float(seg.actual_audio_duration_sec or seg.estimated_duration_sec or 3.0)
+        s_t = cursor
+        e_t = min(total_dur, cursor + dur)
+        cursor += dur
+        seg_clips = clips_by_seg.get(seg.segment_id, [])
+        src_s = seg_clips[0].source_start_sec if seg_clips else 0.0
+        src_m = seg_clips[len(seg_clips) // 2].source_start_sec if seg_clips else 0.0
+        src_e = seg_clips[-1].source_end_sec if seg_clips else 0.0
+        seg_rows.append((seg.segment_id, seg.section, seg.narration_text, s_t, e_t, src_s, src_m, src_e))
+
+    header_h = 32
+    cols = 3
+    font = _load_label_font(15)
+    sheets: list[Path] = []
+    cap = cv2.VideoCapture(str(video_path))
+    try:
+        for sheet_idx in range(0, len(seg_rows), per_sheet):
+            chunk = seg_rows[sheet_idx : sheet_idx + per_sheet]
+            canvas = Image.new("RGB", (cols * thumb_w, len(chunk) * (thumb_h + header_h)), (18, 20, 26))
+            draw = ImageDraw.Draw(canvas)
+            for row_i, (sid, sec, text, s_t, e_t, src_s, src_m, src_e) in enumerate(chunk):
+                y0 = row_i * (thumb_h + header_h)
+                snip = text.replace("\n", " ")[:118]
+                draw.rectangle([0, y0, cols * thumb_w - 1, y0 + header_h], fill=(28, 32, 44))
+                draw.text(
+                    (8, y0 + 6),
+                    f"seg {sid} ({sec}) {_fmt_mmss(s_t)}-{_fmt_mmss(e_t)} | {snip}",
+                    fill=(255, 235, 145),
+                    font=font,
+                )
+                samples = [
+                    ("START", min(max(0.05, s_t + 0.5), max(0.05, e_t - 0.1)), src_s),
+                    ("MID", min(max(0.05, (s_t + e_t) / 2.0), total_dur - 0.05), src_m),
+                    ("END", max(0.05, min(e_t - 0.5, total_dur - 0.05)), src_e),
+                ]
+                for col_i, (tag, t_out, t_src) in enumerate(samples):
+                    x0 = col_i * thumb_w
+                    cap.set(cv2.CAP_PROP_POS_MSEC, t_out * 1000.0)
+                    ok, frame = cap.read()
+                    if ok and frame is not None:
+                        rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
+                        canvas.paste(Image.fromarray(rgb).resize((thumb_w, thumb_h)), (x0, y0 + header_h))
+                    draw.rectangle([x0, y0 + header_h, x0 + 215, y0 + header_h + 22], fill=(0, 0, 0))
+                    draw.text(
+                        (x0 + 6, y0 + header_h + 3),
+                        f"{tag} out={_fmt_mmss(t_out)} src={t_src:.0f}s",
+                        fill=(220, 255, 220),
+                        font=font,
+                    )
+            out_p = out_dir / f"qa_page_{sheet_idx // per_sheet + 1:02d}.jpg"
+            canvas.save(out_p, format="JPEG", quality=86)
+            sheets.append(out_p)
+    finally:
+        cap.release()
+    return sheets
+
+
 def run_qa(
     run_dir: Path,
     with_ai: bool = False,
     auto_learn: bool = True,
     settings: AppSettings | None = None,
 ) -> QAReport:
-    """Run technical, copyright, and optional Gemini multimodal QA on final_review.mp4."""
+    """Run comprehensive technical, per-segment sync, copyright, and visual QA on final_review.mp4."""
     cfg = settings or AppSettings()
     policy = load_copyright_policy(cfg)
 
@@ -279,7 +551,6 @@ def run_qa(
         )
     ]
 
-    # Compare rendered duration against total synced script audio duration if available
     synced_path = run_dir / "synced_script.json"
     loaded_script: ReviewScript | None = None
     if synced_path.exists():
@@ -309,11 +580,28 @@ def run_qa(
     checks.append(_check_black_frames(video_path, policy.qa_max_black_frame_seconds))
     checks.append(_check_freeze_frames(video_path, policy.qa_max_freeze_seconds))
     checks.append(_check_loudness(video_path, policy))
+    checks.append(_check_audio_dead_silence(video_path, info.duration_sec))
 
     edit_plan_path = run_dir / "edit_plan.json"
+    loaded_edit_plan: EditPlan | None = None
     if edit_plan_path.exists():
-        edit_plan = EditPlan.model_validate_json(edit_plan_path.read_text(encoding="utf-8"))
-        checks.extend(_check_copyright_guardrails(edit_plan, policy))
+        loaded_edit_plan = EditPlan.model_validate_json(edit_plan_path.read_text(encoding="utf-8"))
+        checks.extend(_check_copyright_guardrails(loaded_edit_plan, policy))
+        checks.append(_check_per_segment_av_sync(run_dir, loaded_script, loaded_edit_plan))
+        scene_map_path = run_dir / "scene_map.json"
+        loaded_scene_map = (
+            SceneMap.model_validate_json(scene_map_path.read_text(encoding="utf-8"))
+            if scene_map_path.exists()
+            else None
+        )
+        checks.append(_check_visual_beat_alignment(loaded_script, loaded_edit_plan, loaded_scene_map))
+
+    audit_sheets = generate_qa_audit_sheets(
+        video_path=video_path,
+        script=loaded_script,
+        edit_plan=loaded_edit_plan,
+        out_dir=run_dir / "qa_audit_sheets",
+    )
 
     ai_feedback = ""
     recommended_fixes: list[str] = []
@@ -370,6 +658,7 @@ def run_qa(
         ai_visual_sync_feedback=ai_feedback,
         recommended_fixes=list(dict.fromkeys(recommended_fixes)),
         qa_storyboard_path=str(qa_storyboard.resolve()),
+        qa_audit_sheet_paths=[str(p.resolve()) for p in audit_sheets],
     )
     (run_dir / "qa_report.json").write_text(report.model_dump_json(indent=2), encoding="utf-8")
 
