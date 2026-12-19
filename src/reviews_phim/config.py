@@ -24,7 +24,7 @@ class ChannelNarrativeSection(BaseModel):
 
 
 class ChannelProfile(BaseModel):
-    channel_name: str = "Góc Review Phim"
+    channel_name: str = "Trạm Cày Đêm"
     language: str = "vi"
     persona: str = "Người kể chuyện điện ảnh thông minh, hài hước vừa phải."
     target_review_minutes_min: int = 8

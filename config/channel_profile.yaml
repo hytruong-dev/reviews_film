@@ -1,4 +1,4 @@
-channel_name: "Góc Review Phim"
+channel_name: "Trạm Cày Đêm"
 language: "vi"
 persona: "Người kể chuyện điện ảnh thông minh, hài hước vừa phải, phân tích sâu sắc tâm lý nhân vật và cài cắm góc nhìn cá nhân."
 target_review_minutes_min: 18
@@ -35,7 +35,7 @@ style_rules:
   - "Luôn xen kẽ bình luận, nhận xét cá nhân vào giữa các đoạn kể cốt truyện (tối thiểu 35% nội dung là phân tích/nhận định, không tóm tắt thuần túy)."
   - "Nội dung review chi tiết, tỉ mỉ, đầy đủ mạch truyện (> 1/3 thời lượng phim gốc) để người chưa xem vẫn hiểu trọn vẹn."
   - "Hook mở đầu ngắn gọn, chất lượng cao (8-12 giây), vào thẳng điểm hút."
-  - "Mặc định dùng giọng nữ VieNeu-TTS ('Trúc Ly') nhịp nhanh gọn ~335-345 WPM, không khoảng lặng chết, -14.5 LUFS."
+  - "Mặc định dùng giọng nữ VieNeu-TTS ('Ngọc Huyền') nhịp nhanh gọn ~335-345 WPM, không khoảng lặng chết, -14.5 LUFS."
   - "Mặc định xuất video full khung 1920x1080 không thanh che top/bottom và không đốt phụ đề (--no-subtitles), trừ khi người dùng yêu cầu khác."
   - "Câu văn ngắn gọn, dễ đọc thành tiếng cho Voice Studio, tránh câu ghép quá 30 từ."
   - "Mỗi phân đoạn phải gắn với các scene_id có thật trong scene_map.json."

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="vi"><meta charset="utf-8"><title>Trạm Cày Đêm | Tantara 1–8</title>
+<style>
+body{margin:0;background:#080e18}
+main{position:relative;width:1280px;height:720px;overflow:hidden;color:#fff7e6;font:900 32px "Segoe UI Black",sans-serif}
+img,svg,div{position:absolute}
+.cool{width:1792px;left:-146px;top:-64px;filter:contrast(1.18) saturate(1.26) brightness(1.09)}
+.warm{display:none;width:2020px;left:-468px;top:0;filter:brightness(1.36) contrast(1.09) saturate(.98)}
+.shade{inset:0;background:linear-gradient(90deg,#040a15 0%,#081728fa 24%,#081728da 35%,transparent 55%),linear-gradient(0deg,#030912cf,transparent 26%)}
+.tag{left:53px;top:54px;letter-spacing:2px;padding:4px 20px 8px;background:#cb202a;transform:skewX(-7deg);color:white}
+svg{inset:0;fill:currentColor;filter:drop-shadow(0 5px 5px #0009)}
+.gold{fill:#ffcf47}
+.film{font: bold 32px Arial;letter-spacing:1px}
+.brand{bottom:40px;left:48px;display:flex;align-items:center;gap:13px;font:bold 22px Arial;letter-spacing:3px;color:#ffdb90}
+.brand img{position:static;width:68px;border-radius:50%}
+.b .warm,.c .warm{display:block}
+.b .cool{left:68px;width:1540px;top:-109px;mask-image:linear-gradient(90deg,transparent 25%,black 39%)}
+.b .warm{left:-339px;width:1610px;top:-12px}
+.b .shade{background:linear-gradient(0deg,#030714 2%,#050812f5 25%,transparent 48%)}
+.b .tag{font-size:31px;letter-spacing:1px;top:38px;left:42px}.b .movie{letter-spacing:2px;fill:white;stroke:#070e1c;stroke-width:6px;paint-order:stroke}.b .brand{left:auto;right:37px;top:32px;bottom:auto;color:white;text-shadow:0 2px 5px black}
+.c .warm{width:2270px;left:-42px;top:0}
+.c .cool{display:none}
+.c .shade{background:linear-gradient(90deg,#100607 5%,#220c09ed 31%,transparent 59%),linear-gradient(0deg,#120607d4,transparent 27%)}
+</style>
+<main>
+<img class="warm" src="left.jpg"><img class="cool" src="right.jpg"><div class="shade"></div>
+<div class="tag">TẬP 1–8</div>
+<svg width="1280" height="720"></svg>
+<div class="brand"><img src="../../branding/tram_cay_dem/youtube-logo-800x800.png">TRẠM CÀY ĐÊM</div>
+</main>
+<script>
+const designs={
+a:[['MẤT 3',45,292,416,143],['NGÓN TAY',45,438,515,136,'gold'],['CHẬM MÀ MÃNH LIỆT',54,520,462,32,'film']],
+b:[['CHẬM MÀ MÃNH LIỆT',200,513,880,73,'movie'],['CÁI GIÁ ĐỂ',96,663,493,112],['ĐỔI ĐỜI',617,663,550,122,'gold']],
+c:[['AI ĐÃ',45,298,390,141],['HẠI CÔ?',40,457,555,163,'gold'],['CHẬM MÀ MÃNH LIỆT',54,540,474,32,'film']]
+}
+function draw(){
+const id=location.hash.slice(1)||'a'
+document.querySelector('main').className=id
+ document.querySelector('.tag').textContent=id==='b'?'REVIEW PHIM • TẬP 1–8':'TẬP 1–8'
+document.querySelector('svg').innerHTML=designs[id].map(([s,x,y,w,f,c=''])=>
+'<text class="'+c+'" x="'+x+'" y="'+y+'" textLength="'+w+'" lengthAdjust="spacingAndGlyphs" font-size="'+f+'">'+s+'</text>').join('')
+}
+onhashchange=draw
+draw()
+</script></html>
+
+
+
+

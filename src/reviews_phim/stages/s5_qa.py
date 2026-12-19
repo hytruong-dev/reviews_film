@@ -336,10 +336,39 @@ def _check_visual_beat_alignment(
                 )
                 if not in_any_cue:
                     hard_errors.append(f"seg {seg.segment_id} clip {c.clip_index} trượt khỏi vùng visual_cues")
-            # Verify monotonic visual cues when not explicit flashback
-            for i in range(len(seg.visual_cues)):
-                if seg.visual_cues[i].end_offset_sec <= seg.visual_cues[i].start_offset_sec:
+            # Verify monotonic visual cues, tight shot granularity, and no backward jumps in act1..act3
+            prev_cue_src = None
+            for i, cue in enumerate(seg.visual_cues):
+                cue_dur = cue.end_offset_sec - cue.start_offset_sec
+                cue_src_span = cue.source_end_sec - cue.source_start_sec
+                if cue_dur <= 0:
                     hard_errors.append(f"seg {seg.segment_id} cue {i+1} có thời lượng <= 0")
+                if seg.section in ("act1", "act2", "act3"):
+                    if prev_cue_src is not None and cue.source_start_sec < prev_cue_src - 2.0:
+                        hard_errors.append(
+                            f"seg {seg.segment_id} cue {i+1} nhảy lùi nguồn ({cue.source_start_sec:.1f}s < {prev_cue_src:.1f}s)"
+                        )
+                    prev_cue_src = cue.source_start_sec
+                    if cue_src_span > 35.0:
+                        hard_errors.append(
+                            f"seg {seg.segment_id} cue {i+1} trải rộng {cue_src_span:.0f}s > 35s (nguy cơ lệch cảnh/dính flashback)"
+                        )
+                    elif cue_src_span > 26.0:
+                        soft_warnings.append(
+                            f"seg {seg.segment_id} cue {i+1} trải rộng {cue_src_span:.0f}s > 26s (nên khóa hẹp đúng 1 beat hình)"
+                        )
+                    if adur > 16.0 and cue_dur > 16.5:
+                        soft_warnings.append(
+                            f"seg {seg.segment_id} cue {i+1} dài {cue_dur:.1f}s > 16.5s (cần chia nhỏ theo từng câu)"
+                        )
+            if seg.section in ("act1", "act2", "act3"):
+                first_src = seg.visual_cues[0].source_start_sec
+                last_src = seg.visual_cues[-1].source_end_sec
+                if prev_seq_end is not None and first_src < prev_seq_end - 3.0:
+                    hard_errors.append(
+                        f"seg {seg.segment_id} nhảy lùi so với đoạn trước ({first_src:.1f}s < {prev_seq_end:.1f}s)"
+                    )
+                prev_seq_end = max(prev_seq_end or 0.0, last_src)
         elif seg.section in ("act1", "act2", "act3"):
             src_s = seg_clips[0].source_start_sec
             src_e = seg_clips[-1].source_end_sec
@@ -349,10 +378,6 @@ def _check_visual_beat_alignment(
             if prev_seq_end is not None and src_s < prev_seq_end - 2.5:
                 soft_warnings.append(f"seg {seg.segment_id} nhảy lùi nguồn ({src_s:.0f}s < {prev_seq_end:.0f}s)")
             prev_seq_end = src_e
-        if not seg.visual_cues and seg.section in ("act1", "act2", "act3"):
-            pass
-        elif seg.section in ("act1", "act2", "act3"):
-            prev_seq_end = seg_clips[-1].source_end_sec
 
     if hard_errors:
         return QACheckItem(
@@ -520,6 +545,111 @@ def generate_qa_audit_sheets(
     return sheets
 
 
+def generate_qa_cue_audit(
+    video_path: Path,
+    script: ReviewScript | None,
+    out_dir: Path,
+    cols: int = 6,
+    per_sheet: int = 36,
+    thumb_w: int = 320,
+    thumb_h: int = 180,
+) -> tuple[list[Path], Path | None]:
+    """Render every single visual_cue midpoint frame paired with its narration excerpt to catch any A/V mismatch."""
+    if not script or not script.segments:
+        return [], None
+    out_dir.mkdir(parents=True, exist_ok=True)
+    info = probe_media(video_path)
+    total_dur = max(0.5, info.duration_sec)
+
+    entries: list[tuple[int, str, int, float, float, float, float, float, str, str]] = []
+    cursor = 0.0
+    idx = 0
+    for seg in script.segments:
+        sdur = float(seg.actual_audio_duration_sec or seg.estimated_duration_sec or 3.0)
+        words = seg.narration_text.strip().split()
+        cues = seg.visual_cues or []
+        if cues:
+            for cidx, cue in enumerate(cues):
+                idx += 1
+                c0 = max(0.0, float(cue.start_offset_sec))
+                c1 = min(sdur, float(cue.end_offset_sec))
+                if c1 <= c0:
+                    c1 = min(sdur, c0 + max(0.5, sdur / len(cues)))
+                out_s = min(total_dur, cursor + c0)
+                out_e = min(total_dur, cursor + c1)
+                mid = min(max(0.05, (out_s + out_e) / 2.0), total_dur - 0.05)
+                if words and sdur > 0:
+                    w0 = max(0, int(len(words) * (c0 / sdur)) - 2)
+                    w1 = min(len(words), int(len(words) * (c1 / sdur)) + 3)
+                    excerpt = " ".join(words[w0:w1])
+                else:
+                    excerpt = seg.narration_text[:120]
+                entries.append(
+                    (
+                        idx,
+                        seg.segment_id,
+                        cidx,
+                        out_s,
+                        out_e,
+                        mid,
+                        float(cue.source_start_sec),
+                        float(cue.source_end_sec),
+                        cue.note or "",
+                        excerpt,
+                    )
+                )
+        else:
+            idx += 1
+            out_s = min(total_dur, cursor)
+            out_e = min(total_dur, cursor + sdur)
+            mid = min(max(0.05, (out_s + out_e) / 2.0), total_dur - 0.05)
+            entries.append((idx, seg.segment_id, 0, out_s, out_e, mid, 0.0, 0.0, "", seg.narration_text[:140]))
+        cursor += sdur
+
+    if not entries:
+        return [], None
+
+    manifest_lines = [f"=== PER-CUE A/V AUDIT ({len(entries)} cues) ==="]
+    for idx, sid, cidx, out_s, out_e, _mid, src_s, src_e, note, excerpt in entries:
+        manifest_lines.append(
+            f"#{idx:02d} | out {_fmt_mmss(out_s)}-{_fmt_mmss(out_e)} | seg={sid} cue={cidx} | src={src_s:.1f}-{src_e:.1f}s"
+        )
+        manifest_lines.append(f"   TEXT: {excerpt}")
+        if note:
+            manifest_lines.append(f"   NOTE: {note}")
+    manifest_path = out_dir / "qa_cue_manifest.txt"
+    manifest_path.write_text("\n".join(manifest_lines) + "\n", encoding="utf-8")
+
+    header_h = 24
+    cell_h = thumb_h + header_h
+    font = _load_label_font(12)
+    sheets: list[Path] = []
+    cap = cv2.VideoCapture(str(video_path))
+    try:
+        for page_i, start_i in enumerate(range(0, len(entries), per_sheet), start=1):
+            chunk = entries[start_i : start_i + per_sheet]
+            rows = max(1, math.ceil(len(chunk) / cols))
+            canvas = Image.new("RGB", (cols * thumb_w, rows * cell_h), (16, 18, 22))
+            draw = ImageDraw.Draw(canvas)
+            for k, (idx, sid, cidx, _os, _oe, mid, src_s, src_e, _note, _ex) in enumerate(chunk):
+                r, c = divmod(k, cols)
+                x0, y0 = c * thumb_w, r * cell_h
+                draw.rectangle([x0, y0, x0 + thumb_w - 1, y0 + header_h], fill=(24, 28, 38))
+                lbl = f"#{idx:02d} {_fmt_mmss(mid)} s{sid}c{cidx} [{src_s:.0f}-{src_e:.0f}s]"
+                draw.text((x0 + 4, y0 + 4), lbl, fill=(255, 240, 140), font=font)
+                cap.set(cv2.CAP_PROP_POS_MSEC, mid * 1000.0)
+                ok, frame = cap.read()
+                if ok and frame is not None:
+                    rgb = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)
+                    canvas.paste(Image.fromarray(rgb).resize((thumb_w, thumb_h)), (x0, y0 + header_h))
+            out_p = out_dir / f"qa_cue_p{page_i:02d}.jpg"
+            canvas.save(out_p, format="JPEG", quality=86)
+            sheets.append(out_p)
+    finally:
+        cap.release()
+    return sheets, manifest_path
+
+
 def run_qa(
     run_dir: Path,
     with_ai: bool = False,
@@ -602,6 +732,12 @@ def run_qa(
         edit_plan=loaded_edit_plan,
         out_dir=run_dir / "qa_audit_sheets",
     )
+    cue_sheets, _ = generate_qa_cue_audit(
+        video_path=video_path,
+        script=loaded_script,
+        out_dir=run_dir / "qa_audit_sheets",
+    )
+    audit_sheets.extend(cue_sheets)
 
     ai_feedback = ""
     recommended_fixes: list[str] = []

@@ -322,7 +322,7 @@ def _load_vieneu_tts() -> Any:
 def _synthesize_vieneu_segments(
     segments: list[ScriptSegment],
     out_voice_dir: Path,
-    voice: str = "Trúc Ly",
+    voice: str = "Ngọc Huyền",
     ref_audio: Path | None = None,
     tempo: float = 1.15,
     fast_review: bool = True,
@@ -408,7 +408,7 @@ def _synthesize_vieneu_segments(
 def generate_tts_for_script(
     run_dir: Path,
     out_voice_dir: Path | None = None,
-    voice: str = "Trúc Ly",
+    voice: str = "Ngọc Huyền",
     rate: str = "+8%",
     provider: str = "vieneu",
     tempo: float = 1.15,

@@ -131,13 +131,15 @@ def build_copyright_safe_edit_plan(
                             continue
                         surplus = max(0.0, (be - bs) - k * src_needed)
                         if k == 1:
-                            offset = min(0.15, surplus * 0.1) if surplus < src_needed * 1.1 else surplus * 0.35
+                            # Anchor right at the cue start so visuals hit immediately on the spoken beat
+                            offset = min(0.10, surplus * 0.08)
                             s_t = bs + offset
                             cue_ranges.append((s_t, min(be, s_t + src_needed)))
                         else:
-                            gap = surplus / (k + 1)
+                            # Span cleanly from bs (0.0s leading delay) through be - src_needed
+                            step = surplus / max(1, k - 1)
                             for j in range(k):
-                                s_t = bs + (j + 1) * gap + j * src_needed
+                                s_t = min(be - src_needed, bs + j * (src_needed + step))
                                 cue_ranges.append((s_t, min(be, s_t + src_needed)))
                 else:
                     # Keep strictly inside the cue's intended source shot without spilling to unrelated scenes
@@ -401,7 +403,11 @@ def _render_subclip(
 ) -> Path:
     """Render one transformed sub-clip with exact target duration using FFmpeg."""
     src_dur = max(0.2, clip.source_end_sec - clip.source_start_sec)
-    pts_factor = 1.0 / max(0.5, clip.speed_factor)
+    # Keep exact target_duration_sec without tail-freezing when a tight cue shot is slightly shorter than target * speed
+    eff_speed = clip.speed_factor
+    if src_dur < clip.target_duration_sec * clip.speed_factor:
+        eff_speed = max(0.75, min(clip.speed_factor, (src_dur - 0.03) / max(0.25, clip.target_duration_sec)))
+    pts_factor = 1.0 / max(0.5, eff_speed)
     w, h = policy.target_width, policy.target_height
     zoom = max(1.0, policy.zoom_factor)
     scaled_w = int(math.ceil((w * zoom) / 2.0) * 2)
@@ -425,10 +431,10 @@ def _render_subclip(
             "-y",
             "-ss",
             f"{clip.source_start_sec:.3f}",
+            "-t",
+            f"{src_dur + 0.45:.3f}",
             "-i",
             str(movie_path),
-            "-t",
-            f"{src_dur + 0.35:.3f}",
             "-an",
             "-vf",
             vf,

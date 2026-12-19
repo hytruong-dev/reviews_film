@@ -10,7 +10,7 @@ Mọi cài đặt dưới đây đã được lưu cố định trong [`GEMINI.m
 
 - **Chi tiết & chiều sâu:** Review bám sát diễn biến tuần tự, giải thích rõ động cơ/mạch truyện cho người chưa xem phim hiểu trọn vẹn (thời lượng tối thiểu **> 1/3** phim gốc, khoảng `18–25+` phút cho tập ~1 giờ). Hỗ trợ bóc thoại gốc không vietsub bằng `faster-whisper`.
 - **Hook mở đầu:** Ngắn gọn, súc tích, hút mắt (`8–12` giây).
-- **Giọng đọc mặc định:** Giọng nữ studio **`VieNeu-TTS` (`Trúc Ly`)** chạy offline trên CPU, nhịp nhanh gọn (`~335–345` từ/phút, `--tempo 1.15 --fast-review`), cắt khoảng lặng chết và nén âm đều `-14.5 LUFS`. *(Không bao giờ sao chép sinh trắc giọng của kênh khác nếu không có quyền sở hữu.)*
+- **Giọng đọc mặc định:** Giọng nữ studio **`VieNeu-TTS` (`Ngọc Huyền`)** chạy offline trên CPU, nhịp nhanh gọn (`~335–345` từ/phút, `--tempo 1.15 --fast-review`), cắt khoảng lặng chết và nén âm đều `-14.5 LUFS`. *(Không bao giờ sao chép sinh trắc giọng của kênh khác nếu không có quyền sở hữu.)*
 - **Khung hình & phụ đề:** Xuất **full khung hình `1920x1080`** mặc định, **không che thanh đen top/bottom và không đốt phụ đề** (`--no-subtitles`), trừ khi bạn yêu cầu bật lại.
 - **Chống bản quyền & chống lặp cảnh:** Mọi clip cắt gốc `<= 4.0s`, zoom `1.08x`, speed `1.03x`, tắt âm gốc, khóa đồng bộ hình–tiếng từng phân đoạn, và **theo dõi toàn cục để `0` cặp clip nào bị tua lùi/lặp lại** (`no_repeated_clips = PASS`).
 

@@ -12,7 +12,7 @@
       "commentary"
     ],
     "source_run_id": "seed",
-    "times_applied": 12
+    "times_applied": 105
   },
   {
     "lesson_id": "seed-002",
@@ -27,7 +27,7 @@
       "youtube"
     ],
     "source_run_id": "seed",
-    "times_applied": 12
+    "times_applied": 57
   },
   {
     "lesson_id": "seed-003",
@@ -42,7 +42,7 @@
       "editing"
     ],
     "source_run_id": "seed",
-    "times_applied": 12
+    "times_applied": 105
   },
   {
     "lesson_id": "seed-004",
@@ -57,7 +57,7 @@
       "script"
     ],
     "source_run_id": "seed",
-    "times_applied": 12
+    "times_applied": 105
   },
   {
     "lesson_id": "seed-005",
@@ -87,7 +87,7 @@
       "qa-auto"
     ],
     "source_run_id": "y_sep_la_y_troi_ep03",
-    "times_applied": 10
+    "times_applied": 103
   },
   {
     "lesson_id": "les-8a75431a",
@@ -141,7 +141,7 @@
     "rule_to_follow": "Bắt buộc cắt sub-clip tăng dần đơn điệu theo thứ tự thời gian và khóa đồng bộ thời lượng hình–tiếng theo từng phân đoạn (sai số tích lũy <= 1 khung hình).",
     "tags": [],
     "source_run_id": "manual",
-    "times_applied": 10
+    "times_applied": 103
   },
   {
     "lesson_id": "les-960620bb",
@@ -156,7 +156,7 @@
       "qa-auto"
     ],
     "source_run_id": "y_sep_la_y_troi_ep03_full",
-    "times_applied": 9
+    "times_applied": 102
   },
   {
     "lesson_id": "les-77e08167",
@@ -171,7 +171,7 @@
       "qa-auto"
     ],
     "source_run_id": "y_sep_la_y_troi_ep03_full",
-    "times_applied": 7
+    "times_applied": 100
   },
   {
     "lesson_id": "les-588b64ca",
@@ -212,7 +212,7 @@
     "rule_to_follow": "Luôn phân bổ sub-clip tuyến tính và theo dõi các khoảng source_start_sec..source_end_sec đã dùng trên toàn video để không bao giờ cắt trùng hoặc tua lùi lặp cảnh.",
     "tags": [],
     "source_run_id": "manual",
-    "times_applied": 4
+    "times_applied": 97
   },
   {
     "lesson_id": "les-a28aa746",
@@ -227,7 +227,7 @@
       "qa-auto"
     ],
     "source_run_id": "y_sep_la_y_troi_ep03_full",
-    "times_applied": 3
+    "times_applied": 96
   },
   {
     "lesson_id": "les-3bd00d19",
@@ -272,10 +272,10 @@
     "stage": "edit",
     "severity": "error",
     "mistake": "Giọng TTS mặc định đọc chậm còn khoảng lặng thừa, thiếu nhịp dồn dập cuốn hút và tuyệt đối không clone giọng sinh trắc của người khác.",
-    "rule_to_follow": "Mặc định dùng giọng nữ VieNeu-TTS ('Trúc Ly') chế độ fast-review (tempo 1.15, cắt khoảng lặng, nén -14.7 LUFS ~335-345 WPM); không bao giờ clone giọng từ video bên thứ ba.",
+    "rule_to_follow": "Mặc định dùng giọng nữ VieNeu-TTS ('Ngọc Huyền') chế độ fast-review (tempo 1.15, cắt khoảng lặng, nén -14.7 LUFS ~335-345 WPM); không bao giờ clone giọng từ video bên thứ ba.",
     "tags": [],
     "source_run_id": "manual",
-    "times_applied": 3
+    "times_applied": 96
   },
   {
     "lesson_id": "les-45025cea",
@@ -301,6 +301,310 @@
     "rule_to_follow": "Bắt buộc khóa visual_cues theo từng cụm câu cho các đoạn nhiều nhịp và chạy đủ per_segment_av_sync, visual_beat_alignment, audio_continuity cùng bộ qa_audit_sheets toàn bộ phân đoạn.",
     "tags": [],
     "source_run_id": "manual",
-    "times_applied": 2
+    "times_applied": 95
+  },
+  {
+    "lesson_id": "les-50bba5b6",
+    "created_at": "2026-12-16T05:26:14Z",
+    "stage": "script",
+    "severity": "error",
+    "mistake": "[QA:visual_beat_alignment] Sai lệch beat hình-tiếng nghiêm trọng (3): seg 002 clip 5 dính cảnh AVOID scene_003, seg 002 clip 6 dính cảnh AVOID scene_003, seg 032 clip 316 dính cảnh AVOID scene_187.",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'visual_beat_alignment': Sai lệch beat hình-tiếng nghiêm trọng (3): seg 002 clip 5 dính cảnh AVOID scene_003, seg 002 clip 6 dính cảnh AVOID scene_003, seg 032 clip 316 dính cảnh AVOID scene_187.",
+    "tags": [
+      "editorial",
+      "visual_beat_alignment",
+      "qa-auto"
+    ],
+    "source_run_id": "tantara_ep01",
+    "times_applied": 48
+  },
+  {
+    "lesson_id": "les-c29f9e16",
+    "created_at": "2026-12-16T06:30:17Z",
+    "stage": "edit",
+    "severity": "error",
+    "mistake": "[QA:black_frames] Phát hiện đoạn khung hình đen dài 1.80s (ngưỡng 0.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'black_frames': Phát hiện đoạn khung hình đen dài 1.80s (ngưỡng 0.50s).",
+    "tags": [
+      "technical",
+      "black_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "tantara_ep05",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-f14bbb53",
+    "created_at": "2026-12-16T06:30:17Z",
+    "stage": "edit",
+    "severity": "warning",
+    "mistake": "[QA:freeze_frames] Phát hiện khung hình bị đứng 3.73s (ngưỡng 1.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'freeze_frames': Phát hiện khung hình bị đứng 3.73s (ngưỡng 1.50s).",
+    "tags": [
+      "technical",
+      "freeze_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "tantara_ep05",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-34d56b3d",
+    "created_at": "2026-12-16T06:38:34Z",
+    "stage": "edit",
+    "severity": "warning",
+    "mistake": "[QA:freeze_frames] Phát hiện khung hình bị đứng 1.60s (ngưỡng 1.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'freeze_frames': Phát hiện khung hình bị đứng 1.60s (ngưỡng 1.50s).",
+    "tags": [
+      "technical",
+      "freeze_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "tantara_ep06",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-e52684a3",
+    "created_at": "2026-12-16T06:53:46Z",
+    "stage": "edit",
+    "severity": "error",
+    "mistake": "[QA:black_frames] Phát hiện đoạn khung hình đen dài 1.10s (ngưỡng 0.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'black_frames': Phát hiện đoạn khung hình đen dài 1.10s (ngưỡng 0.50s).",
+    "tags": [
+      "technical",
+      "black_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "tantara_ep05",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-9b83fec3",
+    "created_at": "2026-12-16T08:56:19Z",
+    "stage": "edit",
+    "severity": "warning",
+    "mistake": "[QA:freeze_frames] Phát hiện khung hình bị đứng 1.73s (ngưỡng 1.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'freeze_frames': Phát hiện khung hình bị đứng 1.73s (ngưỡng 1.50s).",
+    "tags": [
+      "technical",
+      "freeze_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "tantara_ep02",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-4a1aa211",
+    "created_at": "2026-12-16T09:48:26Z",
+    "stage": "edit",
+    "severity": "warning",
+    "mistake": "[QA:freeze_frames] Phát hiện khung hình bị đứng 1.90s (ngưỡng 1.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'freeze_frames': Phát hiện khung hình bị đứng 1.90s (ngưỡng 1.50s).",
+    "tags": [
+      "technical",
+      "freeze_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "tantara_ep03",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-2607b07c",
+    "created_at": "2026-12-16T10:40:10Z",
+    "stage": "edit",
+    "severity": "warning",
+    "mistake": "[QA:freeze_frames] Phát hiện khung hình bị đứng 1.63s (ngưỡng 1.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'freeze_frames': Phát hiện khung hình bị đứng 1.63s (ngưỡng 1.50s).",
+    "tags": [
+      "technical",
+      "freeze_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "tantara_ep06",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-06bd55a8",
+    "created_at": "2026-12-16T13:04:07Z",
+    "stage": "edit",
+    "severity": "warning",
+    "mistake": "[QA:freeze_frames] Phát hiện khung hình bị đứng 1.67s (ngưỡng 1.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'freeze_frames': Phát hiện khung hình bị đứng 1.67s (ngưỡng 1.50s).",
+    "tags": [
+      "technical",
+      "freeze_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "tantara_ep08",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-f444a492",
+    "created_at": "2026-12-16T13:12:59Z",
+    "stage": "script",
+    "severity": "warning",
+    "mistake": "Khoa visual_cues xuong tung cau (1 cue/cau ~5-12s, span <=26s) bang faster-whisper word_timestamps tren file voice that; cam chia 1-2 cue rong 40-148s gay lech canh va tre 2-3s",
+    "rule_to_follow": "Khắc phục triệt để vấn đề đã ghi nhận: Khoa visual_cues xuong tung cau (1 cue/cau ~5-12s, span <=26s) bang faster-whisper word_timestamps tren file voice that; cam chia 1-2 cue rong 40-148s gay lech canh va tre 2-3s",
+    "tags": [
+      "human_review",
+      "feedback"
+    ],
+    "source_run_id": "tantara_p1_full",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-5c7cc9c3",
+    "created_at": "2026-12-16T13:12:59Z",
+    "stage": "script",
+    "severity": "warning",
+    "mistake": "Bat buoc kiem tra thu tu thoi gian tang dan (monotonic) cho moi act1-act3 visual_cues, khong chen doan binh luan truoc canh su kien va khong chen gap dau clip trong s4_edit.py",
+    "rule_to_follow": "Khắc phục triệt để vấn đề đã ghi nhận: Bat buoc kiem tra thu tu thoi gian tang dan (monotonic) cho moi act1-act3 visual_cues, khong chen doan binh luan truoc canh su kien va khong chen gap dau clip trong s4_edit.py",
+    "tags": [
+      "human_review",
+      "feedback"
+    ],
+    "source_run_id": "tantara_p1_full",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-9456c63f",
+    "created_at": "2026-12-17T10:15:17Z",
+    "stage": "script",
+    "severity": "error",
+    "mistake": "Viết câu dài 40-65 từ kiểu văn mẫu học thuật, mô tả lại quần áo/góc máy/ống kính và lạm dụng từ 'người xem', 'khán giả' làm vỡ nhập vai.",
+    "rule_to_follow": "Giữ độ dài câu trung bình 20-26 từ; tuyệt đối không mô tả trang phục/đồ vật mà hình đã chiếu và không dùng các cụm 'ống kính', 'khung hình', 'người xem chứng kiến', 'đứng từ góc nhìn hiện đại'.",
+    "tags": [],
+    "source_run_id": "manual",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-c95fc4bb",
+    "created_at": "2026-12-17T10:15:22Z",
+    "stage": "script",
+    "severity": "warning",
+    "mistake": "Kể cốt truyện tuyến tính đều đều thiếu nhịp đảo chiều, thiếu câu hỏi mở và dẫn lời thoại gián tiếp rườm rà khiến người xem dễ chán.",
+    "rule_to_follow": "Lồng lời thoại trực tiếp không khung dẫn (Free Indirect Speech), cài từ nối lật kèo ('Thế nhưng', 'Nào ngờ', 'Vậy mà', 'Hóa ra') mỗi ~30 giây, dùng câu chốt bình luận tương phản 1 câu sắc bén, xen kẽ điểm thở hài hước giữa chuỗi bi kịch và gieo manh mối theo kiểu 3 lần nhá hàng 1 lần phát nổ.",
+    "tags": [],
+    "source_run_id": "manual",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-6b34e8d3",
+    "created_at": "2026-12-17T10:15:26Z",
+    "stage": "script",
+    "severity": "warning",
+    "mistake": "Nhắc 'Khép lại tập 1, bước sang tập 2...' liên tục khi làm video tổng hợp nhiều tập làm đứt mạch cảm xúc.",
+    "rule_to_follow": "Khi dựng video tổng hợp nhiều tập (4-8 tập), xóa ranh giới số tập giữa các phần để câu chuyện chảy liền mạch như một phim điện ảnh duy nhất, chỉ khép lại và nhắc tập ở câu kết cuối cùng.",
+    "tags": [],
+    "source_run_id": "manual",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-8345d4fd",
+    "created_at": "2026-12-17T10:56:17Z",
+    "stage": "script",
+    "severity": "warning",
+    "mistake": "[QA:visual_beat_alignment] Cảnh báo đồng bộ chi tiết (22 đoạn chưa gắn visual_cues hẹp): seg 003 cue 3 trải rộng 46s > 35s (dễ lệch cảnh), seg 003 cue 4 trải rộng 46s > 35s (dễ lệch cảnh), seg 003 cue 6 trải rộng 46s > 35s (dễ lệch cảnh), seg 003 cue 7 trải rộng 42s > 35s (dễ lệch cảnh).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'visual_beat_alignment': Cảnh báo đồng bộ chi tiết (22 đoạn chưa gắn visual_cues hẹp): seg 003 cue 3 trải rộng 46s > 35s (dễ lệch cảnh), seg 003 cue 4 trải rộng 46s > 35s (dễ lệch cảnh), seg 003 cue 6 trải rộng 46s > 35s (dễ lệch cảnh), seg 003 cue 7 trải rộng 42s > 35s (dễ lệch cảnh).",
+    "tags": [
+      "editorial",
+      "visual_beat_alignment",
+      "qa-auto"
+    ],
+    "source_run_id": "tantara_v2_ep01",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-8d35c25d",
+    "created_at": "2026-12-17T10:58:59Z",
+    "stage": "edit",
+    "severity": "warning",
+    "mistake": "[QA:freeze_frames] Phát hiện khung hình bị đứng 1.70s (ngưỡng 1.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'freeze_frames': Phát hiện khung hình bị đứng 1.70s (ngưỡng 1.50s).",
+    "tags": [
+      "technical",
+      "freeze_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "tantara_v2_ep02",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-aa6c0bf7",
+    "created_at": "2026-12-17T10:58:59Z",
+    "stage": "script",
+    "severity": "warning",
+    "mistake": "[QA:visual_beat_alignment] Cảnh báo đồng bộ chi tiết (27 đoạn chưa gắn visual_cues hẹp): seg 002 cue 3 trải rộng 70s > 35s (dễ lệch cảnh), seg 002 cue 4 trải rộng 46s > 35s (dễ lệch cảnh), seg 002 cue 5 trải rộng 38s > 35s (dễ lệch cảnh), seg 003 cue 1 trải rộng 89s > 35s (dễ lệch cảnh).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'visual_beat_alignment': Cảnh báo đồng bộ chi tiết (27 đoạn chưa gắn visual_cues hẹp): seg 002 cue 3 trải rộng 70s > 35s (dễ lệch cảnh), seg 002 cue 4 trải rộng 46s > 35s (dễ lệch cảnh), seg 002 cue 5 trải rộng 38s > 35s (dễ lệch cảnh), seg 003 cue 1 trải rộng 89s > 35s (dễ lệch cảnh).",
+    "tags": [
+      "editorial",
+      "visual_beat_alignment",
+      "qa-auto"
+    ],
+    "source_run_id": "tantara_v2_ep02",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-1d6b75fc",
+    "created_at": "2026-12-17T11:00:53Z",
+    "stage": "script",
+    "severity": "warning",
+    "mistake": "[QA:visual_beat_alignment] Cảnh báo đồng bộ chi tiết (24 đoạn chưa gắn visual_cues hẹp): seg 002 cue 1 trải rộng 61s > 35s (dễ lệch cảnh), seg 002 cue 4 trải rộng 53s > 35s (dễ lệch cảnh), seg 003 cue 1 trải rộng 69s > 35s (dễ lệch cảnh), seg 003 cue 2 trải rộng 101s > 35s (dễ lệch cảnh).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'visual_beat_alignment': Cảnh báo đồng bộ chi tiết (24 đoạn chưa gắn visual_cues hẹp): seg 002 cue 1 trải rộng 61s > 35s (dễ lệch cảnh), seg 002 cue 4 trải rộng 53s > 35s (dễ lệch cảnh), seg 003 cue 1 trải rộng 69s > 35s (dễ lệch cảnh), seg 003 cue 2 trải rộng 101s > 35s (dễ lệch cảnh).",
+    "tags": [
+      "editorial",
+      "visual_beat_alignment",
+      "qa-auto"
+    ],
+    "source_run_id": "tantara_v2_ep03",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-d1463035",
+    "created_at": "2026-12-17T11:29:59Z",
+    "stage": "edit",
+    "severity": "warning",
+    "mistake": "[QA:freeze_frames] Phát hiện khung hình bị đứng 1.93s (ngưỡng 1.50s).",
+    "rule_to_follow": "Kiểm tra và khắc phục lỗi 'freeze_frames': Phát hiện khung hình bị đứng 1.93s (ngưỡng 1.50s).",
+    "tags": [
+      "technical",
+      "freeze_frames",
+      "qa-auto"
+    ],
+    "source_run_id": "tantara_v2_ep04",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-08fce76b",
+    "created_at": "2026-12-18T08:41:41Z",
+    "stage": "edit",
+    "severity": "error",
+    "mistake": "Gop nhieu canh hoac canh hoi tuong (flashback) vao mot visual_cue rong roi chia toan hoc mu khien hinh anh bi lech khoi loi ke (vi du thoai ke an dau xuong ban va dim nuoc nhung hinh dinh canh chay trong hem)",
+    "rule_to_follow": "Moi visual_cue PHAI khoa hep <= 25s (ly tuong 8-18s) vao dung 1 hanh dong da soi khung hinh nguon truc tiep; tuyet doi khong gop nhieu canh/flashback va khong chia doi toan hoc mu (mid_src/prefer_end) khi chua kiem chung khung hinh ben trong.",
+    "tags": [],
+    "source_run_id": "manual",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-2eb6427f",
+    "created_at": "2026-12-18T08:41:47Z",
+    "stage": "qa",
+    "severity": "error",
+    "mistake": "Chi kiem tra qa_storyboard.jpg theo segment ma khong soi tung visual_cue nen bo sot cac doan lech hinh-tieng 4-8 giay ben trong segment dai",
+    "rule_to_follow": "Truoc khi giao video, BAT BUOC doi chieu bang mat toan bo qa_audit_sheets/qa_cue_p*.jpg voi qa_cue_manifest.txt (hoac transcript Whisper tung cue) de dam bao 100% khung hinh khop dung loi ke, khong dinh flashback hay cat canh som/muon.",
+    "tags": [],
+    "source_run_id": "manual",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-ce29e1c5",
+    "created_at": "2026-12-19T11:39:11Z",
+    "stage": "youtube",
+    "severity": "error",
+    "mistake": "Dang video review phim Netflix/Han Quoc full-frame chua co khung nhan dien kenh va khong cho YouTube Studio kiem tra xong ban quyen truoc khi cong khai dan den bi chan toan cau (Content ID hinh anh)",
+    "rule_to_follow": "Khi xuat va dang video len YouTube kenh Tram Cay Dem: (1) ap dung khung nhan dien Tram Cay Dem (thanh tieu de tren/duoi, logo tron goc tren trai/duoi phai, watermark chim, lat guong hflip, crop sach phu de goc, chinh mau va nhieu hat phim nhe) khi lam phim ban quyen chat; (2) LUON tai len o che do Khong cong khai truoc, tu dong theo doi va kiem tra cot Thong bao (Ban quyen) tren YouTube Studio cho den khi hien sach ('—' / Khong phat hien van de nao) roi moi chuyen sang Cong khai.",
+    "tags": [],
+    "source_run_id": "manual",
+    "times_applied": 0
   }
 ]

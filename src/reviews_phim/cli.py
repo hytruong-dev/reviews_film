@@ -181,7 +181,7 @@ def validate_script_cmd(
 def generate_voice_cmd(
     run_id: str = typer.Argument(..., help="Run ID from Stage 2."),
     provider: str = typer.Option("vieneu", help="TTS provider: vieneu (studio offline CPU), gtts, or edge."),
-    voice: str = typer.Option("Trúc Ly", help="Preset voice name (VieNeu-TTS) or voice ID (edge)."),
+    voice: str = typer.Option("Ngọc Huyền", help="Preset voice name (VieNeu-TTS) or voice ID (edge)."),
     tempo: float = typer.Option(1.15, help="Audio speed factor (1.15 = fast review pace ~335-345 WPM)."),
     fast_review: bool = typer.Option(True, "--fast-review/--no-fast-review", help="Trim dead air + apply steady -14.7 LUFS vocal dynamics."),
     ref_audio: Optional[Path] = typer.Option(None, help="Optional 3-8s reference audio for consented voice cloning."),

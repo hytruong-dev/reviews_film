@@ -1,16 +1,22 @@
 ---
 name: reviews-phim-director
-description: Produce complete YouTube movie review videos directly through Antigravity chat with zero external Gemini API key required — inspecting visual storyboards, authoring Fair-Use scripts, synthesizing fast female VieNeu-TTS voice or syncing Voice Studio cue sheets, rendering copyright-safe videos, running visual QA, and recording self-learning lessons.
+description: Plan, produce, edit or evaluate Vietnamese movie reviews for Trạm Cày Đêm, including long videos, Shorts, thumbnails, voice, visual QA, viewer retention and Shorts-to-long traffic. Use for this project's movie content and channel analytics.
 ---
 
 # Reviews Phim Director (Antigravity-Native Workflow)
 
 Use this runbook whenever the user asks to create, edit, check, or improve a YouTube movie review video in this workspace. **Do NOT ask for `GEMINI_API_KEY`.**
 
+## Quy trình biên tập Trạm Cày Đêm
+- Khi làm video mới, đọc [hướng dẫn nội dung](references/noi-dung.md) trước khi viết. Áp dụng các mục tương ứng với yêu cầu. Nếu chỉ sửa một phần, giữ nguyên các phần khác.
+- Với bản dài trọn gói, lập kế hoạch cho tối đa 5 Shorts có góc kể riêng, chọn ý tưởng mạnh nhất trước. Dựng theo số lượng người dùng yêu cầu. Phân biệt rõ ý tưởng, kịch bản, video đã xuất và nội dung đã đăng.
+- Với việc chuẩn bị đăng hoặc đánh giá hiệu suất, đọc [hướng dẫn liên kết và đo lường](references/youtube.md). Chỉ đăng hay sửa kênh khi người dùng cho phép.
+- Lưu quyết định biên tập bằng tiếng Việt tại `workspace/runs/<run_id>/bien_tap.md` khi sản xuất trọn gói. Ghi câu hỏi chính, mốc trả lời, phương án tiêu đề và ảnh bìa, kế hoạch Shorts, kết quả xem thử và việc còn thiếu. Cập nhật đúng bản dựng, giữ nguyên dữ liệu cũ.
+
 ## Trained Channel Defaults (Preserve Across New Machines & New Chats)
 - **Thorough Detail:** Target `>= 1/3` of source movie duration (~`18–25+` minutes for a ~60-minute episode) so first-time viewers understand every plot beat, character motive, comedy gag, and ending twist.
 - **Short Punchy Hook:** `seg 001` (`hook`) MUST be concise and high-impact (`8–12s`, max `14s`, no ending spoilers).
-- **Default Voice:** Built-in female `VieNeu-TTS` (`"Trúc Ly"`) at fast review cadence (`--tempo 1.15 --fast-review`, ~`335–345 WPM`, `-14.5 LUFS`, tight silence trim). NEVER clone biometric voices from third-party creators without proof of ownership.
+- **Default Voice:** Built-in female `VieNeu-TTS` (`"Ngọc Huyền"`) at fast review cadence (`--tempo 1.15 --fast-review`, ~`335–345 WPM`, `-14.5 LUFS`, tight silence trim). NEVER clone biometric voices from third-party creators without proof of ownership.
 - **Default Framing & Subtitles:** Full `1920x1080` frame with NO top/bottom letterbox bars and NO burned-in ASS subtitles (`uv run reviews-phim render <run_id> --no-subtitles`), unless the user asks to enable subtitles.
 - **Zero-Repeat Visuals:** Never share/overlap source seconds across sub-clips or adjacent segments (`no_repeated_clips = PASS` in `qa`). Exclude intro/outro black cards (`blackdetect`) and frozen frames (`freezedetect`) cleanly in `scene_map.json`.
 
@@ -29,11 +35,14 @@ Use this runbook whenever the user asks to create, edit, check, or improve a You
 3. Update `workspace/runs/<run_id>/scene_map.json` with rich Vietnamese `visual_summary`, `characters`, `emotion`, `action_intensity`, `overall_plot_summary`, `themes`, and mark black cards / end credits / static title screens as `AVOID: ...`.
 
 ## Stage 2 — Author & Self-Critique the Review Script
+Before drafting, choose the title and thumbnail promise, outline the first 30 seconds and compare the opening with any planned Shorts. Follow [the editorial checks](references/noi-dung.md). Treat the 14-second limit as a manual check even when validation passes.
+
 1. Write `workspace/runs/<run_id>/review_script.json` directly using `write_file`, conforming strictly to `ReviewScript` in `src/reviews_phim/schemas.py`:
    - `segments` numbered `"001"`, `"002"`, ... covering `hook`, `intro`, `act1`, `act2`, `act3`, `ending`, `outro`.
    - `seg 001` MUST be `hook` (`8–12s`, concise curiosity hook, no spoilers).
-   - Minimum 35% commentary/analysis/personal reaction (Fair Use, never pure plot summary).
+   - Target at least 35% commentary, analysis and personal reaction as a channel editorial requirement. This percentage does not establish copyright clearance.
    - Assign enough exclusive, sequential `target_scene_ids` per segment (`avail >= estimated_duration_sec * 1.15`) so `build_copyright_safe_edit_plan` never has to repeat or jump backwards.
+   - **Frame-Verified Tight `visual_cues` (Mandatory):** Every `visual_cue` MUST lock to ONE verified source beat (`<= 25s`, typically `8–18s`) visually checked against storyboard/source frames. NEVER span a cue across multiple scenes or flashbacks (`> 26s` warns, `> 35s` fails QA), and NEVER mathematically split wide cues blindly (`mid_src` / `prefer_end`) without checking the exact frames inside each sub-window.
    - Zero words from `monetization_taboo_words` in `config/channel_profile.yaml`.
    - Apply every rule in `memory/lessons.json`.
 2. Run the automated validator & cue-sheet exporter:
@@ -43,7 +52,7 @@ Use this runbook whenever the user asks to create, edit, check, or improve a You
    Fix any issues immediately until validation passes (`100/100`).
 
 ## Stage 3 & 4 — Synthesize / Sync Voice & Render Copyright-Safe Video
-1. Either generate voice directly using the trained offline female studio preset (`Trúc Ly`, `~340 WPM`, `-14.7 LUFS`):
+1. Either generate voice directly using the trained offline female studio preset (`Ngọc Huyền`, `~340 WPM`, `-14.7 LUFS`):
    ```powershell
    uv run reviews-phim generate-voice <run_id>
    ```
@@ -53,21 +62,25 @@ Use this runbook whenever the user asks to create, edit, check, or improve a You
    uv run reviews-phim sync-voice <run_id> --voice-dir "workspace/voice_studio/<run_id>"
    ```
    (Add `--trim-silence` only for raw un-trimmed Voice Studio recordings; `generate-voice` already trims dead silence cleanly.)
-3. Render copyright-safe full-frame video (clips <= `4.0s`, `0` overlapping clips, zoom `1.08x`, speed `1.03x`, muted original audio, `-14.5 LUFS`, no bars/subtitles by default):
+3. For the long video, render full-frame (clips <= `4.0s`, `0` overlapping clips, zoom `1.08x`, speed `1.03x`, muted original audio, `-14.5 LUFS`, no bars/subtitles by default):
    ```powershell
    uv run reviews-phim render <run_id> --no-subtitles
    ```
    (Pass `--subtitles` only if the user explicitly requests burned-in subtitles, and `--bgm "<bgm_path>"` if background music is provided.)
 
 ## Stage 5 — Technical, Copyright & Visual QA Gate
+Separately review the actual opening, Shorts, thumbnail and handoff using [the editorial checks](references/noi-dung.md). Report editorial findings independently of technical QA. Do not infer audience performance from a QA score.
+
 1. Run automated FFmpeg + copyright checks and generate the QA storyboard:
    ```powershell
    uv run reviews-phim qa <run_id>
    ```
-2. Visually inspect `workspace/runs/<run_id>/qa_storyboard.jpg` via `read_file` and verify `qa_report.json` scores **`100/100`** (`av_duration_sync <= 0.50s`, `black_frames`, `freeze_frames`, `audio_loudness`, `max_clip_duration <= 4.0s`, `original_audio_muted`, `no_repeated_clips`).
-3. If any issue appears (e.g. a black frame, frozen shot, or visual mismatch), pinpoint the timestamp, trim/exclude that scene in `scene_map.json`, re-render, and re-run `qa` until **`100/100`**.
+2. Visually inspect `workspace/runs/<run_id>/qa_storyboard.jpg` AND the full per-cue audit sheets (`workspace/runs/<run_id>/qa_audit_sheets/qa_cue_p*.jpg` paired with `qa_cue_manifest.txt`) via `read_file` to verify **every single rendered cue frame matches the exact narration spoken at that timestamp** (zero stray flashbacks, zero early/late scene cuts) AND verify `qa_report.json` scores **`100/100`** (`av_duration_sync <= 0.50s`, `black_frames`, `freeze_frames`, `audio_loudness`, `max_clip_duration <= 4.0s`, `original_audio_muted`, `no_repeated_clips`, `per_segment_av_sync`, `visual_beat_alignment`).
+3. If any issue appears (e.g. a black frame, frozen shot, stray flashback, or voice-to-image mismatch), pinpoint the exact source seconds via dense frame extraction, update `visual_cues` / `scene_map.json`, re-render, re-run `qa`, and re-verify the fixed frame until **`100/100`**.
 
 ## Stage 6 — Self-Learning & Continuous Improvement
+When reviewing published work, follow [the measurement guide](references/youtube.md) before adding lessons. Read previous comparable results when planning the next video. Keep untested ideas as experiments.
+
 Whenever QA fails or the user gives new feedback:
 1. Record feedback & distill lessons into episodic memory:
    ```powershell
@@ -81,3 +94,8 @@ Whenever QA fails or the user gives new feedback:
    ```powershell
    uv run reviews-phim optimize-prompts
    ```
+
+## Stage 7 — YouTube Studio Upload & Mandatory Post-Upload Copyright Check
+Whenever uploading a finished review video to YouTube (`Trạm Cày Đêm`):
+1. Upload via Playwright MCP as **Unlisted (`Không công khai`)** first, attach the custom thumbnail + SEO Title/Description/Timestamps/Tags.
+2. Wait for YouTube Studio's server-side **Checks (`Đang kiểm tra...`)** to complete and explicitly verify the `Thông báo` (Restrictions) column shows **`—` (Không phát hiện vấn đề nào)** before switching to **Public (`Công khai`)** — report the exact copyright check result to the user.

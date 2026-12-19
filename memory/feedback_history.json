@@ -12,5 +12,19 @@
       "Voice và hình ảnh bị lệch nhịp do đảo vòng lặp cảnh và trượt thời gian tích lũy giữa các đoạn"
     ],
     "notes": ""
+  },
+  {
+    "run_id": "tantara_p1_full",
+    "created_at": "2026-12-16T13:12:59Z",
+    "source": "human_review",
+    "rating_1_10": 9.5,
+    "retention_pct": null,
+    "ctr_pct": null,
+    "copyright_claim": false,
+    "issues": [
+      "Khoa visual_cues xuong tung cau (1 cue/cau ~5-12s, span <=26s) bang faster-whisper word_timestamps tren file voice that; cam chia 1-2 cue rong 40-148s gay lech canh va tre 2-3s",
+      "Bat buoc kiem tra thu tu thoi gian tang dan (monotonic) cho moi act1-act3 visual_cues, khong chen doan binh luan truoc canh su kien va khong chen gap dau clip trong s4_edit.py"
+    ],
+    "notes": "Fixed sentence-level A/V visual alignment across all 8 episodes (1284 cues, avg_src_span ~11.1s, 8/8 QA 100/100)"
   }
 ]
