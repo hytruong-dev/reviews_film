@@ -1,0 +1,52 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Segoe UI Black,72,&H00FFFFFF,&H00FFFFFF,&H0013100C,&H70000000,0,0,0,0,100,100,0,0,1,2,1,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:50.00,Main,,0,0,0,,{\pos(540,170)\fs47\c&H49E3A3&\fsp3}AVENGERS  /  NGÀY TẬN THẾ
+Dialogue: 0,0:00:00.00,0:00:50.00,Main,,0,0,0,,{\pos(540,253)\fs89\i1}CUỘC GỌI CỦA BỐ
+Dialogue: 0,0:00:00.00,0:00:50.00,Main,,0,0,0,,{\pos(825,1414)\fs39\i1\alpha&H78&}TRẠM CÀY ĐÊM
+Dialogue: 0,0:00:00.00,0:00:01.23,Main,,0,0,0,,{\pos(495,1556.0)\fs63}Sắp hết giờ, sao Người Kiến
+Dialogue: 0,0:00:01.23,0:00:02.67,Main,,0,0,0,,{\pos(495,1517.5)\fs75}còn gọi điện
+Dialogue: 0,0:00:01.23,0:00:02.67,Main,,0,0,0,,{\pos(495,1594.5)\fs75\c&H49E3A3&}dạy con làm bánh?
+Dialogue: 0,0:00:02.67,0:00:03.43,Main,,0,0,0,,{\pos(495,1556.0)\fs75}Bên trong khẩu pháo,
+Dialogue: 0,0:00:03.43,0:00:05.40,Main,,0,0,0,,{\pos(495,1517.5)\fs75}chỉ mình anh đủ nhỏ
+Dialogue: 0,0:00:03.43,0:00:05.40,Main,,0,0,0,,{\pos(495,1594.5)\fs75\c&H49E3A3&}để chui vào rút dây.
+Dialogue: 0,0:00:05.40,0:00:06.17,Main,,0,0,0,,{\pos(495,1556.0)\fs75}Nhưng đến lúc ấy,
+Dialogue: 0,0:00:06.17,0:00:08.07,Main,,0,0,0,,{\pos(495,1517.5)\fs75}bộ đồ của anh
+Dialogue: 0,0:00:06.17,0:00:08.07,Main,,0,0,0,,{\pos(495,1594.5)\fs63\c&H49E3A3&}sẽ chẳng chịu nổi sức nóng.
+Dialogue: 0,0:00:08.07,0:00:09.07,Main,,0,0,0,,{\pos(495,1556.0)\fs75}Ở đầu dây bên kia,
+Dialogue: 0,0:00:09.07,0:00:10.63,Main,,0,0,0,,{\pos(495,1517.5)\fs75}con gái anh vẫn nghĩ
+Dialogue: 0,0:00:09.07,0:00:10.63,Main,,0,0,0,,{\pos(495,1594.5)\fs75\c&H49E3A3&}bố sẽ về.
+Dialogue: 0,0:00:10.63,0:00:12.50,Main,,0,0,0,,{\pos(495,1517.5)\fs74}Hai bố con còn hẹn nhau
+Dialogue: 0,0:00:10.63,0:00:12.50,Main,,0,0,0,,{\pos(495,1594.5)\fs75\c&H49E3A3&}làm bánh cơ mà.
+Dialogue: 0,0:00:12.50,0:00:13.27,Main,,0,0,0,,{\pos(495,1556.0)\fs75}Vậy mà hôm nay,
+Dialogue: 0,0:00:13.27,0:00:15.13,Main,,0,0,0,,{\pos(495,1517.5)\fs75}bố lại dặn lần sau
+Dialogue: 0,0:00:13.27,0:00:15.13,Main,,0,0,0,,{\pos(495,1594.5)\fs75\c&H49E3A3&}con cứ tự làm nhé.
+Dialogue: 0,0:00:15.13,0:00:16.17,Main,,0,0,0,,{\pos(495,1556.0)\fs75}Cô bé hỏi bí quyết.
+Dialogue: 0,0:00:16.17,0:00:17.63,Main,,0,0,0,,{\pos(495,1517.5)\fs75}Bố bảo, nhớ cho
+Dialogue: 0,0:00:16.17,0:00:17.63,Main,,0,0,0,,{\pos(495,1594.5)\fs75\c&H49E3A3&}nhiều trứng vào.
+Dialogue: 0,0:00:17.63,0:00:19.07,Main,,0,0,0,,{\pos(495,1517.5)\fs75}Rồi đến dâu tươi,
+Dialogue: 0,0:00:17.63,0:00:19.07,Main,,0,0,0,,{\pos(495,1594.5)\fs75\c&H49E3A3&}rồi đến kem.
+Dialogue: 0,0:00:19.07,0:00:20.73,Main,,0,0,0,,{\pos(495,1517.5)\fs75}Cứ thích bao nhiêu
+Dialogue: 0,0:00:19.07,0:00:20.73,Main,,0,0,0,,{\pos(495,1594.5)\fs75\c&H49E3A3&}thì cho bấy nhiêu.
+Dialogue: 0,0:00:20.73,0:00:22.03,Main,,0,0,0,,{\pos(495,1556.0)\fs57}Mình nghĩ anh cố kể thật chậm,
+Dialogue: 0,0:00:22.03,0:00:23.50,Main,,0,0,0,,{\pos(495,1517.5)\fs75}để được nghe con
+Dialogue: 0,0:00:22.03,0:00:23.50,Main,,0,0,0,,{\pos(495,1594.5)\fs75\c&H49E3A3&}hỏi thêm một câu.
+Dialogue: 0,0:00:23.50,0:00:25.10,Main,,0,0,0,,{\pos(495,1517.5)\fs75}Nhưng tiếng đếm ngược
+Dialogue: 0,0:00:23.50,0:00:25.10,Main,,0,0,0,,{\pos(495,1594.5)\fs75\c&H49E3A3&}đã vang lên.
+Dialogue: 0,0:00:25.10,0:00:26.67,Main,,0,0,0,,{\pos(495,1517.5)\fs75}Anh chỉ kịp nói,
+Dialogue: 0,0:00:25.10,0:00:26.67,Main,,0,0,0,,{\pos(495,1594.5)\fs75\c&H49E3A3&}bố yêu con.
+Dialogue: 0,0:00:26.67,0:00:27.60,Main,,0,0,0,,{\pos(495,1556.0)\fs66}Khẩu pháo ngừng hoạt động.
+Dialogue: 0,0:00:27.60,0:00:29.27,Main,,0,0,0,,{\pos(495,1517.5)\fs75}Còn cô bé vẫn ngồi chờ
+Dialogue: 0,0:00:27.60,0:00:29.27,Main,,0,0,0,,{\pos(495,1594.5)\fs75\c&H49E3A3&}bên điện thoại.
+Dialogue: 0,0:00:29.27,0:00:31.17,Main,,0,0,0,,{\pos(495,1517.5)\fs75}Vì sao họ phải phá
+Dialogue: 0,0:00:29.27,0:00:31.17,Main,,0,0,0,,{\pos(495,1594.5)\fs74\c&H49E3A3&}chính thứ mình vừa lắp?
+Dialogue: 0,0:00:31.17,0:00:32.67,Main,,0,0,0,,{\pos(495,1517.5)\fs75}Xem bản dài trên
+Dialogue: 0,0:00:31.17,0:00:32.67,Main,,0,0,0,,{\pos(495,1594.5)\fs75\c&H49E3A3&}Trạm Cày Đêm nhé.

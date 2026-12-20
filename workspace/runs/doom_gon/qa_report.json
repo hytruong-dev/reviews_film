@@ -1,0 +1,128 @@
+{
+  "video_path": "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\final_review.mp4",
+  "passed": true,
+  "score_0_100": 100,
+  "checks": [
+    {
+      "name": "streams_and_resolution",
+      "category": "technical",
+      "passed": true,
+      "severity": "info",
+      "details": "Video=True (1920x1080@30.0fps), Audio=True, Duration=2340.70s",
+      "timestamp_sec": null
+    },
+    {
+      "name": "av_duration_sync",
+      "category": "technical",
+      "passed": true,
+      "severity": "info",
+      "details": "Độ lệch thời lượng hình/tiếng: 0.00s (ngưỡng <= 0.50s).",
+      "timestamp_sec": null
+    },
+    {
+      "name": "black_frames",
+      "category": "technical",
+      "passed": true,
+      "severity": "info",
+      "details": "Không phát hiện khung hình đen bất thường.",
+      "timestamp_sec": null
+    },
+    {
+      "name": "freeze_frames",
+      "category": "technical",
+      "passed": true,
+      "severity": "info",
+      "details": "Chuyển động video mượt, không bị đứng hình.",
+      "timestamp_sec": null
+    },
+    {
+      "name": "audio_loudness",
+      "category": "technical",
+      "passed": true,
+      "severity": "info",
+      "details": "Âm lượng đạt -14.9 LUFS (chuẩn YouTube [-18.0, -11.0]).",
+      "timestamp_sec": null
+    },
+    {
+      "name": "audio_continuity",
+      "category": "technical",
+      "passed": true,
+      "severity": "info",
+      "details": "Giọng đọc liên mạch, không có khoảng lặng chết > 1.6s.",
+      "timestamp_sec": null
+    },
+    {
+      "name": "max_clip_duration",
+      "category": "copyright",
+      "passed": true,
+      "severity": "info",
+      "details": "Tất cả 732 đoạn cắt đều <= 4.0s.",
+      "timestamp_sec": null
+    },
+    {
+      "name": "original_audio_muted",
+      "category": "copyright",
+      "passed": true,
+      "severity": "info",
+      "details": "Âm thanh gốc của phim đã được tắt an toàn.",
+      "timestamp_sec": null
+    },
+    {
+      "name": "no_repeated_clips",
+      "category": "technical",
+      "passed": true,
+      "severity": "info",
+      "details": "Không có đoạn cắt hình ảnh nào bị lặp lại trong 732 clips.",
+      "timestamp_sec": null
+    },
+    {
+      "name": "per_segment_av_sync",
+      "category": "technical",
+      "passed": true,
+      "severity": "info",
+      "details": "Đồng bộ từng phân đoạn 241/241 khớp chuẩn (lệch tối đa 0.000s <= 0.15s).",
+      "timestamp_sec": null
+    },
+    {
+      "name": "visual_beat_alignment",
+      "category": "editorial",
+      "passed": true,
+      "severity": "info",
+      "details": "Toàn bộ 241 phân đoạn (241 đoạn khóa từng câu visual_cues) khớp đúng diễn biến hình-tiếng, 0 cảnh AVOID.",
+      "timestamp_sec": null
+    }
+  ],
+  "ai_visual_sync_feedback": "",
+  "recommended_fixes": [],
+  "qa_storyboard_path": "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_storyboard.jpg",
+  "qa_audit_sheet_paths": [
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_01.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_02.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_03.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_04.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_05.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_06.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_07.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_08.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_09.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_10.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_11.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_12.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_13.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_14.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_15.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_16.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_17.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_18.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_19.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_20.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_page_21.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_cue_p01.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_cue_p02.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_cue_p03.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_cue_p04.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_cue_p05.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_cue_p06.jpg",
+    "E:\\Projects\\reviews_film\\workspace\\runs\\doom_gon\\qa_audit_sheets\\qa_cue_p07.jpg"
+  ]
+}

@@ -1,0 +1,148 @@
+;FFMETADATA1
+title=Avengers – Ngày Tận Thế | Review chi tiết
+artist=Trạm Cày Đêm
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=116467
+title=Nếu chỉ còn một Trái Đất
+[CHAPTER]
+TIMEBASE=1/1000
+START=116467
+END=293167
+title=Người Nhện xin thêm thời gian
+[CHAPTER]
+TIMEBASE=1/1000
+START=293167
+END=563900
+title=Bộ Tứ và nửa chìa khóa
+[CHAPTER]
+TIMEBASE=1/1000
+START=563900
+END=666900
+title=Sinh nhật con trai Steve
+[CHAPTER]
+TIMEBASE=1/1000
+START=666900
+END=914033
+title=Vì sao Loki gõ cửa
+[CHAPTER]
+TIMEBASE=1/1000
+START=914033
+END=1008833
+title=Lời hứa của Thor
+[CHAPTER]
+TIMEBASE=1/1000
+START=1008833
+END=1135133
+title=Hai đội cùng một cái tên
+[CHAPTER]
+TIMEBASE=1/1000
+START=1135133
+END=1190333
+title=Người bạn cũ trở về
+[CHAPTER]
+TIMEBASE=1/1000
+START=1190333
+END=1413900
+title=Kế hoạch ba khẩu pháo
+[CHAPTER]
+TIMEBASE=1/1000
+START=1413900
+END=1590667
+title=Trở lại thế giới dị nhân
+[CHAPTER]
+TIMEBASE=1/1000
+START=1590667
+END=1730100
+title=Hai quốc vương và nguồn năng lượng
+[CHAPTER]
+TIMEBASE=1/1000
+START=1730100
+END=1879400
+title=Hai ông bố đi tìm Loki
+[CHAPTER]
+TIMEBASE=1/1000
+START=1879400
+END=2017167
+title=Cuộc gặp của Charles và Erik
+[CHAPTER]
+TIMEBASE=1/1000
+START=2017167
+END=2203533
+title=Bản nhạc trong kho ký ức
+[CHAPTER]
+TIMEBASE=1/1000
+START=2203533
+END=2322033
+title=Lời buộc tội của Doom
+[CHAPTER]
+TIMEBASE=1/1000
+START=2322033
+END=2479333
+title=Những khẩu pháo đổi mục tiêu
+[CHAPTER]
+TIMEBASE=1/1000
+START=2479333
+END=2596867
+title=Sue và sức ép của nước
+[CHAPTER]
+TIMEBASE=1/1000
+START=2596867
+END=2778800
+title=Cuộc gọi về nhà của Scott
+[CHAPTER]
+TIMEBASE=1/1000
+START=2778800
+END=2897733
+title=Lựa chọn của Magneto
+[CHAPTER]
+TIMEBASE=1/1000
+START=2897733
+END=2993933
+title=Câu hỏi Reed không thể trả lời
+[CHAPTER]
+TIMEBASE=1/1000
+START=2993933
+END=3162400
+title=Những người sống sót
+[CHAPTER]
+TIMEBASE=1/1000
+START=3162400
+END=3260900
+title=Một lời cầu nguyện
+[CHAPTER]
+TIMEBASE=1/1000
+START=3260900
+END=3369767
+title=Niềm tin dành cho Bob
+[CHAPTER]
+TIMEBASE=1/1000
+START=3369767
+END=3496600
+title=Bộ sưu tập của Doom
+[CHAPTER]
+TIMEBASE=1/1000
+START=3496600
+END=3708300
+title=Cái giá của cuộc hội ngộ
+[CHAPTER]
+TIMEBASE=1/1000
+START=3708300
+END=3847200
+title=Lời hẹn trở về
+[CHAPTER]
+TIMEBASE=1/1000
+START=3847200
+END=3927167
+title=Những tấm thiệp không người nhận
+[CHAPTER]
+TIMEBASE=1/1000
+START=3927167
+END=4026467
+title=Ai viết lại lịch sử?
+[CHAPTER]
+TIMEBASE=1/1000
+START=4026467
+END=4033600
+title=Sau phần kết

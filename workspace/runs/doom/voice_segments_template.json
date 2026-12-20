@@ -1,0 +1,2914 @@
+[
+  {
+    "segment_id": "001",
+    "expected_filename": "001.wav",
+    "section": "hook",
+    "emotion_tone": "engaging",
+    "narration_text": "Nếu hai Trái Đất sắp đâm vào nhau, bạn sẽ cứu bên nào? Câu trả lời của các dị nhân là mang bom sang hành tinh bên cạnh. Và người phải bấm nút lại tưởng hôm nay mình đi cứu thế giới."
+  },
+  {
+    "segment_id": "002",
+    "expected_filename": "002.wav",
+    "section": "intro",
+    "emotion_tone": "engaging",
+    "narration_text": "Mở màn Avengers Ngày Tận Thế, Gambit nhớ hồi nhỏ ở New Orleans, có ông mục sư cứ bảo rồi lửa sẽ trút xuống từ trời. Hồi ấy anh cười ông già. Giờ thì cái người duy nhất còn thấy chuyện này buồn cười chắc là ông mục sư."
+  },
+  {
+    "segment_id": "003",
+    "expected_filename": "003.wav",
+    "section": "intro",
+    "emotion_tone": "engaging",
+    "narration_text": "Phương án cứu cả hai bên đã thất bại. Đối phương cũng chẳng chịu nghe. Mình thích cách phim cho ta bước vào đúng lúc cuộc tranh luận đã gần xong. Ai cũng mệt, và chỉ cần một người nói muộn rồi, cả phòng bắt đầu tính chuyện hy sinh người khác."
+  },
+  {
+    "segment_id": "004",
+    "expected_filename": "004.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Có người hỏi, làm thế thì chúng ta còn là chúng ta nữa hay không? Câu hỏi ấy đau nhất khi đặt vào miệng một dị nhân. Bởi họ từng phải trốn chạy chính những kẻ nhân danh sự sống còn của số đông để săn đuổi mình."
+  },
+  {
+    "segment_id": "005",
+    "expected_filename": "005.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Suốt bao năm, hết bị kỳ thị lại đến bị truy lùng, họ vẫn sống sót. Lần này, một Trái Đất khác sắp tước đi cả cơ hội ấy. Nghe đến đây mình mới hiểu vì sao hai chữ sống sót lại có sức nặng hơn cả một bài diễn văn xuất trận."
+  },
+  {
+    "segment_id": "006",
+    "expected_filename": "006.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Biệt đội đột kích vừa đáp xuống đã khiến đồng đội ở nhà phải gọi hỏi còn sống không. Rồi giữa khói lửa, một bộ đồ đỏ lò dò xuất hiện bên bộ đồ vàng. Vâng, giao vận mệnh hành tinh cho Đét Pun và người sói. Yên tâm hẳn."
+  },
+  {
+    "segment_id": "007",
+    "expected_filename": "007.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Lô Gan thì bực vì cú hạ cánh, còn anh bạn lắm mồm vẫn đủ tỉnh để bắt bẻ từng chữ. Cái duyên của cảnh này là hai ông nói chuyện hệt như vừa quẹt xe. Chỉ khác ở chỗ nửa còn lại của chiếc xe nằm tận khu phố khác."
+  },
+  {
+    "segment_id": "008",
+    "expected_filename": "008.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Tin vui là quả bom vẫn nguyên vẹn. Tin buồn là họ phải tự kích hoạt, trong khi chỉ còn hai mươi bốn phút nữa sẽ xảy ra va chạm. Và lúc nghe chuyện chẳng có chuyến về, anh chàng áo đỏ bỗng thấy kế hoạch hôm nay có gì đó sai sai."
+  },
+  {
+    "segment_id": "009",
+    "expected_filename": "009.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Lô Gan lúc này mới nhận ra đồng đội chưa hiểu mình đã nhận việc gì. Đét Pun thì lôi giáo sư X ra trách, hỏi ông thầy sẽ nghĩ sao khi chiếc máy bay đáng giá cả gia tài giờ thành một đống sắt vụn."
+  },
+  {
+    "segment_id": "010",
+    "expected_filename": "010.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Đang thắc mắc trường dị nhân lấy đâu ra tiền mua đồ xịn, anh bỗng quay về vấn đề cấp bách hơn nhiều. Khoan đã, cái vụ không về ấy, ý ông là một mình ông ở lại, hay tính luôn cả tôi vào đấy?"
+  },
+  {
+    "segment_id": "011",
+    "expected_filename": "011.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Câu trả lời của Lô Gan khiến mọi lời bông đùa lập tức đổi vị. Họ đến để phá hủy chính Trái Đất đang đứng dưới chân. Nghĩa là dù hoàn thành nhiệm vụ, hai người có khả năng hồi phục đáng nể nhất đội cũng chẳng còn chỗ nào mà về."
+  },
+  {
+    "segment_id": "012",
+    "expected_filename": "012.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Đang đùn đẩy xem ai ở lại lo việc khó, cả hai nhận ra có khách. Và đây mới là phần ác của kịch bản. Lúc hành tinh kia còn bé xíu trên bầu trời, ta có thể dễ dàng đồng ý với các dị nhân. Giờ cư dân ở đó đến tận nơi rồi."
+  },
+  {
+    "segment_id": "013",
+    "expected_filename": "013.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Một bóng người lao vào cản họ, di chuyển linh hoạt đến mức cặp móng vuốt của Lô Gan cũng khó lòng tóm được. Với anh chàng vừa xuất hiện, tình hình đơn giản hơn nhiều. Có hai vị khách lạ mang thứ cực kỳ nguy hiểm đến nhà mình."
+  },
+  {
+    "segment_id": "014",
+    "expected_filename": "014.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Đó là Người Nhện. Ngay khi nhận ra thứ đối phương đem tới, anh hiểu cuộc thương lượng giữa hai thế giới đã đổ bể. Điều mình để ý là anh vẫn cố nói chuyện. Một người có thể tránh được đòn đánh trong tích tắc lại chịu mất từng giây quý giá để thuyết phục họ."
+  },
+  {
+    "segment_id": "015",
+    "expected_filename": "015.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Phía Người Nhện đã chuẩn bị một trường lực để đổi hướng va chạm. Nếu thành công, cả hai bên đều sẽ sống. Lô Gan cũng có cả một đội ngũ thiên tài ở nhà, và kết luận họ đưa ra lại là cách ấy chẳng có tác dụng gì."
+  },
+  {
+    "segment_id": "016",
+    "expected_filename": "016.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Ai sai sẽ phải trả giá? Nếu Lô Gan nhầm, một thế giới biến mất oan uổng. Nếu Người Nhện nhầm, cả hai cùng biến mất. Chỉ có điều, muốn biết Người Nhện đúng hay sai thì phải cho anh thử. Mà đó chính là điều Lô Gan không dám làm."
+  },
+  {
+    "segment_id": "017",
+    "expected_filename": "017.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Một tiếng xin lỗi rất khẽ, rồi móng vuốt lại bật ra. Lô Gan gọi đối thủ là nhóc, cái cách anh vẫn thường dùng với những đứa trẻ mình che chở. Bởi vậy nghe anh xin lỗi còn đáng sợ hơn nghe anh dọa đánh."
+  },
+  {
+    "segment_id": "018",
+    "expected_filename": "018.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Người Nhện tận dụng khoảng không phía trên để thoát khỏi tầm với của Lô Gan. Xét riêng màn so tài này, chỉ cần giữ khoảng cách là anh có lợi thế. Khổ nỗi có một thứ nằm ngay dưới đất mà anh buộc phải quay về giành lấy."
+  },
+  {
+    "segment_id": "019",
+    "expected_filename": "019.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Quả bom biến cả khu vực thành một cái bẫy. Cứ mỗi lần Người Nhện rời đi để né đòn, đối phương lại có thêm thời gian chuẩn bị. Mình thích kiểu đánh nhau có mục tiêu cụ thể như vậy. Đấm thắng người ta mà để họ kịp bấm nút thì vẫn thua."
+  },
+  {
+    "segment_id": "020",
+    "expected_filename": "020.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Lô Gan cứ thế bám riết. Thứ khiến anh nguy hiểm là có thể chấp nhận hứng đòn để đổi lấy một lần áp sát. Còn Người Nhện dù nhanh đến đâu cũng chỉ cần sơ suất một lần. Nhìn hai bên quần nhau, mình lại nhớ một người đang rảnh tay."
+  },
+  {
+    "segment_id": "021",
+    "expected_filename": "021.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Đúng lúc Người Nhện nhắc mình phải cứu mọi người, cái anh rảnh tay ấy tìm được cơ hội chen vào. Và trong khoảnh khắc có thể là cuối cùng của cả một hành tinh, anh quyết định làm việc mình mong mỏi từ lâu. Ra mắt thần tượng."
+  },
+  {
+    "segment_id": "022",
+    "expected_filename": "022.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh tự giới thiệu là Uây Uyn Sơn, người hâm mộ cuồng nhiệt của Nhện, từng ao ước được sát cánh cùng anh. Tiện thể nhận xét tuy thần tượng có tuổi nhưng sức bật vẫn như trai hai mươi. Đúng là gặp người mình thích thì tận thế cũng phải đợi."
+  },
+  {
+    "segment_id": "023",
+    "expected_filename": "023.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Hết màn giao lưu, cả bọn lại lao về phía thiết bị. Để ý mà xem, từ lúc Người Nhện xuất hiện, ta đã quên béng những dị nhân thấp thỏm ở đầu phim. Máy quay đi theo ai thì tự nhiên ta mong người ấy thắng. Đến đây phim bắt đầu đổi góc nhìn lần nữa."
+  },
+  {
+    "segment_id": "024",
+    "expected_filename": "024.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Phía đột kích đã kịp thao tác với quả bom. Người Nhện vẫn cố giành giật từng giây. Ở góc độ của anh, chỉ cần giữ cho thiết bị kia đừng phát nổ thêm một lát, đồng đội sẽ có cơ hội chứng minh tính toán của họ là đúng."
+  },
+  {
+    "segment_id": "025",
+    "expected_filename": "025.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Rồi gương mặt phía sau chiếc mặt nạ lộ ra. Khoảnh khắc nhận ra người nhện quen thuộc, mình bỗng thấy câu đùa về tuổi tác khi nãy buồn kinh khủng. Anh đã dành cả một đời để bảo vệ thành phố này, vậy mà giờ phải xin người khác cho nó một cơ hội."
+  },
+  {
+    "segment_id": "026",
+    "expected_filename": "026.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Ở đầu dây bên kia, mệnh lệnh khởi động lá chắn năng lượng cuối cùng cũng được đưa ra. Từ đầu đến giờ ta chỉ nghe hai nhóm tranh cãi về một giả thuyết. Giờ hệ thống ấy thực sự hoạt động, còn ngoài kia hai hành tinh thì vẫn tiến sát vào nhau."
+  },
+  {
+    "segment_id": "027",
+    "expected_filename": "027.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Có người hỏi đang làm gì vậy? Câu trả lời chỉ vỏn vẹn hai chữ, sống sót. Cũng chính là hai chữ mà các dị nhân đã dùng trước khi xuất phát. Phim đặt chúng vào cả hai phía để ta nghe ra một chuyện. Ai cũng muốn sống, vậy ai có quyền chọn?"
+  },
+  {
+    "segment_id": "028",
+    "expected_filename": "028.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Ở bên này, Lô Gan vẫn tin cậu nhóc chẳng bao giờ thắng được mình. Nghe thì giống một lời thách thức, nhưng thử nhìn lại vẻ mặt anh lúc này. Có khi người anh cần thuyết phục nhất rằng mình đã làm đúng lại là chính anh."
+  },
+  {
+    "segment_id": "029",
+    "expected_filename": "029.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Trận đánh vừa rồi còn ồn ào đến nhức óc, giờ hai gã chuyên gây chuyện ngồi sát cạnh nhau. Cả hai có thể chịu được những vết thương kinh khủng. Nhưng màn chờ đợi trước mắt mới là thứ khiến họ chẳng biết giấu nỗi sợ đi đâu."
+  },
+  {
+    "segment_id": "030",
+    "expected_filename": "030.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Đét Pun đoán chắc lần này mình chẳng qua nổi. Rồi anh tiếc lẽ ra phải nói trước cho bạn biết. Mình thích chi tiết ấy hơn mọi câu pha trò khi nãy. Đến phút cuối anh vẫn có một việc rất nhỏ muốn làm lại, là tử tế hơn với người ngồi cạnh."
+  },
+  {
+    "segment_id": "031",
+    "expected_filename": "031.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Cảnh báo đỏ hiện lên. Mọi toan tính, lời cam đoan, cả niềm tin tuyệt đối của hai bên dồn vào một đốm sáng cứ lớn dần. Người xem cũng mắc đúng cái bẫy như Lô Gan. Mình muốn biết lá chắn có hiệu quả hay không, nhưng lại chẳng dám đợi đến lúc biết."
+  },
+  {
+    "segment_id": "032",
+    "expected_filename": "032.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Ánh sáng nuốt chửng cả khung hình. Nếu bạn đang chờ một màn ăn mừng chiến thắng thì hãy nhìn khuôn mặt của người chứng kiến cảnh ấy. Sau tất cả, thứ còn lại trong mắt ông là nỗi kinh hoàng. Và rồi phim cắt sang một nơi đang hò reo thật sự."
+  },
+  {
+    "segment_id": "033",
+    "expected_filename": "033.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Tại sân bóng chật kín khán giả, người được mời ném quả khai mạc là Rít Rích Chợt, bộ óc thông minh bậc nhất hành tinh. Cái hay của cú chuyển cảnh này là ta vừa thấy một thế giới chấm dứt, còn ở đây điều quan trọng nhất lại là một quả bóng."
+  },
+  {
+    "segment_id": "034",
+    "expected_filename": "034.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Người đón bóng là Ben Grim, đồng đội của Rít trong Bộ Tứ Siêu Đẳng. Có lẽ hiếm đội siêu anh hùng nào được dân chúng yêu mến đến thế. Họ có thể kéo cả gia đình ra sân, ngồi giữa đám đông và được chào đón như những ngôi sao thể thao."
+  },
+  {
+    "segment_id": "035",
+    "expected_filename": "035.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Mọi người tưởng Rít đang căng thẳng vì cú ném. Cả nhà còn cổ vũ để anh tự tin hơn. Nhưng thử nghĩ mà xem, với một người có thể tính chính xác quỹ đạo của các thiên thể, đường bay một quả bóng thì có gì đáng để anh bận tâm?"
+  },
+  {
+    "segment_id": "036",
+    "expected_filename": "036.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Thứ khiến Rít mất tập trung là một quả cầu khác lớn hơn quả bóng này rất nhiều. Hành tinh của họ đang tiến đến gần một Trái Đất khác. Màn khai mạc hóa ra là lần cuối cùng gia đình này còn được vô tư đứng giữa tiếng reo hò của người hâm mộ."
+  },
+  {
+    "segment_id": "037",
+    "expected_filename": "037.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Hiện tượng này được gọi là xâm thực vũ trụ. Bức ngăn giữa hai thực tại bị phá vỡ, khiến hai thế giới va vào nhau. Cứ hình dung hai căn hộ khác tầng bỗng phải tồn tại ở cùng một vị trí. Và họ chỉ còn ba mươi sáu tiếng để xử lý."
+  },
+  {
+    "segment_id": "038",
+    "expected_filename": "038.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Rít định đến tận Lat vê ri a nhờ một người bạn cũ. Vợ anh, Su, vừa nghe đã thấy bất ổn. Người bạn ấy chỉ mất đúng một ngày để thâu tóm cả đất nước, rồi cai trị bằng bàn tay sắt. Hẹn cà phê với người này còn khó chứ nói gì đến nhờ vả."
+  },
+  {
+    "segment_id": "039",
+    "expected_filename": "039.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Có điều người ấy giữ nửa chìa khóa còn thiếu. Với Su, anh bạn thời đại học của chồng đã thay đổi từ ngày gia đình gặp nạn. Rít vẫn nhớ một người tốt, một nhà khoa học xuất chúng. Hai vợ chồng đang nói về cùng một người ở hai thời điểm khác nhau."
+  },
+  {
+    "segment_id": "040",
+    "expected_filename": "040.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Thứ Su ngại nhất là phần kiến thức nằm ngoài chuyên môn của chồng. Vích To còn tinh thông ma thuật, dưới trướng có cả phù thủy. Và anh ta từng tìm đến tận nơi gặp bé Phờ Răng Lin. Với một người mẹ, chi tiết cuối cùng đủ để cô mất ngủ rồi."
+  },
+  {
+    "segment_id": "041",
+    "expected_filename": "041.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Trước đây, khi cùng chế tạo đại pháo, chính Vích To đòi chia đôi chìa khóa để chẳng ai tự ý khai hỏa. Rít xem đó là dấu hiệu bạn mình đáng tin. Su hỏi ngược, nếu tin nhau như vậy thì tại sao chính anh lại đem phần của mình khóa kín?"
+  },
+  {
+    "segment_id": "042",
+    "expected_filename": "042.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Rít đặt cược vào bản năng sinh tồn. Nếu vụ va chạm xảy ra, mọi sinh linh trong vũ trụ đều bị xóa sổ. Kể cả Vích To. Lập luận chặt chẽ đến mức chẳng có gì để bắt bẻ, miễn là anh bạn cũ cũng còn thiết tha với cuộc sống như Rít."
+  },
+  {
+    "segment_id": "043",
+    "expected_filename": "043.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Su lại nghĩ Vích To chỉ sợ mất đi người thân. Mà tất cả những gì quý giá nhất, anh ta đã mất cả rồi. Mình thích cái ôm ở đây. Rít đang ôm trong tay lý do khiến anh muốn cứu thế giới và cũng là thứ đối phương chẳng còn nữa."
+  },
+  {
+    "segment_id": "044",
+    "expected_filename": "044.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Cuối cùng ta được nhìn tận mắt người đàn ông khiến hai vợ chồng bất đồng. Đốc tờ Đum. Phim giấu khuôn mặt ông sau lớp kim loại nhưng lại để lộ đôi mắt. Từ đây cứ mỗi lần ông nói chuyện với một gia đình, hãy thử để ý xem ánh mắt ấy dừng ở ai."
+  },
+  {
+    "segment_id": "045",
+    "expected_filename": "045.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Để lấy được nửa chìa khóa, Rít phải bước vào lãnh địa nơi bạn mình có quyền quyết định mọi thứ. Khoảng cách giữa hai người giờ đâu chỉ là vài bước chân. Một người tới đây với tư cách bạn học cũ, còn người kia đã ngồi trên ngai."
+  },
+  {
+    "segment_id": "046",
+    "expected_filename": "046.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Đum lên tiếng trước, thế giới sắp diệt vong mà anh vẫn có thời gian tới thăm ta cơ à? Rít đáp lại bằng cách chọc cái ngai mỗi lần gặp lại cao thêm một đoạn. Hiếm ai dám bước vào cung điện của một nhà độc tài rồi mở miệng chê đồ nội thất."
+  },
+  {
+    "segment_id": "047",
+    "expected_filename": "047.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Đum lôi Su ra hỏi, còn Rít nhắc bạn rằng vợ mình chỉ thấy khó chịu khi ông cứ tự xưng tên mình ở ngôi thứ ba. Màn đấu khẩu tưởng vu vơ lại cho thấy Rít vẫn nhớ cách nói chuyện với Vích To. Ít nhất lúc này anh còn khiến ông bật cười."
+  },
+  {
+    "segment_id": "048",
+    "expected_filename": "048.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Nhưng vừa bàn đến chuyện cứu thế giới, tiếng cười lập tức tắt. Đum đã có cách riêng để xử lý vụ xâm thực. Rít nghe xong thì lo ngại kế hoạch ấy sẽ gây đại họa. Cái cách hai người hỏi nhau cứ như thể đang phản biện một bài nghiên cứu ở trường."
+  },
+  {
+    "segment_id": "049",
+    "expected_filename": "049.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Hóa ra giải pháp của Đum là phá hủy các Trái Đất khác. Rít đáp ngay rằng thế thì kế hoạch của mình tốt hơn thật, bởi dân chúng ở bên đó cũng có quyền sống. Ta vừa xem mười phút đầu phim nên hiểu quá rõ những người vô danh kia trông như thế nào."
+  },
+  {
+    "segment_id": "050",
+    "expected_filename": "050.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Đum cho rằng đâu phải ai cũng xứng đáng được sống. Đáng sợ nhất là ngay sau câu đó ông vẫn công nhận trí tuệ của Rít, vẫn đủ tỉnh táo để thẩm định kế hoạch của bạn. Giá mà ông chỉ tính sai thì hai thiên tài đã có thể ngồi xuống sửa cùng nhau."
+  },
+  {
+    "segment_id": "051",
+    "expected_filename": "051.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Rít biết phương án của mình còn vài biến số, và một trong số đó đang ngồi ngay trước mặt. Hai người từng chế tạo pháo để bảo vệ hành tinh trước các mối đe dọa từ ngoài vũ trụ. Giờ muốn sử dụng nó, Rít phải được chính người đang muốn khai hỏa đồng ý."
+  },
+  {
+    "segment_id": "052",
+    "expected_filename": "052.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Đích đến của Rít là cứu cả hai thế giới mà chẳng cần làm hại ai. Mình rất thích nghịch lý ở đây. Năm xưa chia chìa khóa là để ngăn một người làm liều. Hôm nay cũng nhờ vậy mà hai kẻ chẳng còn chung quan điểm bắt buộc phải nghe nhau nói."
+  },
+  {
+    "segment_id": "053",
+    "expected_filename": "053.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Rít lần lượt nhắc đến những gì Vích To đã trở thành. Một lãnh tụ, một nhà khoa học, một pháp sư đầy quyền năng. Nhưng danh phận cuối anh mang ra thuyết phục ông lại chẳng cần đến chút quyền lực nào cả. Anh là bạn cũ của tôi."
+  },
+  {
+    "segment_id": "054",
+    "expected_filename": "054.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Khi cả đống máy móc bắt đầu chuyển động, ta mới thấy quy mô của phương án Rít chuẩn bị. Đồng đội còn tranh thủ hỏi anh giấu hết từng này đồ trong ga ra kiểu gì. Nhà người ta cuối tuần đem xe đi rửa, nhà này lôi cả tên lửa ra dùng."
+  },
+  {
+    "segment_id": "055",
+    "expected_filename": "055.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Con tàu rời bệ phóng giữa thành phố. Với những người vừa vỗ tay trên sân bóng, đây có lẽ chỉ là một chuyến công tác quen thuộc của Bộ Tứ. Họ đâu biết nếu cuộc gặp sắp tới thất bại, thành phố bên dưới sẽ chẳng còn trận bóng nào nữa."
+  },
+  {
+    "segment_id": "056",
+    "expected_filename": "056.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Còn khoảng hai mươi bốn tiếng. Đội của Rít phải đưa thiết bị tới vị trí thích hợp trên cả hai Trái Đất. Và để làm được việc đó, trước tiên họ phải khiến người ở bên kia chịu tin rằng một con tàu chở theo đại pháo đang đến trong hòa bình."
+  },
+  {
+    "segment_id": "057",
+    "expected_filename": "057.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Ben lập tức diễn thử màn chào hỏi. Rất vui được gặp các bạn, cho bọn tôi lắp khẩu pháo không gian nhé? Nghe anh nói mà mình thấy thương cho bộ phận ngoại giao. Nhất là khi phương án dự phòng của ông bạn đi cùng lại chính là san phẳng nhà người ta."
+  },
+  {
+    "segment_id": "058",
+    "expected_filename": "058.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Nếu bên kia cũng nghĩ như Đum thì sao? Có khi họ đã ra tay trước rồi ấy chứ. Đây là lần thứ hai phim đặt ta vào tình thế phải tin người lạ. Lần trước ta biết Người Nhện là ai. Còn lần này chính những người trên tàu cũng mù tịt về đối phương."
+  },
+  {
+    "segment_id": "059",
+    "expected_filename": "059.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Rít tìm cách phân biệt vật chất thuộc hai thế giới thông qua tần số. Cứ tưởng tượng giữa một căn phòng toàn người nói chuyện, anh lọc bỏ hết giọng của người nhà. Âm thanh còn sót lại sẽ giúp xác định có vị khách nào đã lẻn vào từ trước hay chưa."
+  },
+  {
+    "segment_id": "060",
+    "expected_filename": "060.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Kết quả cho thấy có người từ thực tại khác đã đến đây từ rất lâu. Nếu đang chờ một đạo quân bí mật thì có lẽ bạn sẽ phải dụi mắt. Bởi vấn đề đau đầu nhất của vị khách xuyên vũ trụ này là làm thế nào để dỗ một cậu nhóc."
+  },
+  {
+    "segment_id": "061",
+    "expected_filename": "061.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Hóa ra người mà Rít tìm thấy lại là Sờ Típ, vị đội trưởng từng trao trả những viên đá rồi quyết định ở lại bên Péc Ghi. Sau từng ấy năm chỉ huy đồng đội, giờ anh đang bị chính con trai mình chất vấn đến cứng họng."
+  },
+  {
+    "segment_id": "062",
+    "expected_filename": "062.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Bố người ta đều có mặt, còn bố mẹ mình cứ ru rú trong nhà, hứa lần nào rồi cũng vậy. Người lớn nghe thế sẽ hiểu hai vợ chồng muốn tránh gây chú ý. Nhưng với một đứa trẻ, cái nó nhớ là hôm ấy nhìn về phía phụ huynh lại chẳng thấy bố đâu."
+  },
+  {
+    "segment_id": "063",
+    "expected_filename": "063.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Sờ Típ bảo có biết bao người phải liều cả mạng chỉ để được sống yên ổn như nhà mình. Thằng bé nghe xong liền kết luận, thế thì toàn là mấy người chán ngắt. Đấy, cứu thế giới bao nhiêu lần vẫn thua thằng con trong một cuộc tranh luận kéo dài mười giây."
+  },
+  {
+    "segment_id": "064",
+    "expected_filename": "064.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh giục con đi ngủ sớm để bố mẹ còn kịp gói món quà sinh nhật mà nó phải giả vờ chưa nhìn thấy. Câu đùa nhỏ ấy làm mình tiếc cho hai bố con. Giá họ được tiếp tục lo xem giấu quà chỗ nào thì tốt biết bao."
+  },
+  {
+    "segment_id": "065",
+    "expected_filename": "065.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Péc Ghi cho rằng rồi thằng bé sẽ nguôi. Câu khiến chồng khựng lại là có lẽ lần này như thế vẫn chưa đủ. Lâu nay họ đã cẩn thận đến từng việc nhỏ, đến mức con mình bắt đầu nhận thấy gia đình có điều gì đó khác thường."
+  },
+  {
+    "segment_id": "066",
+    "expected_filename": "066.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh nhắc vợ rằng cuối cùng cả hai cũng có được cuộc sống hằng mơ ước. Đây chính là cái kết mà rất nhiều khán giả từng mong cho anh. Nhưng hãy thử nhìn cái kết ấy từ phía người phụ nữ ngày nào cũng phải giải thích với con vì sao nhà mình cứ phải tránh mặt thiên hạ."
+  },
+  {
+    "segment_id": "067",
+    "expected_filename": "067.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Péc Ghi muốn con biết bố mẹ thật sự là ai. Sờ Típ lo cậu bé còn quá nhỏ để giữ kín một bí mật lớn như vậy. Anh đã chứng kiến bao nhiêu thảm họa chỉ vì một lần lơ là. Còn cô lại đang chứng kiến tuổi thơ của con trôi qua từng ngày."
+  },
+  {
+    "segment_id": "068",
+    "expected_filename": "068.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Cô chọc anh càng già càng bướng. Anh đáp mình đã một trăm hai mươi sáu tuổi rồi, có cố giấu cũng khó. Mình thích cái cách họ vẫn còn trêu được nhau khi bất đồng. Đây là những năm tháng mà ngày trước anh từng nghĩ mình đã vĩnh viễn đánh mất."
+  },
+  {
+    "segment_id": "069",
+    "expected_filename": "069.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Hai người ôm nhau, và chỉ trong vài giây, ta hiểu vì sao anh sẵn sàng giấu thân phận cả đời để giữ mái nhà này. Thế rồi những người mà anh sợ sẽ tìm thấy gia đình mình cuối cùng cũng xuất hiện ngay bên ngoài."
+  },
+  {
+    "segment_id": "070",
+    "expected_filename": "070.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Một cánh cổng mở ra. Có tiếng xin lỗi vì đã làm phiền gia đình. Rồi một giọng khác lạnh lùng sửa lại, căn nhà này đâu thuộc về họ, bởi ngay cả vũ trụ này cũng đâu phải của họ. Cùng một lời chào mà đã thấy rõ đoàn khách chia làm hai phe."
+  },
+  {
+    "segment_id": "071",
+    "expected_filename": "071.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Khoan nhìn xem chuyện gì sẽ xảy ra với gia đình đội trưởng. Có một vị khách khác đã cố cảnh báo họ. Để hiểu vì sao chỉ một đôi vợ chồng và đứa con lại khiến cả đoàn người phải kéo tới, ta cần nghe câu chuyện từ phía anh chàng ấy."
+  },
+  {
+    "segment_id": "072",
+    "expected_filename": "072.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Một cuộc gặp mà chỉ cần nhìn thấy người đứng ngoài cửa, chủ nhà đã đủ lý do để đóng sập nó lại. Lô Ki, vị thần lừa lọc từng khiến cả đội siêu anh hùng phải tập hợp để đối phó, giờ lại đến tận nhà chào hỏi hết sức lịch sự."
+  },
+  {
+    "segment_id": "073",
+    "expected_filename": "073.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Sờ Típ muốn biết chuyện quái gì đang xảy ra. Lô Ki thì liên tục nhấn mạnh thời gian chẳng còn bao nhiêu, anh phải tin tôi. Nếu được chọn một người trong cả vũ trụ để giao nhiệm vụ khiến đội trưởng tin mình, chắc anh này đứng gần cuối danh sách."
+  },
+  {
+    "segment_id": "074",
+    "expected_filename": "074.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Lô Ki biết chuyện mình xuất hiện ở đây nghe rất vô lý. Nhưng nếu vị đội trưởng đang ở một thế giới vốn chẳng thuộc về anh, vậy tại sao một kẻ như Lô Ki lại không thể đứng trong phòng khách nhà anh được? Lần này lý lẽ của thần lừa lọc rất khó bác bỏ."
+  },
+  {
+    "segment_id": "075",
+    "expected_filename": "075.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Hóa ra cả hai đều từng đi chệch khỏi con đường định sẵn. Lô Ki còn bị cơ quan quản lý thời gian bắt về vì chuyện đó. Sờ Típ biết đến tổ chức này, nên chỉ cần nghe mấy chữ ấy thôi cũng đủ hiểu chuyện hôm nay nghiêm trọng đến mức nào."
+  },
+  {
+    "segment_id": "076",
+    "expected_filename": "076.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Lô Ki giải thích công việc hiện giờ là giữ cho đa vũ trụ cân bằng. Mà cuộc sống của gia đình này đang khiến thế cân bằng ấy bị đe dọa. Sờ Típ phản ứng ngay. Chẳng lẽ lại có ai đó muốn bảo vợ chồng anh rằng số phận đã an bài rồi?"
+  },
+  {
+    "segment_id": "077",
+    "expected_filename": "077.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Điều bất ngờ là Lô Ki cũng chẳng ưa gì cái gọi là định mệnh. Anh đến để cho họ quyền lựa chọn. Rồi anh còn phải xin phép ngồi xuống. Rất lâu rồi ta mới thấy vị thần từng bắt cả đám đông quỳ gối lại dè dặt như thế trước một gia đình."
+  },
+  {
+    "segment_id": "078",
+    "expected_filename": "078.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh đang ở trong một vũ trụ khép kín, phức tạp đến mức chỉ cần một thay đổi cũng khó lường hết hậu quả. Hai vợ chồng đã cố giấu danh tính, tránh thu hút sự chú ý. Nhưng im lặng đến đâu cũng chẳng thể xóa được việc họ thực sự tồn tại ở đây."
+  },
+  {
+    "segment_id": "079",
+    "expected_filename": "079.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Tạm thời họ vẫn an toàn. Còn tương lai thì ngay Lô Ki cũng chẳng thể đoán chắc, anh chỉ hứa sẽ hết sức bảo vệ cả nhà. Câu hỏi của Sờ Típ lúc này cũng là điều mình tò mò nhất. Sau tất cả những gì từng xảy ra, sao anh lại muốn giúp chúng tôi?"
+  },
+  {
+    "segment_id": "080",
+    "expected_filename": "080.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Lô Ki thú nhận mình từng là một kẻ vô cùng ích kỷ. Giờ anh đã nhìn thấy những gì Sờ Típ phải đánh đổi. Hai người từng đứng ở hai đầu chiến tuyến, vậy mà kẻ hiểu rõ nhất nỗi cô độc của người lính già lại là vị thần từng muốn thống trị anh."
+  },
+  {
+    "segment_id": "081",
+    "expected_filename": "081.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Theo Lô Ki, hai người xứng đáng được tự viết tiếp câu chuyện của mình. Anh hiểu cảm giác bị người khác viết sẵn kết cục rồi bắt mình phải diễn cho đúng. Món quà anh muốn trao cho gia đình này cũng chính là thứ anh đã phải đấu tranh mới giành được."
+  },
+  {
+    "segment_id": "082",
+    "expected_filename": "082.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Nhưng nếu những kẻ kia tìm tới, câu chuyện có thể kết thúc trước cả khi bắt đầu. Cách Lô Ki hạ giọng ở đây khiến lời cảnh báo đáng tin hơn hẳn. Anh biết một điều mà gia đình này chưa biết. Ngoài kia có người đã lần ra dấu vết của họ."
+  },
+  {
+    "segment_id": "083",
+    "expected_filename": "083.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Trở lại cuộc đối mặt với nhóm Rít, Sờ Típ nhấn mạnh vợ chồng anh đã sống kín đáo suốt bao năm. Phải chăng nhà khoa học cho rằng chính họ đã gây ra vụ xâm thực? Nếu đúng vậy thì màn gõ cửa này chẳng khác nào đến tận nhà kết tội."
+  },
+  {
+    "segment_id": "084",
+    "expected_filename": "084.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Đáng chú ý là Rít thừa nhận nếu chỉ vì họ có mặt ở đây, va chạm đáng lẽ đã xảy ra từ rất lâu. Tác động của họ có thể cực kỳ nhỏ. Cái anh muốn tìm hiểu là ngay lúc này vị đội trưởng có còn là mối nguy hay không."
+  },
+  {
+    "segment_id": "085",
+    "expected_filename": "085.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Vấn đề nằm ở mấy chữ ngay lúc này. Trong khi Rít muốn kiểm tra giả thuyết, người đi cùng đã sẵn sàng hành động. Một vị khách sống ngoài dòng thời gian bỗng trở thành quân bài mà ai cũng muốn giành lấy trước khi thế giới của mình tan biến."
+  },
+  {
+    "segment_id": "086",
+    "expected_filename": "086.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Sờ Típ nghe thấy cụm từ cả sáu người thì lập tức hỏi lại. Ben cũng chẳng vòng vo, miễn đừng ai ra tay trước là được. Màn giới thiệu mà hai bên đều phải mở đầu bằng chuyện đừng đánh nhau thì thường chỉ có một kiểu kết thúc."
+  },
+  {
+    "segment_id": "087",
+    "expected_filename": "087.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Su vẫn muốn ngồi xuống thương lượng. Có người lại nhắc rằng cái giá của cuộc nói chuyện kéo dài ấy có thể là chính Trái Đất của họ. Lần này mình đứng về phía Su. Chỉ ít phút trước, ta đã thấy hậu quả của việc hai bên chẳng ai chịu nhường ai."
+  },
+  {
+    "segment_id": "088",
+    "expected_filename": "088.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Péc Ghi lên tiếng bảo vệ chồng. Anh ấy đã cứu thế giới bao nhiêu lần. Và câu đáp lại nghe lạnh đến rợn người. Có cứu thì cũng đâu phải thế giới của chúng tôi. Bao nhiêu chiến công bỗng chẳng còn giá trị chỉ vì người được cứu ở bên kia ranh giới."
+  },
+  {
+    "segment_id": "089",
+    "expected_filename": "089.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Đến lúc nhận ra trước mặt mình là Bộ Tứ Siêu Đẳng, Sờ Típ mới thắc mắc tại sao đếm đi đếm lại thành sáu. Mấy câu trêu nhau về tên đội làm căn phòng bớt ngột ngạt đôi chút. Và anh tranh thủ chút thời gian ít ỏi ấy cho một việc rất riêng."
+  },
+  {
+    "segment_id": "090",
+    "expected_filename": "090.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh hỏi đối phương có biết bay, kéo dài cơ thể hay bắn tia từ mắt không. Nghe y hệt một ông bố đang tìm hiểu tiết mục cho tiệc sinh nhật. Bởi để con mình chịu theo người lạ đi, anh cần kể được một câu chuyện khiến thằng bé an tâm."
+  },
+  {
+    "segment_id": "091",
+    "expected_filename": "091.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Bố có nhiệm vụ phải hoàn thành, con trai cho bố một miếng bánh nhé. Lời nhờ vả quá đỗi bình thường, cho tới khi ta nhớ ra anh còn chưa kịp cùng con tổ chức trọn vẹn một buổi sinh nhật. Sờ Típ đã dành cả đời để nói lời tạm biệt vội vàng thế này."
+  },
+  {
+    "segment_id": "092",
+    "expected_filename": "092.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh nói yêu con. Còn cậu nhóc cuối cùng cũng nghe được cái tên mà bấy lâu nay bố mẹ luôn giấu. Biệt đội siêu anh hùng. Ước muốn được biết bố làm gì đã thành hiện thực đúng vào lúc cậu chỉ cần bố ở nhà nhất."
+  },
+  {
+    "segment_id": "093",
+    "expected_filename": "093.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Hãy nhìn Péc Ghi khi nghe những lời ấy. Đầu phim cô đã muốn con được biết sự thật. Nhưng chắc chắn đây chẳng phải cách cô tưởng tượng ra cuộc trò chuyện đó. Mình thấy chỉ một ánh nhìn của cô đã kể đủ cái giá của việc làm người thân của một người hùng."
+  },
+  {
+    "segment_id": "094",
+    "expected_filename": "094.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Sau khi tên phim hiện lên, đoàn người rời đi mang theo vị khách đến từ một thực tại khác. Bây giờ thử nhớ lại lời hứa của Lô Ki. Anh đã nói sẽ cố bảo vệ họ đến cùng. Vậy anh ở đâu khi người ta tìm đến căn nhà ấy?"
+  },
+  {
+    "segment_id": "095",
+    "expected_filename": "095.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Đặt ánh mắt của Đum cạnh gương mặt Sờ Típ, phim gợi lên một sự tương phản rất rõ. Một người từng mất gia đình, một người vừa có được gia đình bằng cách bước ra khỏi dòng thời gian của mình. Và phía sau họ có kẻ đang phải gồng mình giữ mọi thứ tồn tại."
+  },
+  {
+    "segment_id": "096",
+    "expected_filename": "096.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Đó là Lô Ki. Mỗi người đều đang có câu chuyện của riêng mình. Chỉ bằng cách giữ cho những nhánh thời gian tiếp tục tồn tại, anh mới có thể bảo đảm chẳng ai bị bóp nghẹt từ trước khi kịp lựa chọn cuộc đời mình."
+  },
+  {
+    "segment_id": "097",
+    "expected_filename": "097.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Mình từng nghĩ được ngồi trên ngai là cái kết mỹ mãn cho một người suốt đời muốn làm vua. Đến lúc nhìn hai tay Lô Ki bận giữ lấy những dòng thời gian mới thấm. Có ngôi vua nào mà người ngồi trên ấy lại ao ước được buông tay đến thế?"
+  },
+  {
+    "segment_id": "098",
+    "expected_filename": "098.wav",
+    "section": "act1",
+    "emotion_tone": "engaging",
+    "narration_text": "Còn ở một nơi khác, vị thần sấm từng vào sinh ra tử cùng Lô Ki cũng đang đau đầu vì chuyện gia đình. Ngày trước Thor chỉ cần nhấc búa lên rồi đi. Bây giờ trước khi ra trận, anh còn phải chắc chắn ở nhà có người trông con."
+  },
+  {
+    "segment_id": "099",
+    "expected_filename": "099.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Mối nguy lần này liên quan đến cả thế giới của họ. Cô bé Lớp nghe người lớn bàn chuyện thì muốn được tham gia ngay. Con gái nuôi của thần sấm quả nhiên rất giống bố ở một điểm. Càng bảo nguy hiểm lại càng muốn đi xem thử."
+  },
+  {
+    "segment_id": "100",
+    "expected_filename": "100.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Nhưng chuyến này con phải ở lại. Lớp được nhờ trông chừng Van Ki Ri và những người khác. Mình thích cách người lớn giao cho bé một nhiệm vụ ở nhà. Với một đứa trẻ cứ nghĩ mình đủ sức đi cứu mọi người, được nhờ bảo vệ ai đó dễ chịu hơn bị gạt ra ngoài nhiều."
+  },
+  {
+    "segment_id": "101",
+    "expected_filename": "101.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Một lời yêu con nghe rất đỗi quen thuộc. Từ đầu phim tới đây, đã có mấy người lớn phải tìm cách nói câu này sao cho lũ trẻ đừng nhận ra mình đang sợ. Và đến lượt Thor cũng phải trả lời câu hỏi khó nhất của một người làm cha."
+  },
+  {
+    "segment_id": "102",
+    "expected_filename": "102.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Tất nhiên bố sẽ về, xong việc là bố về ngay. Lời hứa của Thor vừa dứt, phim đưa ta tới một căn hộ ở Niu Oóc. Cũng có một ông bố sắp phải đi làm nhiệm vụ, chỉ khác là con gái ông đã lớn và thuộc lòng mọi chiêu đánh trống lảng của bố."
+  },
+  {
+    "segment_id": "103",
+    "expected_filename": "103.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đây là Sờ Cốt Lang, tức Người Kiến. Anh lúng túng thừa nhận với con gái là chính mình cũng chẳng hiểu chuyện gì đang xảy ra. Hình ảnh một siêu anh hùng vừa phải giải thích nguy cơ tận thế vừa loay hoay trong bếp làm mình bật cười."
+  },
+  {
+    "segment_id": "104",
+    "expected_filename": "104.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Ca Si chỉ muốn bố bảo mấy người bạn siêu anh hùng của bố đừng lôi ông đi nữa. Hay đội trưởng xuống thế luôn cho con đi. Hai bố con còn hẹn nhau ăn một bữa thật to, làm bánh rồi ngồi kể chuyện cho nhau nghe cơ mà."
+  },
+  {
+    "segment_id": "105",
+    "expected_filename": "105.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Cô bé thừa biết bố sẽ nói gì. Những chuyện ấy cô nghe đến thuộc lòng, nhất là sau khi ông cho xuất bản cả một cuốn sách về đời mình. Sờ Cốt vẫn tranh thủ khoe sách bán chạy lắm. Đúng kiểu ông bố nói gì cũng phải tranh phần thắng ở câu cuối cùng."
+  },
+  {
+    "segment_id": "106",
+    "expected_filename": "106.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Nhớ nhé, bánh phải làm bằng trứng thật đấy. Ca Si ôm bố, ước hai người có thể có trọn một ngày bên nhau. Chiếc bánh nghe như một chi tiết thừa nhưng các bạn hãy nhớ lấy. Chính nó sẽ trở thành điều quan trọng nhất trong cuộc gọi giữa hai cha con sau này."
+  },
+  {
+    "segment_id": "107",
+    "expected_filename": "107.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Sờ Cốt cũng muốn thế, nhưng hôm nay bố phải làm thành viên Biệt đội siêu anh hùng. Nghe anh tự hào giới thiệu mới thấy cái tên ấy quý giá thế nào. Quý đến mức ở bên kia thành phố, hai nhóm người lớn đang cãi nhau xem ai được phép dùng nó."
+  },
+  {
+    "segment_id": "108",
+    "expected_filename": "108.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Theo một bên, chẳng hiểu sao Sam Uyn Sơn có khiên mà lại không hiểu cái lý đơn giản thế này. Nếu anh lập một đội rồi cũng đặt tên là Biệt đội siêu anh hùng thì người ta biết gọi ai? Vâng, vũ trụ sắp va nhau mà tên thương hiệu vẫn phải phân chia cho rõ."
+  },
+  {
+    "segment_id": "109",
+    "expected_filename": "109.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đang bận cãi lý, họ mới phát hiện có thêm một cuộc khủng hoảng ngoài không gian. Câu đầu tiên là tại sao chẳng ai báo cho chúng ta biết? Anh chàng phụ trách liên lạc chống chế rằng mình đã nói rồi. Hóa ra muốn cứu thế giới cũng phải chịu khó đọc tin nhắn nhóm."
+  },
+  {
+    "segment_id": "110",
+    "expected_filename": "110.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Nhìn sang bên Sam thì có cả Người Kiến lẫn thần sấm. Phía bên này kiểm kê một hồi thấy đội mình đông người giỏi đột nhập, ám sát. Vậy lấy ai đối phó với một thứ đang rơi từ ngoài không gian xuống? Cũng may vẫn còn một người có sức mạnh vượt xa tất cả."
+  },
+  {
+    "segment_id": "111",
+    "expected_filename": "111.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Trước khi nhắc tới nhân vật chủ lực, ta được nghe thêm một vòng tranh luận về tên đội. Mình thích nhất vẻ nghiêm túc của ông chú Vệ Binh Đỏ. Với ông, chỉ cần thay đổi cách gọi một chút là có thể giải quyết cả mớ tranh chấp bản quyền."
+  },
+  {
+    "segment_id": "112",
+    "expected_filename": "112.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Trong lúc người ta đang nói về chuyện ra mắt và quyền sử dụng tên, ngoài trời đã có thứ cần họ giải quyết ngay. Lợi thế lớn nhất của đội này là Bóp, hay còn được biết đến với cái tên Sen Tri. Một người có sức mạnh gần như chẳng thấy giới hạn."
+  },
+  {
+    "segment_id": "113",
+    "expected_filename": "113.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Có điều sức mạnh ấy đi kèm với tình trạng tâm lý rất thất thường. Ép Bóp chiến đấu lúc chưa sẵn sàng có khi còn nguy hiểm hơn thứ mà họ định nhờ anh đối phó. Thành ra người mạnh nhất đội cũng là người mà cả nhóm phải để mắt chăm sóc kỹ nhất."
+  },
+  {
+    "segment_id": "114",
+    "expected_filename": "114.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Bên Sam đã bắt được tín hiệu một con tàu khác thường đi vào khí quyển. Trong mắt người này đó là vật thể chưa xác định. Trong mắt người khác thì đơn giản là một con tàu trông cực kỳ ngầu. Sam chưa kịp tiếp cận đã có người gọi tới chất vấn."
+  },
+  {
+    "segment_id": "115",
+    "expected_filename": "115.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Nhận ra người ở đầu dây bên kia, Sam lập tức thấy phiền. Từ chỗ đáng lẽ phải trao đổi thông tin về vị khách lạ, hai bên lại chuyển sang tranh luận ai có quyền nhận nhiệm vụ này. Càng nghe càng hiểu vì sao cho đến giờ họ vẫn hoạt động riêng."
+  },
+  {
+    "segment_id": "116",
+    "expected_filename": "116.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Sam quyết định tự đi xem rồi sẽ báo lại, sau đó chủ động ngắt liên lạc. Đang bay giữa trời mà bị gọi tranh việc thì đúng là khó chịu. Nhưng chỉ vài giây nữa thôi, mình cá anh sẽ ước phải chi lúc nãy chịu giữ máy thêm một chút."
+  },
+  {
+    "segment_id": "117",
+    "expected_filename": "117.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đích đến ở ngay trước mắt thì con tàu gặp sự cố. Dưới đó là cả thành phố đông người, còn trên này hệ thống liên tục báo động. Bây giờ ưu tiên hàng đầu là làm sao để cái khối khổng lồ này đừng rơi thẳng xuống một tòa nhà."
+  },
+  {
+    "segment_id": "118",
+    "expected_filename": "118.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Bên trong khoang, Ben cố giữ mọi thứ ổn định. Và đến đây hai mạch truyện mới thực sự gặp nhau. Thứ Sam đuổi theo từ nãy chính là phương tiện đưa gia đình Rít sang thế giới của anh. Màn chào hỏi thân thiện mà họ tập trước trên đường coi như phá sản."
+  },
+  {
+    "segment_id": "119",
+    "expected_filename": "119.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Giữa cảnh hỗn loạn, một vị khách cầm búa xuất hiện và đòi biết họ là ai. Nhìn từ phía Thor thì hoàn toàn có lý. Một nhóm người lạ mặt đi tàu xuyên không gian xuất hiện ngay lúc thế giới của anh có biến, trên tàu lại chở theo vũ khí."
+  },
+  {
+    "segment_id": "120",
+    "expected_filename": "120.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Thor dọa sẽ tháo tung con tàu nếu họ không chịu khai. Vừa rồi còn ân cần hứa với con gái sẽ về sớm, giờ giọng anh đã đổi hẳn. Mình nghĩ lời hứa ấy cũng là lý do vị thần này chẳng có chút kiên nhẫn nào cho một cuộc thương lượng kéo dài."
+  },
+  {
+    "segment_id": "121",
+    "expected_filename": "121.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Thế rồi Thor nhìn thấy một người đáng lẽ chẳng thể có mặt ở đây. Tất cả sự hùng hổ bỗng biến mất. Đôi khi cái hay nhất của một màn tái ngộ là cho người ta vài giây để tự hỏi, liệu mình có đang nhìn nhầm hay không?"
+  },
+  {
+    "segment_id": "122",
+    "expected_filename": "122.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Cuối cùng cũng có người nói rất vui được gặp lại. Sự xuất hiện của Sờ Típ mang đến cho đoàn khách thứ mà mọi giải thích khoa học của Rít đều khó đem lại ngay được. Một người quen đủ để bên kia chịu hạ vũ khí xuống mà nghe họ nói."
+  },
+  {
+    "segment_id": "123",
+    "expected_filename": "123.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Tin đội trưởng trở về kéo mọi người đến cùng một chỗ. Đáng lẽ đây phải là dịp đoàn tụ vui nhất sau bao nhiêu năm xa cách. Chỉ có một người vừa mừng vì được gặp lại bạn, vừa phải cúi xuống xem mình đang cầm cái gì trên tay."
+  },
+  {
+    "segment_id": "124",
+    "expected_filename": "124.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đó là Sam. Sờ Típ đã trao khiên cho anh mà. Đúng, nhưng người trao khiên lúc ấy đã là một ông lão. Còn vị đội trưởng vừa bước vào vẫn trẻ trung khỏe mạnh. Cứ thử tưởng tượng sếp cũ trao chức cho bạn xong hôm sau đi làm trở lại xem."
+  },
+  {
+    "segment_id": "125",
+    "expected_filename": "125.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Sam còn tính đến chuyện nhờ bác sĩ lạ khôi phục nguyên trạng. Cả cảnh này buồn cười vì ai cũng tưởng người kia muốn lấy lại một thứ gì đấy, trong khi chính Sờ Típ đã quá mệt mỏi với chuyện phải làm biểu tượng cho người khác rồi."
+  },
+  {
+    "segment_id": "126",
+    "expected_filename": "126.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Cuộc trò chuyện chuyển sang vợ con. Cậu con trai của Sờ Típ được đặt tên là Giêm, cùng tên với người bạn thân nhất của bố. Chi tiết ấy khiến mình thấy quãng thời gian anh sống ở nơi khác bỗng gần lại. Anh chưa từng bỏ những người bạn cũ ở phía sau."
+  },
+  {
+    "segment_id": "127",
+    "expected_filename": "127.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đến phần Rít trình bày kế hoạch. Nếu bắn vào vật chất, khẩu pháo có thể gây ra sức phá hủy khủng khiếp. Nhưng nếu nhắm đúng một điểm trong khoảng không giữa hai hành tinh, năng lượng giải phóng sẽ đẩy chúng ra xa nhau. Khác biệt nằm ở chỗ ngắm vào đâu."
+  },
+  {
+    "segment_id": "128",
+    "expected_filename": "128.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đấy là lý do anh cần sự hợp tác từ bên này. Chỉ nghe đến chuyện có người mang đại pháo đến gần nhà là ai cũng muốn biết nó có bắn trúng mình không. Huống chi người nắm quyền khai hỏa cùng anh lại là một ông vua chẳng mấy coi trọng mạng sống của họ."
+  },
+  {
+    "segment_id": "129",
+    "expected_filename": "129.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Rít và Su có chung niềm tin rằng hai bên có thể phối hợp. Nhưng làm sao biết đối phương sẽ giữ lời khi mọi người còn chẳng quen nhau? Câu hỏi nghe hợp lý đến mức Rít cũng khó lòng trả lời thay cho người đã trực tiếp sống cùng các vị anh hùng này."
+  },
+  {
+    "segment_id": "130",
+    "expected_filename": "130.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Sờ Típ đứng ra bảo đảm. Chính nhóm người đang ngồi đây từng bảo vệ gia đình, bạn bè và thế giới của anh. Đây mới là lúc việc anh có mặt trên con tàu phát huy tác dụng. Rít biết cách tách hai hành tinh. Còn anh biết cách kéo hai nhóm người lại gần nhau."
+  },
+  {
+    "segment_id": "131",
+    "expected_filename": "131.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Vẫn còn một trở ngại. Ông bạn của Rít ăn mặc đúng kiểu nhân vật mà mỗi lần xuất hiện thì người ta phải gọi đội siêu anh hùng tới xử lý. Màn so sánh với một ông phù thủy nổi tiếng khiến cả phòng bớt căng, nhưng nỗi ngờ vực dành cho Đum thì vẫn còn."
+  },
+  {
+    "segment_id": "132",
+    "expected_filename": "132.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Rít giải thích vai trò của những khẩu pháo. Mọi ánh mắt lại dồn về phía Sờ Típ chờ anh quyết định. Và lần đầu tiên sau khi trở lại, anh phải nói rõ cho bạn bè hiểu một chuyện. Cái người mà họ đang chờ ra lệnh đã nghỉ hưu từ lâu rồi."
+  },
+  {
+    "segment_id": "133",
+    "expected_filename": "133.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Có đến mấy vị đội trưởng ở đây, sao lại hỏi tôi? Điều mình thích là Sờ Típ từ chối rất dứt khoát. Anh đâu còn mặc quân phục, đâu còn làm việc này nữa. Thế nhưng chỉ cần anh bước vào phòng là mọi người lại vô thức giao gánh nặng ấy cho anh."
+  },
+  {
+    "segment_id": "134",
+    "expected_filename": "134.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Ở nhóm bên kia, Bóp cũng đang phải đối mặt với một kỳ vọng tương tự. Anh sợ mình gây nguy hiểm cho vô số người. Bạn bè trấn an rằng họ vẫn ở bên anh. Với một người đã từng mất kiểm soát thì lời động viên ấy quý hơn nhiều so với việc được khen mạnh."
+  },
+  {
+    "segment_id": "135",
+    "expected_filename": "135.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Nghe nhắc tới chuyện cần bảo vệ một khẩu pháo, anh bắt đầu hỏi cụ thể hơn. Thử nhìn cách những người xung quanh trò chuyện với Bóp. Ai cũng muốn anh giúp sức nhưng lại phải hết sức thận trọng, bởi chỉ một câu thúc ép cũng có thể khiến anh thu mình lại."
+  },
+  {
+    "segment_id": "136",
+    "expected_filename": "136.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Ba khẩu pháo, vừa đủ để chia đội. Đang bàn gọi ai thì người được nhắc tên đã có mặt. Tình thế mà cả hai nhóm cố tránh từ đầu ngày cuối cùng cũng xảy ra. Hai đội cùng nhận mình là Biệt đội siêu anh hùng nay phải đứng chung một căn phòng."
+  },
+  {
+    "segment_id": "137",
+    "expected_filename": "137.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Cứ tưởng màn tranh giành tên tuổi sẽ nổ ra. May mà đến lúc thật sự nhìn thấy nhau, họ cũng biết hiện tại chẳng phải lúc lôi bản quyền ra cãi. Cả hai bên đều cần một lý do đủ tốt để đồng ý hợp tác mà vẫn giữ được chút thể diện."
+  },
+  {
+    "segment_id": "138",
+    "expected_filename": "138.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Và người đứng ra nói về đoàn kết lại chính là Thor, người từng nhìn cả đội tan rã. Ông từng đối đầu với những chiến binh xuất sắc, giờ tin rằng hợp sức lại thì họ còn mạnh hơn. Nghe có vẻ sến, nhưng chỉ chốc nữa ông sẽ có dịp chứng minh."
+  },
+  {
+    "segment_id": "139",
+    "expected_filename": "139.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Thor nhắc mọi người đừng vội kết luận. Bản thân anh đâu có xa lạ gì với chuyện hai anh em từng chĩa vũ khí vào nhau. Nếu được quay lại, có lẽ anh sẽ chọn xử lý khác đi. Một lời thú nhận rất thật từ người vẫn thường giải quyết vấn đề bằng búa."
+  },
+  {
+    "segment_id": "140",
+    "expected_filename": "140.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh cố nâng tinh thần đồng đội, kêu gọi mọi người tin vào một phép màu. Nhưng nghe kỹ thì có vẻ người cần phép màu nhất lại chính là Thor. Vừa xa con gái, vừa nhớ em trai, anh vẫn phải làm ra vẻ mình biết chính xác tiếp theo cần làm gì."
+  },
+  {
+    "segment_id": "141",
+    "expected_filename": "141.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Với Thor, người thân giờ có khi ở tận một vũ trụ khác. Tưởng xa xôi như vậy là hết cơ hội gặp lại, thế mà người bạn tưởng đã già đi ngay trước mắt anh nay lại đứng ở đây. Sờ Típ còn chưa hết bối rối đã có một người muốn gặp riêng."
+  },
+  {
+    "segment_id": "142",
+    "expected_filename": "142.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đó là Y lê na, em gái Na ta sa. Cô ngập ngừng hồi lâu rồi chỉ nói muốn anh biết rằng chị ấy là gia đình của cô. Ngày trước, khi cả đội cùng nhau đau buồn vì mất Góa Phụ Đen, có một cô em gái thậm chí còn chẳng biết chị đã đi đâu."
+  },
+  {
+    "segment_id": "143",
+    "expected_filename": "143.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Được gặp anh là vinh hạnh của tôi. Câu ấy khiến mình bất ngờ vì người nói là cô gái thường dùng giọng mỉa mai để che cảm xúc. Đứng trước bạn thân của chị, cô dường như cũng được gặp lại một phần cuộc đời của chị mà mình chưa từng biết."
+  },
+  {
+    "segment_id": "144",
+    "expected_filename": "144.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Còn với Thor, điều khó tin là Lô Ki vẫn còn sống. Thật ra người em lắm chiêu sống sót thì anh chẳng lạ. Chuyện khiến anh kinh ngạc là cậu ấy lại muốn giúp đỡ người khác. Câu đùa ấy nghe rất đúng kiểu một ông anh chưa bao giờ hết thương em."
+  },
+  {
+    "segment_id": "145",
+    "expected_filename": "145.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Khi nghe về cái cây liên kết các vũ trụ, Thor lập tức nghĩ nếu tìm được em mình thì sẽ có hy vọng. Rắc rối là nơi Lô Ki đang ở chẳng có địa chỉ cụ thể. Muốn gặp người canh giữ mọi dòng thời gian, trước hết phải tìm đường ra khỏi thế giới quen thuộc."
+  },
+  {
+    "segment_id": "146",
+    "expected_filename": "146.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Vị thần sấm nhận phần đi tìm phép màu. Một người chưa muốn quay lại làm anh hùng lại sắp phải lên đường cùng anh. Mình rất thích cách hai người bạn cũ trò chuyện ở đây. Chẳng ai cần nhắc nhau ngày trước đã cùng chiến đấu oanh liệt ra sao."
+  },
+  {
+    "segment_id": "147",
+    "expected_filename": "147.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Cái họ bận tâm là bài diễn thuyết vừa rồi có ổn không. Câu trả lời lịch sự vòng vo một hồi mới đi đến kết luận chẳng ổn lắm. Chỉ có bạn lâu năm mới đủ gan dập tắt sự tự hào của thần sấm ngay sau màn phát biểu hùng hồn như vậy."
+  },
+  {
+    "segment_id": "148",
+    "expected_filename": "148.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Trong lúc từng đội chuẩn bị lên đường, góc nhìn hạ xuống thành phố. Giữa những tòa nhà quen thuộc, người ta ngước lên nhìn bầu trời. Phim chỉ dành vài giây cho những người dưới đất, nhưng cũng đủ nhắc ta ai sẽ lãnh đủ nếu các đội thất bại."
+  },
+  {
+    "segment_id": "149",
+    "expected_filename": "149.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Các phương tiện bắt đầu tách hướng. Để khỏi lẫn giữa từng ấy gương mặt, cứ nhớ ba việc. Phải kiếm đủ năng lượng cho những khẩu pháo, phải thuyết phục những người đang giữ nó chịu hợp tác, và phải tìm được Lô Ki trước khi mọi thứ lao vào nhau."
+  },
+  {
+    "segment_id": "150",
+    "expected_filename": "150.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Nhóm của Sam tiếp cận một thế giới phủ đầy dấu vết tàn phá. Mảnh vỡ ở đây nhiều tới mức chỉ riêng việc lái tàu qua cũng đã đủ toát mồ hôi. Và khi họ tìm thấy tín hiệu năng lượng cần thiết, khán giả bắt đầu nhận ra một nơi quen thuộc."
+  },
+  {
+    "segment_id": "151",
+    "expected_filename": "151.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đây chính là thế giới của những dị nhân chúng ta gặp ở đầu phim. Cái nơi mà Lô Gan cùng Đét Pun đã liều cả mạng để bảo vệ. Nhìn quang cảnh tan hoang, ta mới thấy khoảng cách giữa hai việc sống sót qua thảm họa và sống tiếp sau thảm họa lớn đến mức nào."
+  },
+  {
+    "segment_id": "152",
+    "expected_filename": "152.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đum giải thích nơi này từng trải qua một cuộc xâm thực. Ông ngạc nhiên vì người ta vẫn bám trụ được tới giờ. Nghe ông kể, mình có cảm giác ông đang xem xét kết quả một thí nghiệm. Trong khi dưới chân họ là nhà của những con người vừa mất gần như tất cả."
+  },
+  {
+    "segment_id": "153",
+    "expected_filename": "153.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Sam muốn cả đội tập trung lấy năng lượng cho khẩu pháo. Còn Đum lại tách ra, bảo cứ để ông lo việc của mình. Khuyên một người chuyên sử dụng hắc thuật đừng đi lung tung có vẻ hơi thừa, nhưng chỉ lát nữa thôi ta sẽ hiểu tại sao Sam lại lo."
+  },
+  {
+    "segment_id": "154",
+    "expected_filename": "154.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đum tiến vào sâu hơn. Đây là điểm khiến mình bắt đầu nghi ngờ chuyến đi của ông. Nếu thật sự muốn mọi việc nhanh gọn thì ở bên cạnh bảo vệ nhóm đang làm nhiệm vụ sẽ hợp lý hơn. Thứ gì trong đống đổ nát ấy lại đáng để ông tự tìm đến vậy?"
+  },
+  {
+    "segment_id": "155",
+    "expected_filename": "155.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Trong khi đó, Rít vận dụng khả năng co giãn để thăm dò xung quanh. Ở một nơi mà gần như góc nào cũng bị che khuất, có thể nhìn qua bên kia vật cản mà chẳng cần đưa cả người sang đúng là lợi thế. Tiếc rằng chủ nhà cũng đang quan sát họ."
+  },
+  {
+    "segment_id": "156",
+    "expected_filename": "156.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Cả nhóm còn đang nhắc nhau tập trung thì có người ra nghênh đón. Và đây là lúc câu hỏi tưởng như quá bi quan của Ben trên tàu trở thành hiện thực. Nhỡ người ta đã từng gặp những vị khách từ Trái Đất khác và chẳng muốn gặp thêm lần nào nữa thì sao?"
+  },
+  {
+    "segment_id": "157",
+    "expected_filename": "157.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Gambit xuất hiện, ánh tím rực lên trong tay. Nhóm Sam vội giải thích họ chẳng đến để làm hại ai. Anh đáp rằng đám người lần trước cũng nói y như vậy. Chỉ một câu thôi đã khiến toàn bộ lời giải thích được chuẩn bị công phu trở nên vô dụng."
+  },
+  {
+    "segment_id": "158",
+    "expected_filename": "158.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Người này chào anh chàng cao su, người kia cũng chào lại. Khách sáo được đúng vài giây là hai bên chuyển sang giao tiếp bằng thứ ngôn ngữ ai cũng hiểu. Mà nếu đã biết Gambit có thể truyền năng lượng vào đồ vật, tốt nhất đừng đứng gần bất cứ thứ gì anh vừa chạm vào."
+  },
+  {
+    "segment_id": "159",
+    "expected_filename": "159.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đòn đánh của Gambit khiến khoảng cách tưởng an toàn cũng chẳng còn an toàn nữa. Cứ nhìn hướng đối phương giơ tay để né là chưa đủ, bởi ngay cả chỗ vừa đáp xuống cũng có thể phát nổ. Thế mà anh chàng vẫn đủ thong thả để hỏi đối thủ chỉ có vậy thôi à?"
+  },
+  {
+    "segment_id": "160",
+    "expected_filename": "160.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Mình thích việc phim để trận đánh diễn ra giữa những gì còn sót lại của thế giới cũ. Đối với nhóm Sam, đây là chướng ngại phải vượt qua trên đường cứu người. Còn với Gambit, thêm một lần để người lạ đi qua có thể đồng nghĩa với mất nốt những người bên cạnh."
+  },
+  {
+    "segment_id": "161",
+    "expected_filename": "161.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Hai bên vừa đỡ đòn vừa hét bảo đối phương dừng lại. Câu đáp là anh dừng trước đi. Tưởng đâu hai đứa trẻ giành đồ chơi, nhưng đây cũng chính là nguyên nhân khiến cuộc thương lượng đầu phim đổ vỡ. Ai hạ tay trước sẽ phải đặt mạng mình vào tay người kia."
+  },
+  {
+    "segment_id": "162",
+    "expected_filename": "162.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Rồi giữa cuộc giằng co, cơ hội nói chuyện cuối cùng cũng tới. Rít cần làm nhiều hơn việc chứng minh mình đủ mạnh. Nếu đội của anh giành lấy nguồn năng lượng bằng vũ lực, họ sẽ trở thành đúng loại khách mà các dị nhân sợ gặp nhất."
+  },
+  {
+    "segment_id": "163",
+    "expected_filename": "163.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh tha thiết đề nghị gác lại tranh chấp, giải thích nếu bắn đúng vị trí thì năng lượng sẽ tách các hành tinh ra xa nhau. Để thành công, mọi người phải tin nhau. Đến đây mình chỉ nhớ tới Người Nhện. Giá như lần đó anh cũng được người ta nghe hết lời."
+  },
+  {
+    "segment_id": "164",
+    "expected_filename": "164.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Còn ở phía Đum, một nhà ngoại cảm đang cố đọc suy nghĩ của ông. Người có thể xâm nhập tâm trí kẻ khác bỗng nhận ra chính mình đang bị đối phương dò xét. Đum đã biết về cái giá mà nhóm dị nhân phải trả trong lần va chạm trước."
+  },
+  {
+    "segment_id": "165",
+    "expected_filename": "165.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Ông nhắc họ từng tìm đến một Trái Đất có thể đe dọa mình rồi chọn cách ra tay, bởi tin rằng phía kia chẳng chịu thỏa hiệp. Nghe cứ như ông đang trách họ. Nhưng điều khủng khiếp là Đum thừa nhận nếu vào hoàn cảnh ấy, ông cũng sẽ làm y hệt."
+  },
+  {
+    "segment_id": "166",
+    "expected_filename": "166.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Thứ ông thực sự muốn tìm là một thiết bị có thể dẫn mình tới Siêu Não. Một cỗ máy liên quan đến năng lực ngoại cảm. Vậy là cùng đặt chân tới đây, trong khi người khác lo cấp điện cho đại pháo, Đum lại muốn tìm đến những bộ óc mạnh nhất thế giới này."
+  },
+  {
+    "segment_id": "167",
+    "expected_filename": "167.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Nói về chuyện vừa rồi, ông thản nhiên xin lỗi rồi còn khen cây gậy. Mình thấy đây là kiểu hài lạnh đáng sợ nhất phim. Với người khác, cuộc chạm trán vừa rồi có thể là khoảnh khắc ám ảnh cả đời. Với Đum, nó chỉ là một việc nhỏ trên đường đi."
+  },
+  {
+    "segment_id": "168",
+    "expected_filename": "168.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Quay lại vũ trụ của Bộ Tứ, một đội khác cũng đang bận tìm năng lượng. Từ chiếc xe biết bay cho tới kiến trúc thành phố, thứ gì ở đây cũng khiến khách phương xa thích thú. Đi công tác cứu thế giới mà cứ như được tặng kèm chuyến du lịch tương lai."
+  },
+  {
+    "segment_id": "169",
+    "expected_filename": "169.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Riêng Oóc Cơ lại buột miệng hỏi tại sao phải tới đây khi bên kia cũng có cách cấp năng lượng. Đồng đội vội bảo anh im. Điểm yếu của một liên minh mới thành lập là chẳng ai biết đồng đội mình đã lỡ tiết lộ đến đâu và còn điều gì cần giữ kín."
+  },
+  {
+    "segment_id": "170",
+    "expected_filename": "170.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Khung cảnh bên dưới thay đổi hẳn khi cả nhóm tiến về phía vùng nước. Nguồn năng lượng họ cần liên quan đến một thứ vật chất đủ quý để cả những quốc gia hùng mạnh nhất cũng phải giành nhau quyền khai thác. Và ở đây có đến hai bên cùng nhận chủ quyền."
+  },
+  {
+    "segment_id": "171",
+    "expected_filename": "171.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đúng vị trí tín hiệu phát ra, họ bắt gặp những gương mặt vừa lạ vừa quen. Có người còn ngạc nhiên vì khu vực này giờ lại ngập nước đến vậy. Chuyện thuộc lòng bản đồ ở nhà xem ra chẳng giúp ích gì nhiều khi bước sang nhà hàng xóm."
+  },
+  {
+    "segment_id": "172",
+    "expected_filename": "172.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đội khách vừa than làm siêu anh hùng bao năm chẳng được gì tốt đẹp thì đã phải đứng ra dàn xếp một cuộc đối đầu giữa hai vương quốc. Muốn mượn đồ của người ta mà đến đúng lúc hai nhà đang cãi nhau xem món đồ ấy thuộc về ai. Khó rồi đây."
+  },
+  {
+    "segment_id": "173",
+    "expected_filename": "173.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Một phía là Mờ Ba Ku, vua xứ Oa Kan Đa. Việc đầu tiên sau màn giới thiệu là xác định xem đám người mới tới thực sự đại diện cho ai. Bên kia cũng chẳng chịu lép vế. Chưa kịp nói cần bao nhiêu năng lượng, cả nhóm đã vướng vào nghi thức ngoại giao."
+  },
+  {
+    "segment_id": "174",
+    "expected_filename": "174.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Vừa nghe nhắc đến Báo Đen là những lời tố cáo xâm phạm lãnh thổ, phá vỡ hiệp ước đình chiến lập tức xuất hiện. Hai bên mang theo mối thù có từ trước. Mà thật khó thuyết phục người ta tạm gác thù riêng khi chuyện sống còn của dân mình cũng nằm ngay trước mắt."
+  },
+  {
+    "segment_id": "175",
+    "expected_filename": "175.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Tại sao cứ phải nói chuyện với ông ấy? Vì ông ấy là quốc vương. Thế thì bên chúng tôi cũng có quốc vương đây. Và thế là Na Mo tiến lên. Buổi thương lượng lấy nguyên liệu vừa được nâng cấp thành hội nghị thượng đỉnh, với thành phần trung gian chẳng ai được học qua ngoại giao."
+  },
+  {
+    "segment_id": "176",
+    "expected_filename": "176.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Mọi người cố chen vào can. Thứ họ cần là một lượng Vi Bra Ni Um khổng lồ. Với Oa Kan Đa và vương quốc dưới biển, tài nguyên ấy gắn liền với an nguy của cả dân tộc. Thành ra chỉ nói cho tôi xin một ít để cứu thế giới thì chẳng ai tin."
+  },
+  {
+    "segment_id": "177",
+    "expected_filename": "177.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Cuối cùng cũng có người nói thẳng, nếu các Trái Đất đâm vào nhau thì chẳng bên nào còn thứ gì để tranh giành. Đơn giản, dễ hiểu và hoàn toàn chính xác. Vấn đề là sau khi giải thích xong, ông bạn người đá lại vô tư gọi nhà vua bằng một cái tên hết sức thân mật."
+  },
+  {
+    "segment_id": "178",
+    "expected_filename": "178.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Na Mo quay phắt sang hỏi vừa gọi ta là gì? Ben cố giải thích ở chỗ mình, anh với một người giống hệt ông là bạn bè nên mới gọi như vậy. Đấy, tai nạn thường gặp khi đi xuyên vũ trụ. Bạn thân của mình ở nhà rất có thể là người chẳng ưa mình ở đây."
+  },
+  {
+    "segment_id": "179",
+    "expected_filename": "179.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "May mà màn làm quen khó đỡ ấy cũng có kết quả. Họ đồng ý cung cấp năng lượng cho khẩu pháo. Mình thích cách Ben giải quyết mâu thuẫn bằng một kỷ niệm chẳng hề tồn tại ở thế giới này. Ít ra nó cho thấy ở đâu đó, những người này có thể trở thành bạn."
+  },
+  {
+    "segment_id": "180",
+    "expected_filename": "180.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Niềm vui ngắn chẳng tày gang. Hệ thống cảnh báo mục tiêu đang tái nhập, mọi người phải chuẩn bị đón va chạm. Có được cái gật đầu của hai vị vua đã khó, đưa được thiết bị đến đúng nơi trong tình trạng nguyên vẹn xem ra còn khó hơn nhiều."
+  },
+  {
+    "segment_id": "181",
+    "expected_filename": "181.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Phương tiện đáp xuống giữa vùng đất tan hoang. Trong khi các nhóm khác phải thương lượng hết người này đến người kia, hai người bạn cũ lại đi tìm một lối vào nơi chẳng có đường sá. Và sau bao nhiêu năm, cuối cùng họ cũng có thời gian nói với nhau về chuyện con cái."
+  },
+  {
+    "segment_id": "182",
+    "expected_filename": "182.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Sờ Típ bảo con trai anh mà thấy cảnh này thì mê tít. Cô con gái của Thor cũng thích những chuyến phiêu lưu ngoài vũ trụ và đặc biệt khoái mấy trận chiến. Nghe hai ông bố hào hứng kể về con, tự nhiên mình nghĩ giá họ gặp nhau ở buổi họp phụ huynh thì vui biết mấy."
+  },
+  {
+    "segment_id": "183",
+    "expected_filename": "183.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đứa nhỏ bao nhiêu tuổi rồi, con anh thế nào? Những câu hỏi bình thường ấy trước đây chưa bao giờ nằm trong cuộc trò chuyện của hai người. Có một thời họ chỉ hỏi nhau còn bao nhiêu kẻ địch, trụ được bao lâu. Giờ thì cả hai đều muốn về nhà đúng hẹn."
+  },
+  {
+    "segment_id": "184",
+    "expected_filename": "184.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Thor kể ngày xưa từng tới đây săn một con quỷ khổng lồ. Anh còn tranh thủ nhắc hồi ấy mình vạm vỡ đến mức nào. Sờ Típ động viên trông ông bây giờ vẫn ổn mà. Đúng là thời gian có thể thay đổi mọi thứ, riêng tính thích khoe của thần sấm thì còn nguyên."
+  },
+  {
+    "segment_id": "185",
+    "expected_filename": "185.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Điều tệ nhất hai người từng hình dung là mình chẳng thể quay về sau một trận chiến. Bây giờ nỗi sợ ấy đã khác. Đó là bố của lũ trẻ sẽ chẳng thể quay về. Vẫn là một chuyện thôi, nhưng nghe dưới góc nhìn của một đứa con thì đau hơn hẳn."
+  },
+  {
+    "segment_id": "186",
+    "expected_filename": "186.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Thế nên ít nhất lần này cả hai phải cùng trở về. Mình thích đoạn đi bộ ấy vì nó cho ta khoảng lặng hiếm hoi giữa bao nhiêu màn chạm trán. Trước mặt họ, những nhánh sáng dần hiện ra, và câu chuyện hai ông bố phải nhường chỗ cho một câu hỏi lớn hơn."
+  },
+  {
+    "segment_id": "187",
+    "expected_filename": "187.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đây là cái cây mà Lô Ki đã nói tới sao? Mỗi nhánh là một vũ trụ, vậy tại sao chỉ còn lại từng này? Cảnh tượng đẹp đến mức phải mất một lúc ta mới nhận ra điều đáng sợ nằm ở phần trống trải giữa các nhánh. Rất nhiều thế giới đã biến mất."
+  },
+  {
+    "segment_id": "188",
+    "expected_filename": "188.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Nếu quá trình này tiếp tục, rồi sẽ đến lúc chẳng còn gì để bảo vệ nữa. Thor tin em mình sẽ biết câu trả lời. Nhưng càng đi sâu, vẻ háo hức khi tưởng sắp được gặp lại Lô Ki càng nhường chỗ cho cảm giác có điều gì đó rất sai."
+  },
+  {
+    "segment_id": "189",
+    "expected_filename": "189.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Bao nhiêu lần nữa tôi phải tiếc thương thằng ngốc này? Câu nói của Thor khiến mình nhớ lại lúc anh vừa nghe tin em còn sống. Anh đã đùa ngay rằng chẳng có gì lạ. Có lẽ vì chỉ cần cho phép mình mừng thật lòng thì lúc mất đi, anh lại phải đau thêm một lần."
+  },
+  {
+    "segment_id": "190",
+    "expected_filename": "190.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Thứ họ tìm thấy cho thấy có kẻ đã lấy mất trái tim của cây thế giới. Đó là thứ kết nối mọi nhánh với nhau. Nói cách khác, khi những người phía dưới đang cố ngăn từng cặp hành tinh đâm nhau thì trên này, chính thứ giữ chúng tách biệt đã bị lấy đi."
+  },
+  {
+    "segment_id": "191",
+    "expected_filename": "191.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Một số phận lạ lùng cho Lô Ki. Anh từng muốn cả thế giới xoay quanh mình. Rồi cuối cùng lại trở thành người giữ cho mỗi thế giới có thể đi con đường riêng. Và bây giờ, dù hai người bạn có cứu được hành tinh của họ, ai sẽ đứng ra giữ những nhánh còn lại?"
+  },
+  {
+    "segment_id": "192",
+    "expected_filename": "192.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Những lời từng nghe trong căn nhà của Sờ Típ lại vang lên. Các người xứng đáng được viết câu chuyện của mình. Nhưng rồi có tiếng gọi đội trưởng, kéo anh ra khỏi dòng suy nghĩ. Cứ tưởng nơi tận cùng này chỉ còn có hai người, hóa ra họ đã bỏ sót một thứ."
+  },
+  {
+    "segment_id": "193",
+    "expected_filename": "193.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Một khoảng sáng khác hẳn màu tím bao quanh họ hé lộ giữa những cành cây. Muốn biết chuyện gì đã xảy ra ở đây, hai người cần tìm một nhân chứng. May là có một tổ chức chuyên lưu lại từng sai lệch của lịch sử. Ít nhất trước kia nó từng làm công việc ấy."
+  },
+  {
+    "segment_id": "194",
+    "expected_filename": "194.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Bên các dị nhân, vấn đề vẫn là lòng tin. Giao vận mệnh của đồng loại cho người ngoài ư? Câu trả lời là có những người đứng ngay tại đây cũng từng bị xem là người ngoài. Thế giới này chỉ cần còn một người chịu lắng nghe thì cuộc thương lượng vẫn chưa kết thúc."
+  },
+  {
+    "segment_id": "195",
+    "expected_filename": "195.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Giờ thì chẳng ai còn thời gian tranh cãi nữa. Giữa lúc mọi người vẫn đang ngại ngùng chưa biết phải mở lời thế nào, có người hỏi xin đồ uống. Chỉ một câu rất đời thường ấy thôi mà mấy gương mặt căng thẳng nãy giờ bắt đầu giãn ra."
+  },
+  {
+    "segment_id": "196",
+    "expected_filename": "196.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Chỉ trong chốc lát từ vị trí sẵn sàng lao vào nhau, mấy ông đã chuyển sang lựa đồ uống. Phim đôi lúc lạm dụng trò đùa chen ngang, nhưng riêng ở đây mình thấy hợp. Muốn người lạ tin nhau thì ít nhất phải chịu ngồi chung một bàn đã."
+  },
+  {
+    "segment_id": "197",
+    "expected_filename": "197.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Trong một căn phòng yên tĩnh hơn, hai người bạn già gặp lại. Một người chẳng hề già đi trong mắt người kia. Chỉ cần nhìn ánh sáng qua ô cửa và nghe giọng nói rất khẽ ấy, ta đã biết cuộc trò chuyện sắp tới sẽ khác hẳn những gì vừa diễn ra ngoài kia."
+  },
+  {
+    "segment_id": "198",
+    "expected_filename": "198.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Khi định buông xuôi, trong đầu tôi lại có một giọng nói. Giọng của anh, kẻ chịu khó làm phiền tôi hơn bất cứ ai. Mình nghĩ hiếm tình bạn nào trong phim siêu anh hùng vừa cứng đầu vừa dịu dàng như tình bạn giữa giáo sư X và Ma Nhê Tô."
+  },
+  {
+    "segment_id": "199",
+    "expected_filename": "199.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Họ nhớ lần từng nghĩ tất cả sẽ chẳng qua khỏi. Vốn ghét tập trung đông người, sao hôm nay ông lại đến? Vì tôi chẳng muốn thấy bạn mình đau khổ. Cả đời hai người tranh luận về cách cứu giống loài, cuối cùng lý do để quay về lại đơn giản đến thế."
+  },
+  {
+    "segment_id": "200",
+    "expected_filename": "200.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Bên ngoài, lại có người tính chuyện gia nhập Biệt đội siêu anh hùng. Muốn có cánh à, lấy tạm đôi của người khác cũng được. Mình thích sự thản nhiên của đám người này. Vừa thoát cảnh phải đánh nhau với khách, họ đã chuyển sang bàn quyền lợi nếu đầu quân cho khách."
+  },
+  {
+    "segment_id": "201",
+    "expected_filename": "201.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đến đoạn thương lượng lương thì đúng là hết cứu. Trong lúc đó những người nghiêm túc hơn đã bắt tay vào công việc. Chỉ một lát trước nơi này còn là chiến trường, giờ người ta đã đứng cạnh nhau dò mạch điện, tìm cách nối thiết bị từ hai nền công nghệ khác nhau."
+  },
+  {
+    "segment_id": "202",
+    "expected_filename": "202.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Thủ lĩnh mang kính đỏ vẫn chưa hết bực. Anh nhắc lần trước có người từ nơi khác tới, thành phố của họ suýt bị san phẳng. Nếu chỉ xem từ lúc nhóm Sam đáp xuống, ta dễ cho rằng các dị nhân quá hiếu chiến. Nhớ lại trận mở đầu mới thấy lời trách ấy có căn cứ."
+  },
+  {
+    "segment_id": "203",
+    "expected_filename": "203.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Họ từng phải tự mình thoát khỏi những cỗ máy săn đuổi, tự bảo vệ nơi trú ẩn. Vậy mà bây giờ lại phải ngồi yên, đặt lòng tin vào những người từ nơi khác tới cứu mình? Mình nghe trong giọng anh cả sự bất lực của một người đã quen đứng ra chịu trách nhiệm."
+  },
+  {
+    "segment_id": "204",
+    "expected_filename": "204.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Shang Chi hiểu cảm giác ấy, nhưng anh còn tranh thủ hỏi thêm về những con rô bốt. Cả nhóm vừa dè chừng nhau vừa tò mò về cuộc sống của nhau. Đến lúc này mình mới thấy họ giống những con người lần đầu gặp nhau hơn là các đội quân đứng trước giờ xuất trận."
+  },
+  {
+    "segment_id": "205",
+    "expected_filename": "205.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Tín hiệu từ các điểm điều khiển được nối lại. Ở đầu bên kia còn có người đang tính tranh thủ đi xem chương trình truyền hình nổi tiếng tại Niu Oóc. Rít thì chỉ mong mọi người đứng đúng chỗ để buổi kiểm tra đường truyền khỏi biến thành màn tấu hài."
+  },
+  {
+    "segment_id": "206",
+    "expected_filename": "206.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Một người áp mặt sát máy quay đến mức bên này phải nhắc lùi lại. Cảnh họp xuyên vũ trụ mà cứ như buổi gọi điện của cả nhà vào ngày Tết. Ông chú cầm điện thoại càng muốn nhìn rõ người thân thì người thân lại chỉ thấy mỗi cái trán của ông."
+  },
+  {
+    "segment_id": "207",
+    "expected_filename": "207.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Nhưng cuộc gọi có một món quà rất đáng giá. Hai nhà khoa học cùng tên Hanh, cùng họ Mắc Coi, cuối cùng được nhìn thấy nhau. Một người nổi bật với chuyên môn sinh học, một người lại theo đuổi chuyện du hành không gian. Cùng xuất phát điểm mà cuộc đời rẽ hai hướng thú vị thật."
+  },
+  {
+    "segment_id": "208",
+    "expected_filename": "208.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Hết màn làm quen, mọi người nhường thiết bị liên lạc cho một cuộc gọi quan trọng hơn. Ở đầu bên kia là cậu con trai nhỏ nhà Rít. Giữa cả đống người đang căng thẳng vì nhiệm vụ cứu hành tinh, cậu nhóc lại được chăm sóc nhiệt tình tới mức chẳng muốn rời đi."
+  },
+  {
+    "segment_id": "209",
+    "expected_filename": "209.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Thấy mẹ trên màn hình, cậu bé được giục lại gần chào. Cảnh này có một chi tiết khiến mình bật cười. Các chú ngoài chiến trường trông ai cũng bặm trợn, đến lúc phải phụ trông một đứa trẻ thì mỗi người lại bày ra một trò để được nó quý."
+  },
+  {
+    "segment_id": "210",
+    "expected_filename": "210.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Su hỏi con có ai ở cùng không, dặn con đôi câu qua màn hình. Hãy nhớ cuộc gọi này. Người đang cố bảo vệ tất cả những đứa trẻ ở một thế giới xa lạ lại chẳng thể tự tay kéo con mình vào lòng. Và lát nữa cô còn phải quyết định một chuyện khó hơn nhiều."
+  },
+  {
+    "segment_id": "211",
+    "expected_filename": "211.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Trong khi ấy, Thor và Sờ Típ đã tiến tới khu vực của cơ quan quản lý thời gian. Thứ đập vào mắt họ là một khung cảnh hoang tàn. Nếu đây từng là nơi canh giữ trật tự cho mọi thực tại thì xem ra người gây ra chuyện đã biết chính xác cần tấn công vào đâu trước."
+  },
+  {
+    "segment_id": "212",
+    "expected_filename": "212.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Rồi một giai điệu quen thuộc vang lên giữa ánh tím. Mình khá thích cách phim dùng âm nhạc ở đoạn này. Một nơi tưởng đã chẳng còn ai bỗng có dấu hiệu của sự sống, và hy vọng của Thor vừa bị dập tắt bên gốc cây lại bắt đầu nhen lên."
+  },
+  {
+    "segment_id": "213",
+    "expected_filename": "213.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Giữa những gì còn sót lại, họ tìm thấy người có thể giải thích vì sao các thế giới cứ liên tiếp biến mất. Đây là Mô Bi Ớt, đồng nghiệp cũ của Lô Ki. Tiếc là với vẻ ngoài hiện tại, chính ông cũng đang rất cần một đội cứu hộ."
+  },
+  {
+    "segment_id": "214",
+    "expected_filename": "214.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Ông mang tin xấu. Điều tồi tệ nhất từng có thể hình dung là hai vũ trụ đâm vào nhau. Còn bây giờ, những vũ trụ chưa từng tiếp xúc cũng lần lượt biến mất. Có nghĩa đội của Rít đang chuẩn bị một phương án chỉ giải quyết được một phần rất nhỏ của tai họa."
+  },
+  {
+    "segment_id": "215",
+    "expected_filename": "215.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Từ sau cuộc tấn công, Mô Bi Ớt thậm chí chẳng còn đếm được bao nhiêu thế giới sống sót. Thử nghĩ xem, công việc của ông là biết chính xác chuyện gì xảy ra ở đâu và lúc nào. Giờ một câu hỏi đơn giản như còn lại bao nhiêu, ông cũng chẳng thể trả lời."
+  },
+  {
+    "segment_id": "216",
+    "expected_filename": "216.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Người đứng sau vụ này đang tiến hành một cuộc sát nhập các vũ trụ. Đầu mối ở kho ký ức. Ngặt nỗi khu đó đã chịu thiệt hại nặng. Cả ba phải chạy đua với thời gian để tìm xem hệ thống còn lưu lại được gì trước khi dấu vết cuối cùng tan biến."
+  },
+  {
+    "segment_id": "217",
+    "expected_filename": "217.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Cô trợ lý điện tử cũng khó mà giúp họ như trước. Một cơ quan từng có thể truy ra từng biến thể chỉ bằng vài thao tác bây giờ phải mò tìm manh mối giữa đống thiết bị hỏng. Lúc này phim mới giải thích vì sao kho ký ức lại quan trọng đến vậy."
+  },
+  {
+    "segment_id": "218",
+    "expected_filename": "218.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Mỗi con người là một câu chuyện và khi câu chuyện kết thúc, ký ức được đưa về kho lưu trữ. Có thể hình dung nơi này như một thư viện chứa cuộc đời của vô số người. Muốn biết tai họa bắt đầu từ ai, họ cần mở đúng trang cuối cùng được ghi lại."
+  },
+  {
+    "segment_id": "219",
+    "expected_filename": "219.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đáng tiếc phần lớn kho đã bị phá hủy. Mô Bi Ớt nhớ tới một khu phụ, nơi vẫn còn phòng thí nghiệm ở cuối tầng. Thế là trong lúc ông định dẫn cả đội đi tiếp, Sờ Típ đột ngột dừng lại. Có một âm thanh mà dường như chỉ mình anh để ý."
+  },
+  {
+    "segment_id": "220",
+    "expected_filename": "220.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh muốn nghe đoạn ký ức được ghi lại sau cùng. Giữa những âm thanh tưởng chừng hỗn tạp, anh nhận ra đó là một bản nhạc. Chỉ vài nốt là đủ khiến gương mặt người lính già thay đổi. Bởi với anh, bản nhạc ấy gắn với một lời hẹn đã muộn mấy chục năm."
+  },
+  {
+    "segment_id": "221",
+    "expected_filename": "221.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đó là bản nhạc của hai vợ chồng anh. Giờ nhớ lại buổi tối bình yên trong căn nhà nhỏ, ta mới hiểu vì sao phim để giai điệu này trở đi trở lại. Chính cái kết hạnh phúc của Sờ Típ lại là đầu mối dẫn vào câu chuyện bất hạnh của một gia đình khác."
+  },
+  {
+    "segment_id": "222",
+    "expected_filename": "222.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Một mẩu báo hiện ra, Vích To Von Đum đoạt giải Nô Ben. Trước khi trở thành người khiến cả đất nước phải cúi đầu, ông từng có một cuộc đời mà bất cứ nhà khoa học nào cũng mơ ước. Có thành tựu, có bạn bè, có cả những người cùng mình ăn mừng ngày nhận giải."
+  },
+  {
+    "segment_id": "223",
+    "expected_filename": "223.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Xen giữa những hình ảnh đời thường là dấu hiệu của một biến cố khủng khiếp. Điều mình để ý là từ nãy chúng ta chỉ nhìn Đum qua khe hẹp của mặt nạ. Còn bây giờ lần đầu tiên được nhìn thế giới qua đôi mắt ông, ta mới biết ông đã đánh mất những gì."
+  },
+  {
+    "segment_id": "224",
+    "expected_filename": "224.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Ký ức đưa ta về thời điểm chỉ còn mười phút nữa là khai hỏa. Rít và Vích To từng phối hợp với nhau trong một tình thế tương tự. Sự thân mật khi họ trêu nhau khiến mọi lời bênh vực bạn của Rít trước mặt Su bỗng trở nên dễ hiểu hơn hẳn."
+  },
+  {
+    "segment_id": "225",
+    "expected_filename": "225.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Hai thiên tài còn có thời gian nhắc chuyện đi học, người này bảo người kia kiểm tra bài tập cho mình. Ai từng có bạn cùng bàn giỏi ngang mình chắc hiểu cái cảm giác đó. Ngoài miệng chẳng ai chịu thua, nhưng người duy nhất mình tin để rà lại phép tính chính là đối thủ."
+  },
+  {
+    "segment_id": "226",
+    "expected_filename": "226.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Rồi có thứ bất thường xuất hiện. Rít cố nói với Vích To về những gì mình nhìn thấy. Hãy để ý thái độ của cả hai lúc này và so với màn đấu khẩu trong cung điện. Có một thời họ thực sự tin rằng chỉ cần cùng nhau làm việc thì chuyện gì cũng giải quyết được."
+  },
+  {
+    "segment_id": "227",
+    "expected_filename": "227.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Nhưng lần ấy đã có chuyện xảy ra. Ký ức đứt quãng chuyển sang dấu vết của một sự cố mà người trong cuộc chẳng cách nào đảo ngược được. Điều đáng sợ là ở hiện tại, những khẩu pháo ấy lại đang được chuẩn bị cho một lần khai hỏa nữa."
+  },
+  {
+    "segment_id": "228",
+    "expected_filename": "228.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Những dữ liệu còn sót lại khiến câu hỏi thay đổi. Chẳng lẽ chính vì biết thảm họa từng xảy ra nên Đum mới muốn nắm quyền điều khiển bằng mọi giá? Hay ông đang cố biến hệ thống được chế tạo để bảo vệ con người thành công cụ phục vụ một mục đích riêng?"
+  },
+  {
+    "segment_id": "229",
+    "expected_filename": "229.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Giữa lúc Sờ Típ cố ráp các mảnh ký ức lại với nhau, người có thể trả lời đã đích thân tìm đến. Đum muốn cho anh biết thứ đang được lưu trữ ở đây là gì. Và tất nhiên ông chẳng mất từng ấy công sức chỉ để giảng cho đội trưởng một bài về lịch sử."
+  },
+  {
+    "segment_id": "230",
+    "expected_filename": "230.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Theo Đum, những gì họ thấy là bản lưu ký ức của một kẻ ích kỷ. Một người đã được trao cơ hội làm lại, đã nhận phần thưởng sau bao nhiêu hy sinh. Nghe đến đây mình cứ tưởng ông đang nói về bản thân. Nhưng ánh mắt ông lại hướng thẳng vào Sờ Típ."
+  },
+  {
+    "segment_id": "231",
+    "expected_filename": "231.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh đã được sống một đời trọn vẹn, thậm chí được già đi sau khi làm xong nhiệm vụ. Trong mắt Đum, đó đáng lẽ phải là điểm dừng. Mọi việc lẽ ra có thể khép lại khi những viên đá được trả về. Nhưng anh còn một mong muốn khác."
+  },
+  {
+    "segment_id": "232",
+    "expected_filename": "232.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh muốn ở lại bên Péc Ghi. Cái mà một người xem là phần đời mình xứng đáng được nhận, người kia gọi là lòng tham. Đum buộc Sờ Típ phải nhìn vào khả năng rằng mỗi ngày hạnh phúc mình có thêm đã được đánh đổi bằng cuộc đời của ai đó ở một nhánh khác."
+  },
+  {
+    "segment_id": "233",
+    "expected_filename": "233.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Điểm thú vị là Đum dùng chính sự kín đáo của hai vợ chồng làm bằng chứng buộc tội. Họ nghĩ cứ tránh gây chú ý là sẽ giữ được trật tự tự nhiên. Nhưng theo ông, chỉ riêng việc giành lấy cuộc sống ấy đã làm thay đổi cách năng lượng của các thế giới vận hành."
+  },
+  {
+    "segment_id": "234",
+    "expected_filename": "234.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Năng lượng đâu thể tự nhiên biến mất, nó phải chạy đến một nơi nào đó. Và trong phiên bản câu chuyện của Đum, nơi phải hứng lấy hậu quả lại chính là nhà ông. Mình muốn nhấn mạnh đây là lời cáo buộc của một người đang đau đớn, chưa phải kết luận mà Rít đã xác nhận."
+  },
+  {
+    "segment_id": "235",
+    "expected_filename": "235.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh đã cướp đi vợ con tôi, đội trưởng. Cuối cùng ta cũng hiểu tại sao Đum muốn tìm đúng người đàn ông này. Cơn giận của ông có một địa chỉ rất cụ thể. Đáng sợ ở chỗ mục tiêu trả thù bây giờ đã lớn hơn kẻ ông cho là có lỗi rất nhiều."
+  },
+  {
+    "segment_id": "236",
+    "expected_filename": "236.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Ông muốn chính Sờ Típ giúp mình hoàn thành việc phá bỏ trật tự cũ. Bởi nếu cả hệ thống cho phép một người hạnh phúc bằng cách đẩy bất hạnh sang người khác, Đum cho rằng nó đáng bị xóa đi. Nghe qua tưởng ông muốn đòi công bằng, cho đến khi ta thấy cách ông làm."
+  },
+  {
+    "segment_id": "237",
+    "expected_filename": "237.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Thor cũng bị kéo vào cuộc đối đầu. Hai người bạn vừa mới hứa sẽ trở về với con nay lại bị một ông bố mất con dồn đến đường cùng. Bấy giờ mình mới hiểu vì sao phim dành hẳn hai đoạn dài để kể về buổi tối trong nhà họ trước khi cho họ lên đường."
+  },
+  {
+    "segment_id": "238",
+    "expected_filename": "238.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh sẽ quay lại chứ? Câu hỏi của con gái bám lấy Thor giữa lúc nguy cấp nhất. Một vị thần có thể coi nhẹ chuyện hy sinh thân mình, nhưng giờ anh còn nợ một đứa trẻ cả bữa tối và những câu chuyện chưa kể. Đum biết thừa phải đánh vào chỗ nào."
+  },
+  {
+    "segment_id": "239",
+    "expected_filename": "239.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Lớp sẽ ổn thôi. Rồi Đum nhắc đến một lời nói dối và phán quyết dành cho đối phương. Cái cách ông tự cho mình quyền làm quan tòa thật rùng mình. Ông vừa lên án người khác cướp đi gia đình mình, giờ lại sẵn lòng làm điều tương tự với một đứa trẻ."
+  },
+  {
+    "segment_id": "240",
+    "expected_filename": "240.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Phép thuật bủa vây khiến sức mạnh cơ bắp của hai người chẳng còn mấy tác dụng. Ngay tại nơi lưu lại những cuộc đời đã kết thúc, Đum muốn tự tay viết đoạn cuối cho người khác. Và đúng lúc ấy, kế hoạch ngoài kia cũng chuyển sang bước quyết định."
+  },
+  {
+    "segment_id": "241",
+    "expected_filename": "241.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Nếu bạn còn nhớ nửa chiếc chìa khóa mà Đum giữ từ đầu, đây là lúc nó trở nên quan trọng. Đâu cần đánh bại từng thành viên Biệt đội siêu anh hùng. Chỉ cần để họ hoàn tất mọi công đoạn khó khăn rồi giành quyền quyết định vào giây cuối là đủ."
+  },
+  {
+    "segment_id": "242",
+    "expected_filename": "242.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Chưa đầy ba tiếng nữa hai Trái Đất sẽ va chạm. Tại các điểm đặt pháo, mọi người làm đúng những gì được giao, đưa thiết bị vào vị trí, chuẩn bị nguồn cấp. Chưa ai biết ở đầu kia của hành trình, kẻ được giao giữ an toàn cho họ đã phản bội."
+  },
+  {
+    "segment_id": "243",
+    "expected_filename": "243.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Phòng điều khiển báo sẵn sàng. Từng bộ phận tưởng như chẳng thể tìm đủ cuối cùng đều đã có mặt. Nếu phim kết thúc ở đây thì Rít đã chứng minh được một điều tuyệt đẹp. Những thế giới chẳng hề quen nhau vẫn có thể cùng làm nên một kỳ tích."
+  },
+  {
+    "segment_id": "244",
+    "expected_filename": "244.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Thế rồi cảnh báo truyền về. Đum đang giở trò. Chính ông ta bị tố là người gây ra vụ xâm thực. Câu nói ấy đảo ngược tất cả những gì cả nhóm vẫn tin. Họ tưởng mình đã thuyết phục được một kẻ hoài nghi tham gia cứu thế giới. Hóa ra ông cần họ làm việc này."
+  },
+  {
+    "segment_id": "245",
+    "expected_filename": "245.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Một khối năng lượng xanh bùng lên. Trong lúc đó mệnh lệnh khẩn cấp được truyền xuống, giành quyền kiểm soát khẩu pháo rồi phá hủy nó. Từ giờ người được giao nhiệm vụ canh gác phải tìm cách vô hiệu hóa chính công trình mà mình vừa liều mạng bảo vệ."
+  },
+  {
+    "segment_id": "246",
+    "expected_filename": "246.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Rít phát hiện dao động lạ. Mấy giây đầu vẫn còn người nhầm nó với chuyện rất đời thường, cứ nghĩ ai đó đang nghịch ngợm. Tới lúc nhà khoa học đòi liên lạc với tất cả các nhóm, nụ cười mới tắt. Trên bảng điều khiển, tọa độ đang thay đổi."
+  },
+  {
+    "segment_id": "247",
+    "expected_filename": "247.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Những khẩu pháo đã rời khỏi điểm ngắm ban đầu. Đum còn khóa quyền điều khiển từ bên ngoài. Hãy nhớ lời Rít giải thích trong phòng họp. Bắn vào khoảng không sẽ đẩy hai thế giới ra xa. Còn nếu đường đạn chạm vật chất thì chính họ vừa lắp xong một cỗ máy hủy diệt."
+  },
+  {
+    "segment_id": "248",
+    "expected_filename": "248.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đáng sợ hơn, lệnh đổi mục tiêu được thực hiện đồng loạt. Một đội có giành lại được khẩu pháo của mình cũng chẳng thể an tâm về hai khẩu còn lại. Cách chia đội giúp tiết kiệm thời gian lúc chuẩn bị bây giờ lại khiến chẳng ai kịp chạy sang cứu đồng đội."
+  },
+  {
+    "segment_id": "249",
+    "expected_filename": "249.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Còn trên bầu trời, người vừa bị Đum đem lời hứa với con gái ra chế nhạo đã trở lại. Thor lao xuyên màn mây. Đã bao lần anh bị quật ngã rồi lại đứng dậy như thế? Riêng lần này mình có cảm giác anh chẳng còn chút kiên nhẫn nào để nghe đối phương giải thích nữa."
+  },
+  {
+    "segment_id": "250",
+    "expected_filename": "250.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đum thừa nhận Thor đã đánh bại người ông phái ra ngăn cản. Nhưng ông bảo mình đã tìm thấy cô ta ở vương quốc của những người đã khuất, và vị thần sấm cũng sắp sửa được gặp lại cô ta rồi. Lời đe dọa vừa dứt, cả hai lại lao vào nhau."
+  },
+  {
+    "segment_id": "251",
+    "expected_filename": "251.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Rít cố gọi bạn, tha thiết yêu cầu trả lại quyền điều khiển. Nghe cách anh vẫn gọi Vích To, ta biết nhà khoa học chưa hoàn toàn từ bỏ hy vọng. Chỉ cần bạn mình chịu đáp, biết đâu họ vẫn còn cơ hội ngồi lại như hai chàng trai từng kiểm tra bài cho nhau."
+  },
+  {
+    "segment_id": "252",
+    "expected_filename": "252.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Câu trả lời đến thẳng từ hệ thống. Máy tính đã đổi chủ. Mục tiêu mới nằm ở đâu thì những người từng lắp nó cũng chẳng còn quyền quyết định. Đây là cái giá của một sơ hở rất người ở Rít. Anh đã tính mọi biến số, trừ chuyện bạn cũ thực sự muốn thế giới kết thúc."
+  },
+  {
+    "segment_id": "253",
+    "expected_filename": "253.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Lời ví von về việc dắt một con vật đi bỗng khiến kế hoạch của Đum hiện ra rõ hơn. Thứ đang chống lại ông càng mạnh thì khi bị khuất phục càng trở nên hữu dụng. Và bây giờ nguồn năng lượng ấy đang được hướng vào những người từng nghĩ mình có thể ngăn ông."
+  },
+  {
+    "segment_id": "254",
+    "expected_filename": "254.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Một tiếng gọi thức dậy. Câu chuyện quay trở lại nơi các dị nhân vừa đồng ý giúp nhóm Sam. Bao nhiêu khó khăn mới khiến hai phe chịu đứng cạnh nhau, thế mà chỉ một khoảnh khắc sau họ đã phải xem liệu sự hợp tác ấy có đủ sức cứu chính họ hay không."
+  },
+  {
+    "segment_id": "255",
+    "expected_filename": "255.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Dị nhân, tập hợp! Đây là khoảnh khắc mình chờ từ khi thấy khu vực này đổ nát. Ở đầu phim, những người ra trận phải chấp nhận bỏ lại một thế giới khác. Còn lần này họ đứng lên chiến đấu bên cạnh chính những người từ thế giới khác tới."
+  },
+  {
+    "segment_id": "256",
+    "expected_filename": "256.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đòn tấn công ập tới, cả khu vực rung chuyển. Giữa cảnh tượng choáng ngợp ấy, điều khiến mình hồi hộp nhất lại là vị trí của khẩu pháo. Nếu nó bị khóa mục tiêu mà chẳng ai tới gần được, mọi cố gắng ghìm chân đối thủ cũng chỉ giúp họ có thêm vài phút."
+  },
+  {
+    "segment_id": "257",
+    "expected_filename": "257.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Khi cảnh báo chương trình phóng khởi động vang lên, cuộc đua chuyển sang đếm ngược. Chẳng còn thời gian ngồi phân tích Đum đã làm thế nào nữa. Bên nào có thể tiếp cận bộ phận điều khiển bên trong nhanh nhất thì bên ấy còn cơ hội ngăn phát bắn."
+  },
+  {
+    "segment_id": "258",
+    "expected_filename": "258.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Hãy bắt đầu với nhóm Su bên phía Oa Kan Đa. Giờ phút này mới thấy Rít thiết kế hệ thống kiên cố đến mức nào. Đáng tiếc người cần xâm nhập lại chính là chủ nhân của nó. Và mỗi giây họ mất để tìm lối vào là một giây đồng hồ đếm ngược ngắn đi."
+  },
+  {
+    "segment_id": "259",
+    "expected_filename": "259.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Bộ xử lý trung tâm nằm sâu trong hệ thống. Chỉ cần rút được kết nối thì khẩu pháo sẽ ngừng hoạt động. Nghe đến chữ chỉ cần là mình đã thấy lo. Bởi người vừa đưa ra ý tưởng đang bỏ qua một chi tiết rất nhỏ, nhỏ theo đúng nghĩa đen luôn."
+  },
+  {
+    "segment_id": "260",
+    "expected_filename": "260.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Khe hở chỉ rộng một phần mười na nô mét. Xung quanh có hơn trăm mét vật liệu bảo vệ. Đến Ben cũng phải thừa nhận mình có cố hết sức cũng chẳng dễ gì đục thủng. Cái khó với người này lại chính là công việc thường ngày của một thành viên đội bên kia."
+  },
+  {
+    "segment_id": "261",
+    "expected_filename": "261.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Có người đề nghị dùng luôn sức mạnh của vụ nổ để giải quyết vấn đề. Su cố liên lạc với chồng trong khi người khác giục mọi người rút ra. Mình thích cách cô chẳng chịu rời vị trí. Khi biết đối tượng cần cứu là ai, cô đã tìm được cách dùng chính khả năng của mình."
+  },
+  {
+    "segment_id": "262",
+    "expected_filename": "262.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Thay vì cố xuyên thủng lớp vỏ, sao không tác động từ bên ngoài? Su có thể tạo trường lực, còn xung quanh khẩu pháo lại đầy nước. Một thứ vốn gây khó khăn suốt từ lúc đặt chân đến đây bỗng trở thành nguồn sức mạnh sẵn có, chẳng cần ai đi tìm nữa."
+  },
+  {
+    "segment_id": "263",
+    "expected_filename": "263.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Nước bị nung nóng sẽ giãn nở dữ dội. Nếu gom đủ nước bao quanh thiết bị rồi giữ nó lại bằng một lớp chắn, áp lực sinh ra có thể phá hỏng khẩu pháo. Bài toán còn lại là giữ được khối nước ấy đủ lâu và đừng để người ở gần bị cuốn theo."
+  },
+  {
+    "segment_id": "264",
+    "expected_filename": "264.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Một lần nữa những người từng suýt lao vào nhau lại phải dựa vào nhau. Bên có thể điều động nước, bên có thể định hình nó. Nếu thiếu một trong hai thì kế hoạch của Su cùng lắm chỉ tạo ra một đợt sóng đủ lớn để quét sạch chính đội của mình."
+  },
+  {
+    "segment_id": "265",
+    "expected_filename": "265.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Nhìn Su căng mình duy trì lớp chắn mới thấy năng lực tàng hình của cô đôi khi khiến người ta đặt nhầm trọng tâm. Thứ đáng sợ nhất ở người phụ nữ này là có thể quyết định một lực khổng lồ sẽ dừng ở đâu, lan về hướng nào."
+  },
+  {
+    "segment_id": "266",
+    "expected_filename": "266.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Từng đợt nước đổ vào, cuộn kín quanh mục tiêu. Bản thân nước chẳng phân biệt được đâu là đồng minh. Sai một nhịp, thay vì tạo sức ép vào bên trong, họ sẽ để cả khối ấy đổ ập ra ngoài. Thế nên ai còn ở gần đều phải nhanh chóng rời khỏi đó."
+  },
+  {
+    "segment_id": "267",
+    "expected_filename": "267.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Mọi người giục Su cố thêm chút nữa. Ánh sáng bùng lên giữa khối nước khiến ta gần như chẳng nhìn thấy khẩu pháo đâu. Đây là một trong số ít cảnh người xem lại cầu mong cái khiên của siêu anh hùng giữ thật chắc để thứ nằm bên trong nó bị nghiền nát."
+  },
+  {
+    "segment_id": "268",
+    "expected_filename": "268.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Thành công rồi. Lập tức có người tranh thủ nhận công vì đó là ý tưởng của tôi mà. Mình thì thấy điều đáng mừng nhất là giữa một ngày bao nhiêu tính toán của những bộ óc vĩ đại đều thất bại, mấy người vừa chịu ngồi nghe nhau nói đã tìm được cách giải quyết."
+  },
+  {
+    "segment_id": "269",
+    "expected_filename": "269.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Hai vị thủ lĩnh cũng phải nhìn nhau bằng ánh mắt khác. Cả hai vừa chứng kiến một kẻ phản bội giỏi đến thế nào trong việc lợi dụng sự tin tưởng của người khác. Nhưng nếu vì sợ bị lừa mà chẳng ai chịu bắt tay, khẩu pháo lúc này đã khai hỏa rồi."
+  },
+  {
+    "segment_id": "270",
+    "expected_filename": "270.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Ở điểm thứ hai nhiệt độ đang tăng chóng mặt, trước lúc phóng có thể lên tới chín chục nghìn độ. Người đủ nhỏ để chui vào tận bên trong đã có mặt. Đó chính là Sờ Cốt Lang, Người Kiến. Và lần này anh còn có một cộng sự bé hơn cả mình."
+  },
+  {
+    "segment_id": "271",
+    "expected_filename": "271.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Chú rô bốt Hơ Bi đã vào trước để xử lý phần kết nối. Phương án ban đầu nghe rất gọn. Tranh thủ khi thiết bị chưa nóng đến mức nguy hiểm thì rút dây rồi rời đi. Nào ngờ chờ mãi chẳng thấy tín hiệu hoàn thành, Sờ Cốt phải hỏi bên trong đang xảy ra chuyện gì."
+  },
+  {
+    "segment_id": "272",
+    "expected_filename": "272.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Hơ Bi chẳng thể tự rút kết nối được nữa. Đum đã lập trình lại hệ thống. Sờ Cốt có thể tự tay làm thay, nhưng tới thời điểm ấy nhiệt độ sẽ vượt xa khả năng chịu đựng của bộ đồ. Vào được thì dễ, còn muốn bước ra nguyên vẹn lại là chuyện hoàn toàn khác."
+  },
+  {
+    "segment_id": "273",
+    "expected_filename": "273.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh hiểu ngay nếu mình không làm thì bao nhiêu người sẽ gặp chuyện. Việc đầu tiên Sờ Cốt làm sau khi hiểu điều đó lại là gọi điện về cho con gái. Từ đầu phim đến giờ có quá nhiều ông bố phải rời nhà, nhưng chẳng cuộc gọi nào khiến mình sợ như cuộc gọi này."
+  },
+  {
+    "segment_id": "274",
+    "expected_filename": "274.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Con bé đang hoang mang vì mọi thứ bên ngoài đều đảo lộn. Nó muốn bố gọi lại lúc khác. Sờ Cốt phải vội vàng tìm cách giữ con ở lại đầu dây. Con bé tưởng bố cần được thông báo tình hình. Còn anh chỉ muốn được nghe giọng nó thêm một lát."
+  },
+  {
+    "segment_id": "275",
+    "expected_filename": "275.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Hai cha con nói chuyện chạy trốn, chuyện người hùng thật sự sẽ làm gì. Sờ Cốt còn đùa để con đừng lo. Cảnh này hay ở chỗ anh chẳng cần bịa một câu chuyện lớn lao nào để che giấu. Chỉ cần giữ nguyên cái giọng ông bố hay nói nhảm hằng ngày là được."
+  },
+  {
+    "segment_id": "276",
+    "expected_filename": "276.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Con muốn giúp mọi người tìm nơi trú ẩn, nhưng có căn hầm nào chịu nổi hai Trái Đất va nhau đâu? Rồi cô bé xin lỗi vì ban nãy hơi nổi nóng. Chính lúc ấy, người ở đầu dây bên kia lại dành phần lớn thời gian còn lại để bảo con đừng tự trách."
+  },
+  {
+    "segment_id": "277",
+    "expected_filename": "277.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Sờ Cốt nói ai cũng có lúc mất bình tĩnh, chỉ riêng lần này bố lại có cơ hội làm đúng việc của mình. Nghe đến đây lẽ ra anh có thể nói tạm biệt. Nhưng chắc chẳng có người cha nào muốn con mình sống cả đời với ký ức về tiếng đếm ngược."
+  },
+  {
+    "segment_id": "278",
+    "expected_filename": "278.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Thế là anh chuyển chủ đề sang món bánh hai bố con đã hẹn làm. Con hỏi bố đang nghĩ gì vậy? Thật ra từ lúc nghe anh nhắc đến món ăn, mình đã bắt đầu mong con bé đừng hiểu. Giá nó cứ tin đây là cuộc gọi dặn dò chuyện bếp núc thì tốt biết mấy."
+  },
+  {
+    "segment_id": "279",
+    "expected_filename": "279.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Lần sau con cứ tự làm mà ăn nhé. Ừ, tất nhiên là được, nhưng bí quyết của bố là gì? Câu hỏi ấy cho Sờ Cốt một lý do để tiếp tục nói. Và thế là giữa một cỗ máy sắp nung mọi thứ thành tro, anh bắt đầu đọc công thức làm bánh."
+  },
+  {
+    "segment_id": "280",
+    "expected_filename": "280.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Chẳng có bí quyết gì hết, cứ cho nhiều trứng vào. Con hỏi bao nhiêu, anh lại cố giải thích cho ra nhẽ. Bên ngoài kia có người đang tính chính xác đến từng phần giây. Còn ở đây một ông bố lại đang kéo dài thời gian bằng cách nói về số trứng."
+  },
+  {
+    "segment_id": "281",
+    "expected_filename": "281.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Rồi đến dâu tươi và kem. Con phải phết kem trước, thêm thật nhiều vào. Mình để ý cứ mỗi lần cô con gái hỏi tiếp, anh lại có một khoảng đủ ngắn để lấy hơi và cố giữ giọng bình thường. Chưa bao giờ nghe hướng dẫn làm bánh mà mình lại căng thẳng thế này."
+  },
+  {
+    "segment_id": "282",
+    "expected_filename": "282.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Thích bao nhiêu thì cho bấy nhiêu. Xong chưa bố? Còn nữa, lấy một tầng bánh khác, đặt nhẹ xuống. Mỗi bước là một câu hỏi được trì hoãn. Bởi khi xong hết rồi, cả hai sẽ phải đối diện với chuyện vì sao hôm nay bố nhất định phải dạy con làm một mình."
+  },
+  {
+    "segment_id": "283",
+    "expected_filename": "283.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Trang trí cho đẹp, để bọn trẻ có thể dùng tay cầm ăn. Và nhớ nhé, phải ăn ngay, đừng để tủ lạnh. Nghe cứ như Sờ Cốt vẫn còn đứng cạnh bàn bếp. Chỉ có điều lần sau lúc con làm được chiếc bánh ấy, anh sẽ chẳng thể đứng bên cạnh để nếm thử nữa."
+  },
+  {
+    "segment_id": "284",
+    "expected_filename": "284.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Còn một mẹo nhỏ cuối cùng, đừng bao giờ làm việc này bằng đôi chân trần. Câu đùa vụng về đến mức nghe là nhận ra đúng bố mình. Phim đã dành mấy phút quý giá của trận đánh cho một công thức bánh. Và với mình, đây là quyết định đắt giá nhất cả bộ phim."
+  },
+  {
+    "segment_id": "285",
+    "expected_filename": "285.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Năm, bốn. Bố yêu con. Giữa tiếng đếm ngược, Sờ Cốt kịp nói điều quan trọng nhất rồi thực hiện phần việc của anh. Có những siêu anh hùng được cả thế giới chứng kiến lúc cứu người. Còn người chứng kiến giây phút này chỉ nghe thấy giọng một ông bố dặn con làm bánh."
+  },
+  {
+    "segment_id": "286",
+    "expected_filename": "286.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Vụ nổ nuốt lấy thiết bị. Bên kia đầu dây là một căn phòng quá yên tĩnh. Cô bé chẳng còn cơ hội hỏi thêm một câu nào nữa. Phim để ta ở lại với khoảng lặng ấy, đủ lâu để hiểu vừa có một thế giới được cứu và cũng có một thế giới vừa sụp đổ."
+  },
+  {
+    "segment_id": "287",
+    "expected_filename": "287.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Hệ thống thông báo những khẩu pháo khác đều đã bị phá hủy. Chỉ còn một khẩu. Ngay khi có người muốn tự mình làm nốt việc còn lại, cảnh báo khóa mục tiêu vang lên. Mọi hy vọng lúc này dồn về nơi đã phải trả cái giá khủng khiếp nhất cho cuộc xâm thực lần trước."
+  },
+  {
+    "segment_id": "288",
+    "expected_filename": "288.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Trong màn năng lượng đang xoáy quanh thiết bị, một người đứng lên chống lại Đum. Lần trước thế giới của ông đã chọn phá hủy đối phương để tồn tại. Lần này, câu hỏi đặt ra là ông sẽ làm gì khi có kẻ muốn đưa ra quyết định đó thay mình?"
+  },
+  {
+    "segment_id": "289",
+    "expected_filename": "289.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đum gọi đối thủ là ông già. Ông đáp, ta chẳng phải người thường, ta là dị nhân. Ma Nhê Tô bước vào trận với một lợi thế hiếm có. Khẩu pháo được gia cố bằng những lớp kim loại mà người khác chẳng thể xuyên qua. Với ông, chính chúng là vũ khí."
+  },
+  {
+    "segment_id": "290",
+    "expected_filename": "290.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Khối kiến trúc khổng lồ bắt đầu chuyển động. Xem cảnh này mới thấy Đum đã đánh giá thấp người mà ông tưởng sẽ đồng tình với mình. Cùng từng mất mát, cùng sẵn lòng làm chuyện khủng khiếp để bảo vệ người thân, nhưng Ma Nhê Tô vẫn còn một người bạn để lắng nghe."
+  },
+  {
+    "segment_id": "291",
+    "expected_filename": "291.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Kéo lệch được một vật lớn đến mức ấy đã khó, giữ nó trước sức giằng của hệ thống khai hỏa lại càng khó hơn. Những khối vật chất liên tục bị cuốn lên khiến cả khu vực biến thành vùng nguy hiểm. Người ở gần phải tìm đường rút ngay lập tức."
+  },
+  {
+    "segment_id": "292",
+    "expected_filename": "292.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Giữa đám bụi, có tiếng gọi Rít. Khẩu pháo hình như đã bắn lệch. Cứ tưởng vậy là xong, nhưng nhớ lại quy tắc ban đầu đi. Đạn chỉ được phép đi vào khoảng không. Lệch khỏi một hành tinh chẳng có nghĩa trên đường đi nó sẽ chẳng chạm phải thứ gì khác."
+  },
+  {
+    "segment_id": "293",
+    "expected_filename": "293.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Muốn tắt nó ngay cũng chẳng được. Mức năng lượng bị đẩy lên cao quá sức tưởng tượng, mọi cơ chế can thiệp thông thường đều vô dụng. Và đây là khi những gì Đum lén tìm kiếm trong căn cứ dị nhân quay trở lại. Người ta phát hiện dấu vết của các bộ phận Siêu Não."
+  },
+  {
+    "segment_id": "294",
+    "expected_filename": "294.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đó là một thiết bị từng được sử dụng để khuếch đại khả năng ngoại cảm. Đum đã nhìn thấy ở nó một công dụng khác. Lúc mọi người còn lo kiếm đủ năng lượng, ông đã tính sẵn cách vượt qua giới hạn của hệ thống. Hai bên chưa từng thực sự theo đuổi cùng một mục tiêu."
+  },
+  {
+    "segment_id": "295",
+    "expected_filename": "295.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Ngay cả khi tìm được cách tháo bỏ giới hạn, can thiệp lúc này cũng có thể khiến chính người đang cầm cự phải bỏ mạng. Mình thích hình ảnh Ma Nhê Tô đứng giữa khối vật chất khổng lồ ấy. Đã quá nhiều lần ông dùng năng lực để đẩy người khác ra xa mình."
+  },
+  {
+    "segment_id": "296",
+    "expected_filename": "296.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Còn bây giờ ông giữ tất cả lại để người khác có cơ hội chạy thoát. Mỗi giây ông trụ thêm là một giây cho đồng đội. Nhìn những bàn tay cố chống đỡ giữa cơn lốc mới hiểu vì sao một người suốt đời ngờ vực kẻ khác vẫn chịu chiến đấu bên cạnh họ lần nữa."
+  },
+  {
+    "segment_id": "297",
+    "expected_filename": "297.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Những luồng sáng xé qua bầu trời. Tưởng đâu sức mạnh của thần sấm là thứ có thể xoay chuyển tình thế. Nhưng vấn đề lúc này chẳng còn là ai tạo được nhiều năng lượng hơn nữa. Trút thêm sức mạnh vào tâm điểm còn có thể khiến mọi thứ tan rã nhanh hơn."
+  },
+  {
+    "segment_id": "298",
+    "expected_filename": "298.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đội trưởng của nhóm dị nhân gọi mọi người về chiến cơ. Đến đây thử nhớ lại con người vừa hỏi tại sao họ phải ngồi chờ kẻ khác giải cứu. Lúc chính anh phải ra lệnh rút lui trong khi đồng đội còn ở lại, ta mới hiểu anh ghét cảm giác bất lực ấy đến mức nào."
+  },
+  {
+    "segment_id": "299",
+    "expected_filename": "299.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Quay sang Rít, cuối cùng anh cũng có dịp đối chất trực tiếp với Đum. Anh cố thuyết phục rằng những người còn sống vẫn có thể được an toàn. Nhưng người bạn cũ chỉ nhắc anh từng chứng kiến một cuộc đời bị phá hỏng và chẳng làm gì ngăn nó xảy ra."
+  },
+  {
+    "segment_id": "300",
+    "expected_filename": "300.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Trong mắt Đum, Rít cùng mọi người vẫn thản nhiên tiếp tục sống sau hôm gia đình ông tan nát. Anh muốn cứu những người này ư? Thế còn gia đình tôi thì sao? Câu hỏi ấy chẳng có đáp án nào khiến người đang đau nguôi đi được."
+  },
+  {
+    "segment_id": "301",
+    "expected_filename": "301.wav",
+    "section": "act2",
+    "emotion_tone": "engaging",
+    "narration_text": "Đã từng có người khuyên ông nhìn sang những bản thân khác ở các vũ trụ song song. Biết đâu ở đó ông vẫn còn gia đình. Nhưng với Đum, một đứa trẻ giống hệt con mình đang sống hạnh phúc bên một người cha khác đâu có nghĩa con mình được trở về."
+  },
+  {
+    "segment_id": "302",
+    "expected_filename": "302.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Đây là điểm mình thấy Đum thuyết phục nhất. Nếu ngoài kia có hàng nghìn phiên bản của người ta yêu, mất đi một người vẫn đau nguyên vẹn. Nhưng ông lại dùng chính điều ấy để biện minh cho việc tước đi cả nghìn gia đình khác. Ông tin ngày mai Rít cũng sẽ hiểu mình."
+  },
+  {
+    "segment_id": "303",
+    "expected_filename": "303.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh và gia đình đang sống một cuộc đời ăn cắp, giờ phải trả lại. Cách Đum gọi tên hạnh phúc của người khác khiến mình rùng mình. Một khi mặc định thứ họ đang có vốn thuộc về ông, mọi việc ông làm sau đó bỗng trở thành đi đòi nợ."
+  },
+  {
+    "segment_id": "304",
+    "expected_filename": "304.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Ở phía nhóm sơ tán, tình hình đã vượt tầm kiểm soát. Luồng năng lượng quá lớn, con tàu chưa chắc chịu nổi. Mọi người còn đang gọi nhau, cố kiểm đếm xem ai đã lên được thì lại phát hiện vẫn còn đồng đội ở bên ngoài."
+  },
+  {
+    "segment_id": "305",
+    "expected_filename": "305.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Theo kế hoạch của Đum, khi những thế giới cuối cùng va nhau, đó sẽ là lúc mọi thứ bắt đầu. Trái tim thế giới sẽ sinh ra một thế giới mới thuộc về ông. Hóa ra thứ những người khác xem là thời khắc phải ngăn chặn bằng mọi giá lại chính là thời khắc ông chờ đợi."
+  },
+  {
+    "segment_id": "306",
+    "expected_filename": "306.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Vẫn có người tin đồng đội sẽ tìm được họ. Trong khi ấy, bóng dáng sau lớp giáp cùng màu kim loại quen thuộc khiến ta liên tưởng đến một người từng làm điều hoàn toàn trái ngược. Hy sinh cuộc đời bên gia đình để trả gia đình về cho bao nhiêu người khác."
+  },
+  {
+    "segment_id": "307",
+    "expected_filename": "307.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Có tiếng gọi Sờ Cốt, chúng tôi đến ngay đây. Sờ Cốt lần này là thủ lĩnh đeo kính đỏ của nhóm dị nhân. Nhưng câu đáp lại là đưa mọi người ra khỏi đó, đây là mệnh lệnh. Chỉ mới đoàn tụ được một lúc, những người còn sống sót lại phải chia tay."
+  },
+  {
+    "segment_id": "308",
+    "expected_filename": "308.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Hai luồng sức mạnh giằng co, màu đỏ phủ kín tầm mắt. Cái khó của việc kể một thảm họa cấp vũ trụ là con số lớn đến mấy rồi cũng thành vô nghĩa. Phim kéo ta trở về với giọng một người đang ra lệnh cho bạn mình bỏ mình lại. Thế là đủ hiểu."
+  },
+  {
+    "segment_id": "309",
+    "expected_filename": "309.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Từ ngoài không gian, tất cả những gì họ vừa chiến đấu để giữ lấy thu nhỏ thành vài đốm sáng. Và ở một nơi khác, những nhánh cây vẫn tiếp tục tàn đi. Câu hỏi giờ chẳng còn là cứu được bên nào nữa. Còn ai sống sót để kể lại chuyện vừa xảy ra?"
+  },
+  {
+    "segment_id": "310",
+    "expected_filename": "310.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Sau đợt chấn động, những người may mắn thoát ra được ngoái nhìn thế giới mình vừa rời khỏi. Giữa các nhánh cây, một khoảng sáng lóe lên. Nhưng hãy quay về với người mà Đum đã nhắm tới ngay từ đầu. Trong đầu anh lúc này chỉ còn một cái tên."
+  },
+  {
+    "segment_id": "311",
+    "expected_filename": "311.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Péc Ghi. Sờ Típ gọi tên vợ khi bước vào căn nhà của hai người. Vẫn còn dây trang trí của buổi sinh nhật. Nhưng dưới nền nhà là thứ ánh sáng xanh kỳ lạ. Mới nãy cả nhà còn ríu rít chia bánh, giờ gọi mãi chẳng ai trả lời."
+  },
+  {
+    "segment_id": "312",
+    "expected_filename": "312.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh đứng lặng giữa những thứ thân thuộc. Rồi máy quay đưa ta đến một công trình khổng lồ đứng giữa núi non, có cả một vệt sáng xanh chạy dọc thân tháp. Người anh tìm đang ở một nơi mà với sức mình, cô khó lòng tự thoát ra."
+  },
+  {
+    "segment_id": "313",
+    "expected_filename": "313.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Péc Ghi bị áp giải đi trên một lối hẹp bắc qua mặt nước. Hai bên là những kẻ đeo mặt nạ, phía trước là người đã xé tan buổi sinh nhật của con trai cô. Và câu đầu tiên cô hỏi cũng là câu mà ông từng phải hỏi người khác."
+  },
+  {
+    "segment_id": "314",
+    "expected_filename": "314.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Con trai tôi đâu? Đum bảo mình cũng từng hỏi câu ấy, nhưng ngày đó chẳng ai trả lời ông cả. Vừa buộc tội Sờ Típ vô tâm trước nỗi đau của người khác, giờ ông lại đứng nhìn một người mẹ cầu xin mình cho biết tin con."
+  },
+  {
+    "segment_id": "315",
+    "expected_filename": "315.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Péc Ghi chỉ xin được gặp con. Đum hứa rồi cô sẽ gặp. Lời hứa khiến người ta sợ đến thế bởi trong thế giới mà ông muốn tạo ra, chẳng ai biết hai chữ gặp lại có còn mang nghĩa như cũ. Và ông vẫn chưa xong chuyện với chồng cô."
+  },
+  {
+    "segment_id": "316",
+    "expected_filename": "316.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Với những người còn lại, sự thật cuối cùng cũng được công khai. Đum đã lừa tất cả. Có người lập tức hỏi, nhìn bộ dạng hắn như thế mà các anh chẳng nghi ngờ chút nào sao? Câu hỏi buồn cười đến khi Su bắt đầu kể về người bạn trước đây của gia đình."
+  },
+  {
+    "segment_id": "317",
+    "expected_filename": "317.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Vích To từng rất tốt bụng, luôn quan tâm đến người khác. Chồng cô muốn tin sau chiếc mặt nạ kia vẫn còn người đàn ông ngày nào. Và chính cô, dù từng cảnh báo Rít ngay từ đầu, cũng chẳng thể ngờ người quen cũ lại nỡ làm đến mức này."
+  },
+  {
+    "segment_id": "318",
+    "expected_filename": "318.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Họ thật lòng xin lỗi. Nhưng liệu một câu xin lỗi có đưa Sờ Cốt trở về được không? Mình mừng vì phim để người ở lại hỏi thẳng câu ấy. Mỗi lần ai đó lựa chọn tin nhầm người, cái giá đâu chỉ do người quyết định gánh chịu."
+  },
+  {
+    "segment_id": "319",
+    "expected_filename": "319.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Đum đang giữ trái tim thế giới, dùng nó để tạo ra một thực tại mới. Chỉ còn chờ hai Trái Đất cuối cùng va chạm. Vậy sao mọi người vẫn ngồi đây cãi nhau? Bởi giữa những người vừa tìm được nguồn gốc tai họa có người vẫn còn tin vào một giải pháp rất cũ."
+  },
+  {
+    "segment_id": "320",
+    "expected_filename": "320.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Ma Nhê Tô có thể dùng năng lực để phá hủy Trái Đất đối diện. Có người hỏi ông đủ sức không, có cản được không, rồi thậm chí còn tính tới khả năng hợp sức. Một lần nữa trong căn phòng này, số phận của những người vắng mặt được đem ra biểu quyết."
+  },
+  {
+    "segment_id": "321",
+    "expected_filename": "321.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Ông từng mất cả một thế giới, cũng từng góp phần hủy diệt một thế giới khác. Ông hiểu cái giá ấy hơn ai hết. Nhưng chẳng lẽ chỉ vì một nhóm người xa lạ cũng có người thân thì ông đành ngồi nhìn những người cuối cùng còn lại bên mình biến mất hay sao?"
+  },
+  {
+    "segment_id": "322",
+    "expected_filename": "322.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Thor đưa ra một thông tin có thể thay đổi tất cả. Đáng lẽ cả hai vũ trụ lần trước đều cứu được. Đum cướp trái tim thế giới, làm các thực tại va vào nhau rồi lợi dụng hậu quả để tạo một thế giới nơi mọi thứ đều nằm trong tay ông."
+  },
+  {
+    "segment_id": "323",
+    "expected_filename": "323.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Vậy tại sao vẫn còn cơ hội? Vì nghi thức của Đum có cả lúc bắt đầu lẫn lúc kết thúc. Nó chỉ hoàn tất khi hai Trái Đất cuối cùng va chạm. Nếu giành lại trái tim trước thời điểm ấy thì họ có thể ngăn xâm thực mà chẳng phải hủy diệt bên nào."
+  },
+  {
+    "segment_id": "324",
+    "expected_filename": "324.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Khó ở chỗ chẳng ai biết nên tấn công từ đâu. Rồi có người nhìn sang cậu bạn đang ngồi gần đấy, hóa ra trong tay họ vẫn có một nhân vật có thể giúp ích, chỉ là trông cậu chẳng giống mẫu chiến binh người ta thường nghĩ tới."
+  },
+  {
+    "segment_id": "325",
+    "expected_filename": "325.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Gambit ngắt lời mọi người. Cứ mỗi lần cả đám ngồi lại cùng nghĩ cách, ai cũng nghĩ lần này sẽ khác. Nhưng Đum mạnh hơn từng người ở đây. Nếu đã biết đánh riêng chẳng ai thắng nổi thì làm sao chắc rằng tập hợp lại sẽ thay đổi được kết quả?"
+  },
+  {
+    "segment_id": "326",
+    "expected_filename": "326.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Sam bước ra trả lời. Đum đã chia rẽ họ, lấy đi bạn bè, phá hủy nhà cửa, dồn họ vào đường cùng. Chỉ có một sai lầm. Ông vẫn để họ sống sót. Và chừng nào còn sống, họ còn có thể tự quyết mình sẽ làm gì tiếp theo."
+  },
+  {
+    "segment_id": "327",
+    "expected_filename": "327.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Họ sẽ chiến đấu cùng nhau. Lúc nãy Sam còn lo Sờ Típ trở về rồi thì chiếc khiên phải giao lại cho ai. Đến cảnh này, nhìn cả căn phòng im lặng lắng nghe anh, mình nghĩ người được trao khiên đã tự trả lời được câu hỏi đó rồi."
+  },
+  {
+    "segment_id": "328",
+    "expected_filename": "328.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Riêng Thor tìm đến một nơi vắng vẻ và quỳ xuống. Anh đã sống đủ lâu để xem cái chết như một chuyện quen thuộc, nhưng giờ lại thấy một nỗi sợ chưa từng có. Bởi anh vừa được ban cho một đứa con và một cuộc đời bình yên mà anh chẳng muốn đánh mất."
+  },
+  {
+    "segment_id": "329",
+    "expected_filename": "329.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh cầu xin cha ban cho mình sức mạnh thêm một lần. Nghe tới đây mình cứ tưởng Thor muốn có đủ sức đánh bại kẻ mạnh nhất. Nhưng điều anh xin là được bình an trở về, để có thể ở bên con bé. Lần này xin cho con thắng với tư cách một người cha."
+  },
+  {
+    "segment_id": "330",
+    "expected_filename": "330.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Suốt bao năm, anh cố chứng minh mình xứng đáng với cha. Đến lúc bản thân làm cha rồi, anh mới hiểu cảm giác của người chờ con trở về sau mỗi trận đánh. Trong rừng vắng, câu trả lời đến với anh theo cách mà một vị thần sấm có thể nhận ra ngay."
+  },
+  {
+    "segment_id": "331",
+    "expected_filename": "331.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Giọng người cha gọi con trai, nhắc anh xứng đáng với sức mạnh ấy. Những gì từng được xem như phần thưởng cho một chiến binh bây giờ trở thành sự che chở dành cho một ông bố. Và khi luồng sét giáng xuống, Thor đã sẵn sàng làm điều anh vừa cầu xin."
+  },
+  {
+    "segment_id": "332",
+    "expected_filename": "332.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Cho kẻ thù thấy sức mạnh thực sự của Át Gát. Mình thích việc sau bao nhiêu lần phim cố cho ta thấy thần sấm mạnh tới đâu, chính lúc anh thừa nhận mình đang sợ lại là lúc nhân vật này có sức thuyết phục nhất. Từ đây chẳng còn lý do để chần chừ."
+  },
+  {
+    "segment_id": "333",
+    "expected_filename": "333.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Ở phía bên kia, Đum đã bắt đầu triển khai những gì cần cho nghi thức. Trước mặt ông là thứ có thể thay đổi vận mệnh của tất cả. Thú vị ở chỗ những ai từng nghĩ Đum muốn hủy diệt mọi thứ chỉ đoán đúng một nửa. Ông đã chuẩn bị sẵn thứ muốn giữ lại."
+  },
+  {
+    "segment_id": "334",
+    "expected_filename": "334.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Còn ở ngoài, đội trưởng nhận được cảnh báo có thứ đang tiến thẳng về phía họ. Mọi người lập tức chia hướng. Cả bộ phim vừa rồi họ cãi nhau xem ai có quyền ra lệnh. Đến khi tình thế thật sự cấp bách, chẳng ai còn mất thời gian hỏi câu đó nữa."
+  },
+  {
+    "segment_id": "335",
+    "expected_filename": "335.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Có người tình nguyện lại gần xem thử. Giữa bầu trời đổi màu, tín hiệu liên lạc trở nên chập chờn. Sam gọi Tô Rét, yêu cầu lên tiếng. Thứ làm mình bất an là các điểm mất liên lạc cứ nhiều dần trong khi thời gian chuẩn bị của Đum lại sắp đủ."
+  },
+  {
+    "segment_id": "336",
+    "expected_filename": "336.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Tất cả tản ra. Ben vòng trái, Thor lo lối khác. Mục tiêu là lấy lại trái tim rồi rời đi. Kế hoạch nghe đơn giản hơn hẳn việc lắp ba khẩu pháo, nhưng lần này họ phải giật món đồ ấy ngay trên tay người hiểu rõ công dụng của nó nhất."
+  },
+  {
+    "segment_id": "337",
+    "expected_filename": "337.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Một nhóm tiến vào trong, phần còn lại phải giữ đường rút. Đừng quên họ vẫn đang ở giữa một cuộc va chạm. Càng kéo dài thời gian thì khoảng cách giữa các thế giới càng ngắn. Chưa cần Đum đánh trúng ai, chỉ riêng việc bị kẹt bên ngoài cũng có thể khiến cả nhóm mất mạng."
+  },
+  {
+    "segment_id": "338",
+    "expected_filename": "338.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Cuối cùng đã bắt được tín hiệu của Rít. Người ở đầu bên kia nhận lời tìm cách cứu gia đình anh. Nhưng đến lúc cần một người đủ mạnh để mở lối thì tất cả lại phải trông vào Bóp. Anh rất muốn giúp, chỉ sợ chính mình sẽ khiến tình hình tệ hơn."
+  },
+  {
+    "segment_id": "339",
+    "expected_filename": "339.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Nếu mặt tối kia xuất hiện, chuyện gì sẽ xảy ra? Bóp có thể trở thành một con người mà bản thân chẳng kiểm soát được. Yêu cầu anh sử dụng năng lực trong hoàn cảnh này chẳng khác nào bảo anh mở cánh cửa mà từ lâu anh luôn phải cố ghì chặt."
+  },
+  {
+    "segment_id": "340",
+    "expected_filename": "340.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Người bạn bên cạnh chẳng dám hứa mọi chuyện sẽ ổn. Nhưng có người ở ngay trên kia có thể giúp Bóp đối mặt với những gì diễn ra trong đầu. Câu quan trọng nhất vẫn là tôi biết cậu sợ, nhưng tôi ở đây và tôi tin cậu. Lần này Bóp chịu bước lên."
+  },
+  {
+    "segment_id": "341",
+    "expected_filename": "341.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Giữa nền đất rộng, một bóng người bé xíu tách khỏi cả nhóm. Mình thích việc phim cho ta thấy Bóp trong hình hài bình thường ngay trước khi sức mạnh bùng lên. Người vừa quyết định giúp tất cả là anh chàng sợ hãi khi nãy, chứ đâu phải vị thần sáng rực mà họ muốn trông cậy."
+  },
+  {
+    "segment_id": "342",
+    "expected_filename": "342.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Ánh vàng phủ kín người Bóp. Sen Tri xuất hiện, lao vào cuộc chiến. Nếu chỉ so sức mạnh thuần túy, đây có lẽ là một trong số ít người có thể khiến Đum chùn bước. Nhưng có một thứ đáng ngại hơn mọi cú đấm, ấy là điều sẽ xảy ra khi Bóp mất niềm tin vào bản thân."
+  },
+  {
+    "segment_id": "343",
+    "expected_filename": "343.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Y lê na được gọi lại. Kế hoạch chống đỡ này đáng lẽ đã được triển khai sớm hơn, nhưng họ vẫn phải thử. Điều hay là đến phút cuối, người từng tỏ vẻ chẳng cần tin ai lại phải đặt cược vào sự phối hợp của một nhóm người mà ông chỉ vừa mới gặp."
+  },
+  {
+    "segment_id": "344",
+    "expected_filename": "344.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Đừng cầu xin mấy người ấy giúp nữa, ông phải làm phần việc của mình đi. Ngoài kia, cả những người có thể bay cũng phải chật vật giữ thăng bằng. Khoảng không giữa hai hành tinh đang trở thành thứ vũ khí nguy hiểm hơn bất kỳ khẩu pháo nào."
+  },
+  {
+    "segment_id": "345",
+    "expected_filename": "345.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Đến lượt Shang Chi. Anh nhận ra Ma Nhê Tô đang tìm cách tương tác với những chiếc vòng trên tay mình. Ông có thể tận dụng từ trường và sức mạnh của chúng. Vấn đề là muốn biết có thành công không, cậu phải chịu ném những món bảo bối ấy ra xa."
+  },
+  {
+    "segment_id": "346",
+    "expected_filename": "346.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Ngay bây giờ, ném đống trang sức ấy lên không trung đi. Một trong những vũ khí danh tiếng nhất mà vào tay ông cụ lại được gọi như đồ mua ngoài chợ. Nhưng khi những chiếc vòng rời tay Shang Chi, ta mới thấy ý tưởng liều lĩnh ấy có thể làm được gì."
+  },
+  {
+    "segment_id": "347",
+    "expected_filename": "347.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Giữa những mảnh vỡ, Shang Chi cố điều khiển quỹ đạo của những chiếc vòng. Từ mặt đất tới tận trên cao, mỗi người chỉ cần làm đúng một việc. Cái khó là tất cả phải làm cùng lúc. Chậm một nhịp thôi, người ở giữa khoảng không sẽ chẳng còn điểm tựa."
+  },
+  {
+    "segment_id": "348",
+    "expected_filename": "348.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Từng chút thời gian họ giành được bên ngoài là cơ hội cho nhóm đột nhập đi sâu thêm vào trong. Và cũng ở nơi này, Su tìm thấy câu trả lời cho điều cô đã lo lắng từ đầu phim. Lý do Đum quan tâm tới con trai cô từ rất lâu trước khi tai họa ập tới."
+  },
+  {
+    "segment_id": "349",
+    "expected_filename": "349.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Đum khuyên Su tốt nhất nên tránh xa người bên cạnh. Trong căn phòng phủ ánh xanh có một sự hiện diện khác thường. Từ đầu Su đã nói điều khiến mình lo ngại nhất ở Vích To là ma thuật. Bây giờ cô đang đứng ngay trước bằng chứng cho nỗi lo ấy."
+  },
+  {
+    "segment_id": "350",
+    "expected_filename": "350.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Đó là Oan Đa, Phù Thủy Đỏ. Theo Đum, người phụ nữ thoạt nhìn vô hại kia có sức mạnh rất khác thường. Cách ông giới thiệu cô như đang giới thiệu một món đồ quý khiến mình lạnh gáy. Người bước vào đây được phân loại theo công dụng."
+  },
+  {
+    "segment_id": "351",
+    "expected_filename": "351.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Ông có thể tước lấy sức mạnh của kẻ khác, tập hợp nhiều nguồn năng lượng rồi biến chúng thành của mình. Tới đây mới hiểu vì sao một người vừa có tài khoa học vừa giỏi phép thuật vẫn chưa hài lòng. Tất cả những gì ông giỏi đều có một giới hạn."
+  },
+  {
+    "segment_id": "352",
+    "expected_filename": "352.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Ông đưa Su đi xem thứ mình chuẩn bị. Các khoang sáng dần hiện ra trong không gian tối. Từ góc nhìn của Su, mỗi nơi ấy có thể là một người từng có gia đình đang đi tìm họ. Còn Đum gọi tất cả bằng một cái tên rất hài lòng, bộ sưu tập của ta."
+  },
+  {
+    "segment_id": "353",
+    "expected_filename": "353.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Kẻ thù, đối thủ, cả những kẻ từng phạm tội, được gom về từ khắp các vũ trụ. Nếu chỉ muốn trả thù Sờ Típ thì ông đã chẳng phải làm đến mức ấy. Đum đang tuyển chọn những ai sẽ được sống tiếp sau khi thế giới cũ biến mất."
+  },
+  {
+    "segment_id": "354",
+    "expected_filename": "354.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Ông hứa họ sẽ được tái sinh trong vương quốc tương lai. Một cuộc đời khác, một khởi đầu khác. Nghe giống điều Lô Ki từng muốn dành cho gia đình đội trưởng. Chỉ khác một chi tiết cực kỳ quan trọng. Ở đây người được cứu chẳng có quyền quyết định mình sẽ sống thế nào."
+  },
+  {
+    "segment_id": "355",
+    "expected_filename": "355.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Tất cả sẽ phải phục tùng Đum. Ông xem nơi này như một con thuyền cứu thế, còn mình là người duy nhất có quyền chọn ai được bước lên. Và người mẹ đứng trước mặt ông lúc này chỉ quan tâm đến một hành khách nhỏ tuổi mà cô muốn đưa về."
+  },
+  {
+    "segment_id": "356",
+    "expected_filename": "356.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Phờ Răng Lin có sức mạnh phi thường, có thể giúp định hình thứ Đum muốn tạo nên. Su nhắc ông rằng dù có bao nhiêu năng lực đi nữa, ông vẫn chỉ là một người bình thường. Đây đâu phải lần đầu cô phải đối phó với kẻ muốn lợi dụng con mình."
+  },
+  {
+    "segment_id": "357",
+    "expected_filename": "357.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Áo giáp, bùa chú, đủ thứ có thể bảo vệ ông trước một đòn tấn công từ ngoài. Nhưng có một người hiểu rất rõ khả năng của lớp chắn vô hình. Su nhìn thẳng vào Vích To, chậm rãi nhắc ông một điều đơn giản đến mức chẳng ai nghĩ tới."
+  },
+  {
+    "segment_id": "358",
+    "expected_filename": "358.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Ông vẫn phải thở. Và thế là thứ quyền năng cô thường dùng để chặn đòn, bảo vệ người khác bỗng trở thành mối đe dọa ngay bên trong lớp mặt nạ. Mình thích cách phim để một câu nói rất khẽ của Su khiến người đang nắm cả thế giới phải im lặng."
+  },
+  {
+    "segment_id": "359",
+    "expected_filename": "359.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Tôi chưa từng nghĩ mình sẽ có ngày làm chuyện này. Su hiểu Vích To từng là ai, từng có ý nghĩa thế nào đối với chồng cô. Nhưng ngay khi ông động đến con trai, tình bạn năm xưa chẳng còn đủ để cô do dự. Lúc này chính Đum mới là người phải lo giữ mạng."
+  },
+  {
+    "segment_id": "360",
+    "expected_filename": "360.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Tưởng đã áp đảo được ông thì Su lại phải đối mặt với một sự thật khác. Đum đã tính cả chuyện dành chỗ cho gia đình cô. Với ông, những khoang chứa kia là nơi trú ẩn. Với Su, đó là viễn cảnh cả nhà bị giam trong cuộc đời do một người khác viết ra."
+  },
+  {
+    "segment_id": "361",
+    "expected_filename": "361.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Cùng lúc ấy, Sờ Típ cũng tìm tới. Giờ thì người mà Đum muốn gặp nhất cuối cùng đã đứng đúng nơi ông chờ. Bên ngoài, đồng đội đang dốc toàn lực để mở đường vào đây. Nhưng có khi chính việc đưa đội trưởng vào mới là bước cuối cùng họ vô tình làm giúp Đum."
+  },
+  {
+    "segment_id": "362",
+    "expected_filename": "362.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Đum nhắc đến các đội anh hùng và cả gia đình của đội trưởng. Ông biết dù có lừa được cả thế giới, Sờ Típ cũng chẳng thể lừa chính mình về những người thân đã mất vì quyết định năm ấy. Câu này nghe rất đanh, nhưng mình nghĩ Đum đã cố tình đánh tráo hai chuyện."
+  },
+  {
+    "segment_id": "363",
+    "expected_filename": "363.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Sống tiếp cùng người mình yêu là một lựa chọn có thể gây hậu quả ngoài dự tính. Còn dùng hậu quả ấy để sắp xếp từng vụ va chạm tiếp theo là một quyết định có chủ đích. Cảm ơn ngươi đã tạo ra Đốc tờ Đum. Ông nói như thể suốt từng ấy năm mình chẳng hề có lựa chọn."
+  },
+  {
+    "segment_id": "364",
+    "expected_filename": "364.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Giờ mọi vật liệu đã đầy đủ. Thứ duy nhất cần thêm cho nghi thức lại chính là người đang đứng trước mặt ông. Thế là toàn bộ hành trình mà những người hùng tưởng mình chủ động thực hiện bỗng mang một ý nghĩa khác. Họ vừa giao tận tay đối thủ mảnh ghép còn thiếu."
+  },
+  {
+    "segment_id": "365",
+    "expected_filename": "365.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Bên ngoài, Bóp vẫn đang cố chống đỡ. Người ở cạnh anh nuôi hy vọng giáo sư X có thể giúp giữ cho phần tối trong tâm trí đừng trỗi dậy. Chỉ cần ông tới kịp. Một yêu cầu nghe đơn giản đến đau lòng khi tất cả đang ở những vị trí cách xa nhau."
+  },
+  {
+    "segment_id": "366",
+    "expected_filename": "366.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Những tiếng gọi bắt đầu trở nên đứt quãng. Tình thế khiến ta nhớ giới hạn của lời hứa khi nãy. Tôi sẽ ở bên cậu. Nhưng liệu còn cách nào giữ lời khi người này đang bị kéo ra xa người kia, còn những bức tường xung quanh cũng vỡ vụn từng mảng?"
+  },
+  {
+    "segment_id": "367",
+    "expected_filename": "367.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Khung cảnh bên ngoài biến dạng. Giờ đây các nhân vật nhỏ bé đến mức gần như lẫn vào giữa những vệt sáng. Đây là đoạn mình ước phim chịu dừng lâu hơn ở từng nhóm. Có những gương mặt chỉ vừa được nhận ra, cảnh đã cắt sang một thảm họa khác."
+  },
+  {
+    "segment_id": "368",
+    "expected_filename": "368.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Từ chỗ nhìn xuống từng thành phố, ta phải lùi ra tận ngoài hành tinh mới thấy hết mức độ nghiêm trọng. Những gì họ làm được chỉ đủ trì hoãn va chạm. Thế mà giữa cuộc chạy đua này, điều Bóp sợ nhất cuối cùng cũng tìm được cách len vào."
+  },
+  {
+    "segment_id": "369",
+    "expected_filename": "369.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Ánh sáng từ cơ thể Sen Tri bùng lên. Người vừa sợ hãi hỏi nếu tôi trở thành kẻ mà tôi chẳng thể kiểm soát thì sao, giờ lại phải chiến đấu ngay bên trong tâm trí mình. Có một giọng nói biết chính xác phải gọi anh bằng cái tên nào."
+  },
+  {
+    "segment_id": "370",
+    "expected_filename": "370.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Tỉnh dậy đi, Rô Bớt. Chỉ mấy chữ thôi mà cảm giác còn lạnh hơn cả khung cảnh phía ngoài. Chúng ta vừa hy vọng một người có thể giúp Bóp giữ quyền kiểm soát. Nhưng kẻ gọi anh thức dậy lại dường như muốn điều trái ngược."
+  },
+  {
+    "segment_id": "371",
+    "expected_filename": "371.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Trong căn phòng đã tan hoang, sắc tím quen thuộc lại bừng sáng. Gambit phải ghì chặt kẻ đeo mặt nạ ngay trước mặt mình. Từ đầu phim đến giờ anh đã giao chiến với bao nhiêu vị khách lạ, lần này rốt cuộc chẳng còn ai phải giải thích ai mới là kẻ thù."
+  },
+  {
+    "segment_id": "372",
+    "expected_filename": "372.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Ở một góc khác, đến cả làn da rắn như đá của Ben cũng khó chống nổi sức ép. Những người bên trong vừa đánh vừa phải che cho nhau. Phim cắt liên tục từ căn phòng nhỏ ra không gian bao la, nơi hai hành tinh chỉ còn cách nhau một khoảng rất hẹp."
+  },
+  {
+    "segment_id": "373",
+    "expected_filename": "373.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Một vệt sáng chạy dọc đường chân trời. Giữa hai hành tinh lúc này chẳng còn đủ chỗ cho bất cứ loại lá chắn nào. Câu hỏi ở đầu video cuối cùng cũng có lời đáp từ các dị nhân. Họ chọn cho cả hai bên một cơ hội, dù cơ hội đó nhỏ đến mức nào."
+  },
+  {
+    "segment_id": "374",
+    "expected_filename": "374.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Nhưng với Đum, tất cả vừa diễn ra đúng như dự tính. Ông trở lại giữa căn phòng, yêu cầu đưa Rô Giơ tới gần. Giữa những tiếng đổ vỡ, chi tiết khiến mình chú ý là ông vẫn muốn Sờ Típ tận mắt chứng kiến chuyện sắp xảy ra."
+  },
+  {
+    "segment_id": "375",
+    "expected_filename": "375.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Ở chính giữa là nơi nghi thức được chuẩn bị. Sờ Típ lao về phía trước, cố tìm hai người mà mình đã đánh đổi tất cả để được ở bên. Giờ đây anh chẳng còn nghĩ đến việc liệu mình có thể được tha thứ hay không. Anh chỉ muốn biết vợ con còn ổn chứ."
+  },
+  {
+    "segment_id": "376",
+    "expected_filename": "376.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Sau bao nhiêu lần nghe Đum nói thay cho những người đã mất, cuối cùng ta cũng được nghe tiếng Péc Ghi gọi chồng. Cô bảo anh khoan lại. Ngay trong khoảnh khắc cả hai mong mỏi từ khi bị chia cắt, anh vẫn chẳng thể cứ thế chạy tới ôm lấy cô."
+  },
+  {
+    "segment_id": "377",
+    "expected_filename": "377.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Em có bị thương không? Qua những thanh chắn màu đỏ, Péc Ghi nói cô chẳng thấy con đâu. Sờ Típ cố tiến lại gần. Chỉ một lát nữa thôi, bạn sẽ nhận ra vì sao lúc này cần phải nhìn kỹ người đang nói với anh từ phía bên kia song chắn."
+  },
+  {
+    "segment_id": "378",
+    "expected_filename": "378.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Mọi chuyện đã kết thúc từ nhiều năm trước, kể cả sau khi anh giành chiến thắng ngày ấy. Mình nghĩ đây mới là thử thách lớn nhất dành cho Sờ Típ. Nếu được nghe lại lời từ biệt, liệu lần này anh có chịu chấp nhận rằng thời gian của hai người đã hết?"
+  },
+  {
+    "segment_id": "379",
+    "expected_filename": "379.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Đây chẳng phải Sờ Típ của em. Người đàn ông ấy từng tin sau tất cả những gì đã hy sinh, anh có quyền giữ lại một chút gì đó cho riêng mình. Nghe tới đây mình lại nhớ cái kết từng khiến bao khán giả mừng rơi nước mắt. Ai mà chẳng mong anh làm vậy?"
+  },
+  {
+    "segment_id": "380",
+    "expected_filename": "380.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Anh ấy muốn được làm lại, còn anh thì sao? Cùng một câu hỏi nhưng giờ Sờ Típ đã thấy cái giá mà Đum khẳng định người khác phải trả. Và khi ta còn chờ câu trả lời, phim cho thấy thời gian để lựa chọn đang cạn dần."
+  },
+  {
+    "segment_id": "381",
+    "expected_filename": "381.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Vừa rồi Péc Ghi còn ở phía dưới. Vậy mà chớp mắt một cái đã có một người giống hệt cô đứng ngang tầm mắt Sờ Típ. Người này liên tục nhắc anh chỉ cần thoáng nghi ngờ là sẽ mất tất cả. Một lời thúc giục nghe rất lạ từ người vợ luôn hiểu anh."
+  },
+  {
+    "segment_id": "382",
+    "expected_filename": "382.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Tôi nói đúng chứ? Sờ Típ bất ngờ chộp lấy đối phương. Gương mặt Péc Ghi biến mất, thay vào đó là một chiếc mặt nạ kim loại. Hóa ra ngay cả hình dáng người anh yêu nhất cũng bị đem ra làm bẫy. Và anh đáp trả bằng tất cả cơn giận đã kìm nén."
+  },
+  {
+    "segment_id": "383",
+    "expected_filename": "383.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Ánh sáng bùng lên, kéo cả hai phía vào những biến động mới. Trong lúc Sờ Típ còn mắc kẹt giữa điều mình muốn và điều mình sợ, bên ngoài đã có người quyết định chẳng để cho Đum thêm một giây nào để hoàn tất công việc."
+  },
+  {
+    "segment_id": "384",
+    "expected_filename": "384.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Một nguồn sức mạnh xé toạc không gian tối. Thần sấm đã tới. Người vừa quỳ xuống cầu xin được về bên con giờ phải đối đầu với kẻ sẵn sàng biến mọi đứa trẻ khác thành vật hy sinh. Nếu có ai hiểu được cơn giận của Đum thì có lẽ đó chính là Thor."
+  },
+  {
+    "segment_id": "385",
+    "expected_filename": "385.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Phép thuật xanh va thẳng vào sức mạnh của vị thần. Đây là lúc lời cầu xin giữa khu rừng phát huy ý nghĩa. Thor đã chuẩn bị cho mình đủ quyết tâm để dốc toàn lực. Nhưng có một thứ cha anh chẳng thể chuẩn bị thay anh, đó là gương mặt nằm sau chiếc mặt nạ."
+  },
+  {
+    "segment_id": "386",
+    "expected_filename": "386.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Lớp kim loại bị tổn hại, để lộ một phần khuôn mặt Vích To. Hãy nhìn Thor. Anh vừa có cơ hội mà tất cả chờ đợi từ đầu trận, áp sát kẻ thù ở khoảng cách chỉ cần một đòn là có thể định đoạt. Vậy mà anh lại khựng một nhịp."
+  },
+  {
+    "segment_id": "387",
+    "expected_filename": "387.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Gương mặt ấy giống X Tác. Người bạn cũ đã chấp nhận bỏ lại con gái để những gia đình khác được đoàn tụ. Mình thích việc phim để chính Thor trải qua cú sốc này. Trong tất cả những người ở đây, anh hiểu rõ nhất chuyện chỉ một nhịp do dự có thể khiến mình ân hận bao lâu."
+  },
+  {
+    "segment_id": "388",
+    "expected_filename": "388.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Đum đáp rằng từng ấy phiên bản giống nhau cũng chẳng có gì đáng ngạc nhiên. Đừng nhầm vẻ ngoài với con người thực sự. Điều trớ trêu là câu ấy cũng có thể dùng để nói với chính ông. Một thế giới đầy bản sao người thân đâu có thể thay thế những gì ông đã mất."
+  },
+  {
+    "segment_id": "389",
+    "expected_filename": "389.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Đòn phản công của Đum nhắm thẳng vào lời Thor hứa với con gái. Tôi đã hứa với con bé sẽ trở lại. Nghe giọng anh lúc này mới thấy lời hứa kia quý đến mức nào. Anh từng sẵn lòng bỏ mạng trong vô số trận đánh, nhưng riêng hôm nay thì tuyệt đối không được."
+  },
+  {
+    "segment_id": "390",
+    "expected_filename": "390.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Và Đum bảo đó chính là vấn đề. Ông luôn trừng phạt những kẻ chẳng giữ lời. Đến đây mọi lập luận về chuyện sắp xếp lại đa vũ trụ đều trở nên quá xa xỉ. Chỉ còn một người cố tình khiến một đứa trẻ phải chờ bố về trong vô vọng."
+  },
+  {
+    "segment_id": "391",
+    "expected_filename": "391.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Thor vẫn cố vùng lên. Ánh sáng trên bộ giáp Đum, vết nứt trên mặt nạ, tất cả đều cho thấy ông có thể bị thương. Điều đau nhất là ta biết Thor đủ sức khiến đối thủ phải chao đảo, nên cứ chờ một khoảnh khắc ở đó anh sẽ lật ngược tình thế."
+  },
+  {
+    "segment_id": "392",
+    "expected_filename": "392.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Nhưng rất nhiều trận chiến trong đời vị thần này đã kết thúc bằng việc mất đi một người thân. Lần này người chờ ở nhà lại là Lớp. Và trong khi khán giả còn bám lấy hy vọng về cuộc đoàn tụ, máy quay lùi lại, để lộ khoảng trống giữa hai đối thủ."
+  },
+  {
+    "segment_id": "393",
+    "expected_filename": "393.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Vũ khí nằm lại dưới đất. Cả cuộc đời phiêu lưu của Thor bỗng thu về lời hẹn sẽ về ăn tối. Điều cay đắng là cô bé ở nhà từng muốn theo anh đi chiến đấu. Người cha đã làm đủ mọi cách để con được an toàn, chỉ thiếu cách đưa mình về bên con."
+  },
+  {
+    "segment_id": "394",
+    "expected_filename": "394.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Đum nhắc đến Van Ha La, nơi các chiến binh ngã xuống được đón về. Mình từng nghĩ đó là kết cục vinh quang nhất đối với một vị thần chiến trận. Tới lúc nghe lời cầu nguyện của Thor mới hiểu phần thưởng mà anh muốn lúc này thực ra nhỏ hơn thế rất nhiều."
+  },
+  {
+    "segment_id": "395",
+    "expected_filename": "395.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Sờ Típ chứng kiến hậu quả của cuộc chiến. Đum lại nhắc đến điệu nhảy cuối cùng ngày ấy, bảo lẽ ra nhảy xong anh phải quay về. Cứ như mọi đau khổ vừa xảy ra đều có thể đổ hết lên một người chỉ vì đã ở lại lâu hơn một bản nhạc."
+  },
+  {
+    "segment_id": "396",
+    "expected_filename": "396.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Tôi đâu muốn làm hại ai. Nhưng Đum chẳng cần một lời xin lỗi. Ông muốn người đàn ông trước mặt phải chịu trừng phạt. Mình nghĩ Sờ Típ có thể nhận trách nhiệm tìm cách sửa hậu quả mà chẳng cần nhận thay tội của kẻ vừa xuống tay với bạn mình."
+  },
+  {
+    "segment_id": "397",
+    "expected_filename": "397.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Kế hoạch của Đum gần hoàn tất. Theo cách ông ví von, các cuộc va chạm đã chuẩn bị đất, còn trái tim thế giới là hạt giống. Hạt giống cần được tưới để nảy mầm. Và thứ ông định dùng để đánh thức nó mới là lý do ông giữ gia đình đội trưởng lại đến tận bây giờ."
+  },
+  {
+    "segment_id": "398",
+    "expected_filename": "398.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Sờ Típ xin ông tha cho những người khác. Đum bỗng nhắc tới tuổi của cậu bé. Năm nay con trai anh tròn mười hai. Cùng một ngày sinh nhật, ở căn nhà kia có món quà được giấu vụng về. Còn ở một căn nhà khác chỉ có một người cha ngồi đếm thời gian."
+  },
+  {
+    "segment_id": "399",
+    "expected_filename": "399.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Vích To kể bao đêm ngồi một mình trong căn phòng trống, viết những tấm thiệp chẳng bao giờ gửi được. Từ khi con rời khỏi cuộc đời ông, mỗi giây trôi qua ông đều đếm. Chi tiết ấy làm mình hiểu nỗi đau của ông hơn tất cả những đoạn giải thích về các vũ trụ cộng lại."
+  },
+  {
+    "segment_id": "400",
+    "expected_filename": "400.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Giờ đến lượt ngươi. Đum định biến cuộc sống tiếp theo của Sờ Típ thành một nhà tù riêng. Hình phạt ông cho là tương xứng chính là bắt một người cha sống tiếp, chứng kiến thế giới vẫn vận hành như thường sau khi điều quý giá nhất của mình đã biến mất."
+  },
+  {
+    "segment_id": "401",
+    "expected_filename": "401.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Nghi thức cần một tâm hồn thuần khiết để xây nên thế giới mới. Và Đum đã chọn xong. Khi nghe ông nói người phải trả giá hôm nay chẳng phải Sờ Típ, mình nghĩ đến thằng bé trách bố hôm nào cũng hứa đi xem mình thi đấu rồi lại chẳng đến."
+  },
+  {
+    "segment_id": "402",
+    "expected_filename": "402.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Chính con trai anh sẽ trở thành nguồn sáng của thế giới mới. Đum nói về điều ấy như thể đang ban một đặc ân. Còn người nghe chỉ biết đó là con mình. Bi kịch của người đàn ông ngồi viết thiệp trong căn phòng trống cuối cùng được chính ông lặp lại với một gia đình khác."
+  },
+  {
+    "segment_id": "403",
+    "expected_filename": "403.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Hai thế giới tiến sát vào nhau. Lần đầu phim cho xem cảnh này, ta còn ngồi đoán ai sẽ bấm nút trước. Lần cuối, chẳng ai còn đứng trước một cái nút để chọn nữa. Người đang quyết định số phận của mọi người đã chuẩn bị cho phút giây này từ rất lâu rồi."
+  },
+  {
+    "segment_id": "404",
+    "expected_filename": "404.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Luồng sáng xanh vọt thẳng lên bầu trời. Đum đã biến sự va chạm thành điểm khởi đầu cho nghi thức của mình. Cùng một khoảnh khắc, ở dưới kia là ngày tận thế, còn trong mắt người đứng sau chiếc mặt nạ lại là bình minh đầu tiên của một vương quốc."
+  },
+  {
+    "segment_id": "405",
+    "expected_filename": "405.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Thay vào đó, từng phần còn sót lại được ghép vào nhau. Một nơi chấm dứt, một nơi khác bắt đầu ngay trên phần đất ấy. Nhớ lại bộ sưu tập trong phòng của Đum, ta mới thấy ý nghĩa thật sự của những chiếc khoang. Ông đã chọn cư dân trước cả khi tạo ra vương quốc."
+  },
+  {
+    "segment_id": "406",
+    "expected_filename": "406.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Thuở ban sơ, trời đất chỉ là hư vô. Phim bỗng chuyển sang giọng kể trang trọng như đang đọc một truyền thuyết sáng thế. Chúng ta vừa tận mắt chứng kiến những chuyện khủng khiếp xảy ra. Vậy mà hãy nghe người dân ở thế giới mới kể lại xem, câu chuyện đã đổi khác hoàn toàn."
+  },
+  {
+    "segment_id": "407",
+    "expected_filename": "407.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Bầu trời nguội lạnh, lục địa hình thành, rồi các vương quốc lần lượt mọc lên. Kẻ thắng trận có thể viết lại lịch sử. Còn Đum đi xa hơn một bước, ông tạo ra cả một thế giới mà ở đó lịch sử chỉ bắt đầu từ ngày ông giành chiến thắng."
+  },
+  {
+    "segment_id": "408",
+    "expected_filename": "408.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Từ những miền đất trù phú đến những vùng hoang dã, nơi nào cũng được đưa vào câu chuyện về công lao của đấng sáng tạo. Chẳng ai nhắc đến những con người đã cố ngăn va chạm. Cũng chẳng ai kể cho lũ trẻ nghe về cái giá thật sự của ánh sáng trên đầu chúng."
+  },
+  {
+    "segment_id": "409",
+    "expected_filename": "409.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Cả căn phòng đồng thanh cảm tạ người đã ban sự sống và hy vọng. Điều ám ảnh nhất với mình là trông họ bình thản vô cùng. Cứ như chưa từng có một ngày nào họ đứng ở hai bên chiến tuyến, cố giành giật từng giây để thoát khỏi chính người đang được ngợi ca."
+  },
+  {
+    "segment_id": "410",
+    "expected_filename": "410.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Và nhìn xem ai đang đứng trong hàng ngũ ấy. Rít, người hiểu rõ từng sai số trong kế hoạch, từng tin chỉ cần nói chuyện là có thể thuyết phục bạn mình. Giờ đây anh cũng khoác lên bộ đồ trắng, nhắc đến ngày họ được đánh thức và tìm thấy đường đi."
+  },
+  {
+    "segment_id": "411",
+    "expected_filename": "411.wav",
+    "section": "act3",
+    "emotion_tone": "engaging",
+    "narration_text": "Đốc tờ Đum đã cứu chúng ta. Chỉ một câu ấy đủ khép lại cả màn tranh luận đầu phim. Người có quyền kể lại sự kiện đã biến kẻ làm các thế giới sụp đổ thành ân nhân. Nhưng nét mặt thoáng thay đổi kia khiến mình vẫn muốn giữ lại một chút nghi ngờ."
+  },
+  {
+    "segment_id": "412",
+    "expected_filename": "412.wav",
+    "section": "ending",
+    "emotion_tone": "engaging",
+    "narration_text": "Liệu họ thật sự quên hết, hay có người đang nhớ ra nhưng chưa dám lên tiếng? Phim chưa cho ta câu trả lời chắc chắn. Chỉ thấy trên cao, người từng chọc bạn vì cái ngai cứ mỗi năm lại cao thêm giờ phải ngước nhìn ông ngồi trên chiếc ngai lớn nhất đời mình."
+  },
+  {
+    "segment_id": "413",
+    "expected_filename": "413.wav",
+    "section": "ending",
+    "emotion_tone": "engaging",
+    "narration_text": "Mình chấm phim tám trên mười. Phần giữa có quá nhiều nhóm thay phiên giải thích cùng một kế hoạch, vài trận đánh cắt nhanh đến khó theo kịp. Bù lại, một công thức làm bánh và những tấm thiệp chưa gửi khiến mình nhớ mãi những con người phía sau cuộc chiến."
+  },
+  {
+    "segment_id": "414",
+    "expected_filename": "414.wav",
+    "section": "ending",
+    "emotion_tone": "engaging",
+    "narration_text": "Nếu được trở về sau điệu nhảy, liệu Sờ Típ có nên bước ra khỏi căn nhà ấy? Mình nghĩ anh có quyền chọn hạnh phúc. Điều anh nợ người khác là sửa sai khi biết hậu quả. Còn người biến nỗi đau thành hình phạt cho một đứa trẻ vẫn phải chịu trách nhiệm về lựa chọn đó."
+  },
+  {
+    "segment_id": "415",
+    "expected_filename": "415.wav",
+    "section": "ending",
+    "emotion_tone": "engaging",
+    "narration_text": "Có một điều mình muốn nghe ý kiến của bạn. Nếu đứng ở vị trí Lô Gan, bạn sẽ cho Người Nhện bao nhiêu giây để chứng minh lá chắn có tác dụng? Nhớ nhé, từng giây bạn cho cậu ấy cũng là từng giây cuối cùng của những người đang chờ bạn trở về."
+  },
+  {
+    "segment_id": "416",
+    "expected_filename": "416.wav",
+    "section": "outro",
+    "emotion_tone": "engaging",
+    "narration_text": "Và khoan tắt máy, cuối bản phim còn tặng chúng ta cảnh một kỵ sĩ cưỡi khủng long. Theo bạn, ai sẽ là người đầu tiên nhớ ra thế giới cũ? Hẹn gặp lại bạn ở Trạm Cày Đêm."
+  }
+]

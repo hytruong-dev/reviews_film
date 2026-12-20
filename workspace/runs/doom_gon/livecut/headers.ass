@@ -1,0 +1,17 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Segoe UI Black,72,&H00FFFFFF,&H00FFFFFF,&H0013100C,&H70000000,0,0,0,0,100,100,0,0,1,2,1,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:01:08.00,Main,,0,0,0,,{\pos(960,60)\fs68\bord0\shad0\i1}ĐỂ CỨU CON, BẠN DÁM {\c&H32DBFF&}ĐÁNH ĐỔI CẢ VŨ TRỤ?
+Dialogue: 0,0:01:08.00,0:02:04.00,Main,,0,0,0,,{\pos(960,60)\fs68\bord0\shad0\i1}ĐIỀU GÌ KHIẾN {\c&H32DBFF&}THẦN SẤM SỢ HÃI?
+Dialogue: 0,0:02:04.00,0:03:09.00,Main,,0,0,0,,{\pos(960,60)\fs68\bord0\shad0\i1}TẠI SAO DOOM {\c&H32DBFF&}ĐỔI MỤC TIÊU?
+Dialogue: 0,0:03:09.00,0:04:39.00,Main,,0,0,0,,{\pos(960,60)\fs68\bord0\shad0\i1}CON TRAI STEVE {\c&H32DBFF&}ĐÃ BIẾN ĐÂU?
+Dialogue: 0,0:04:39.00,0:05:15.00,Main,,0,0,0,,{\pos(960,60)\fs68\bord0\shad0\i1}THOR QUỲ GỐI {\c&H32DBFF&}ĐỂ XIN ĐIỀU GÌ?
+Dialogue: 0,0:05:15.00,0:07:20.77,Main,,0,0,0,,{\pos(960,60)\fs68\bord0\shad0\i1}VÌ SAO STEVE NHẬN RA {\c&H32DBFF&}PEGGY GIẢ?

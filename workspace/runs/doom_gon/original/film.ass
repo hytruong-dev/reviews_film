@@ -1,0 +1,1042 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Segoe UI Black,72,&H00FFFFFF,&H00FFFFFF,&H0013100C,&H70000000,0,0,0,0,100,100,0,0,1,2,1,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:39:00.70,Main,,0,0,0,,{\an4\pos(63,37)\fs26\bord0\shad0}AVENGERS   {\c&H67EDB4&}NGÀY TẬN THẾ
+Dialogue: 0,0:00:00.00,0:39:00.70,Main,,0,0,0,,{\an6\pos(1218,38)\fs22\bord0\shad0\alpha&H60&}TRẠM CÀY ĐÊM
+Dialogue: 0,0:00:00.00,0:01:20.97,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 01   /   NẾU CHỈ CÒN MỘT TRÁI ĐẤT
+Dialogue: 0,0:00:00.00,0:01:20.97,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:01:20.97,0:02:27.97,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 02   /   NGƯỜI NHỆN XIN THÊM THỜI GIAN
+Dialogue: 0,0:01:20.97,0:02:27.97,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:02:27.97,0:05:42.57,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 03   /   BỘ TỨ VÀ NỬA CHÌA KHÓA
+Dialogue: 0,0:02:27.97,0:05:42.57,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:05:42.57,0:06:47.10,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 04   /   SINH NHẬT CON TRAI STEVE
+Dialogue: 0,0:05:42.57,0:06:47.10,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:06:47.10,0:08:50.47,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 05   /   VÌ SAO LOKI GÕ CỬA
+Dialogue: 0,0:06:47.10,0:08:50.47,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:08:50.47,0:10:14.83,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 06   /   LỜI HỨA CỦA THOR
+Dialogue: 0,0:08:50.47,0:10:14.83,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:10:14.83,0:11:22.07,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 07   /   HAI ĐỘI CÙNG MỘT CÁI TÊN
+Dialogue: 0,0:10:14.83,0:11:22.07,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:11:22.07,0:11:39.87,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 08   /   NGƯỜI BẠN CŨ TRỞ VỀ
+Dialogue: 0,0:11:22.07,0:11:39.87,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:11:39.87,0:13:07.27,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 09   /   KẾ HOẠCH BA KHẨU PHÁO
+Dialogue: 0,0:11:39.87,0:13:07.27,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:13:07.27,0:14:33.93,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 10   /   TRỞ LẠI THẾ GIỚI DỊ NHÂN
+Dialogue: 0,0:13:07.27,0:14:33.93,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:14:33.93,0:15:55.00,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 11   /   HAI QUỐC VƯƠNG VÀ NGUỒN NĂNG LƯỢNG
+Dialogue: 0,0:14:33.93,0:15:55.00,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:15:55.00,0:17:04.27,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 12   /   HAI ÔNG BỐ ĐI TÌM LOKI
+Dialogue: 0,0:15:55.00,0:17:04.27,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:17:04.27,0:17:33.23,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 13   /   CUỘC GẶP CỦA CHARLES VÀ ERIK
+Dialogue: 0,0:17:04.27,0:17:33.23,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:17:33.23,0:19:21.13,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 14   /   BẢN NHẠC TRONG KHO KÝ ỨC
+Dialogue: 0,0:17:33.23,0:19:21.13,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:19:21.13,0:20:40.33,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 15   /   LỜI BUỘC TỘI CỦA DOOM
+Dialogue: 0,0:19:21.13,0:20:40.33,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:20:40.33,0:21:50.47,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 16   /   NHỮNG KHẨU PHÁO ĐỔI MỤC TIÊU
+Dialogue: 0,0:20:40.33,0:21:50.47,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:21:50.47,0:22:59.13,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 17   /   SUE VÀ SỨC ÉP CỦA NƯỚC
+Dialogue: 0,0:21:50.47,0:22:59.13,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:22:59.13,0:25:10.10,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 18   /   CUỘC GỌI VỀ NHÀ CỦA SCOTT
+Dialogue: 0,0:22:59.13,0:25:10.10,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:25:10.10,0:26:19.33,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 19   /   LỰA CHỌN CỦA MAGNETO
+Dialogue: 0,0:25:10.10,0:26:19.33,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:26:19.33,0:27:26.97,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 20   /   CÂU HỎI REED KHÔNG THỂ TRẢ LỜI
+Dialogue: 0,0:26:19.33,0:27:26.97,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:27:26.97,0:29:38.63,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 21   /   NHỮNG NGƯỜI SỐNG SÓT
+Dialogue: 0,0:27:26.97,0:29:38.63,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:29:38.63,0:30:17.67,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 22   /   MỘT LỜI CẦU NGUYỆN
+Dialogue: 0,0:29:38.63,0:30:17.67,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:30:17.67,0:31:07.97,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 23   /   NIỀM TIN DÀNH CHO BOB
+Dialogue: 0,0:30:17.67,0:31:07.97,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:31:07.97,0:32:45.87,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 24   /   BỘ SƯU TẬP CỦA DOOM
+Dialogue: 0,0:31:07.97,0:32:45.87,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:32:45.87,0:34:33.73,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 25   /   CÁI GIÁ CỦA CUỘC HỘI NGỘ
+Dialogue: 0,0:32:45.87,0:34:33.73,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:34:33.73,0:36:13.53,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 26   /   LỜI HẸN TRỞ VỀ
+Dialogue: 0,0:34:33.73,0:36:13.53,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:36:13.53,0:37:33.50,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 27   /   NHỮNG TẤM THIỆP KHÔNG NGƯỜI NHẬN
+Dialogue: 0,0:36:13.53,0:37:33.50,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:37:33.50,0:38:23.80,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 28   /   AI VIẾT LẠI LỊCH SỬ?
+Dialogue: 0,0:37:33.50,0:38:23.80,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:38:23.80,0:39:00.70,Main,,0,0,0,,{\an4\pos(66,505)\fs24\bord0\shad1\c&H67EDB4&}CHƯƠNG 29   /   CHẤM ĐIỂM VÀ TRANH LUẬN
+Dialogue: 0,0:38:23.80,0:39:00.70,Main,,0,0,0,,{\an7\move(-1280,703,0,703)\p1\bord0\shad0\c&H67EDB4&}m 0 0 l 1280 0 1280 4 0 4
+Dialogue: 0,0:00:00.00,0:00:02.38,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu hai Trái Đất sắp đâm vào\Nnhau, bạn sẽ cứu bên nào?
+Dialogue: 0,0:00:02.38,0:00:05.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Câu trả lời của các dị nhân là\Nmang bom sang hành tinh bên cạnh.
+Dialogue: 0,0:00:05.13,0:00:07.70,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và người phải bấm nút lại tưởng\Nhôm nay mình đi cứu thế giới.
+Dialogue: 0,0:00:07.70,0:00:10.16,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mở màn Avengers Ngày Tận Thế,\NGambit nhớ hồi nhỏ ở New Orleans,
+Dialogue: 0,0:00:10.16,0:00:13.75,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}có ông mục sư cứ bảo rồi lửa sẽ trút\Nxuống từ trời. Hồi ấy anh cười ông già.
+Dialogue: 0,0:00:13.75,0:00:16.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giờ thì cái người duy nhất còn thấy\Nchuyện này buồn cười chắc là ông mục sư.
+Dialogue: 0,0:00:16.97,0:00:19.71,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Phương án cứu cả hai bên đã thất bại.\NĐối phương cũng chẳng chịu nghe.
+Dialogue: 0,0:00:19.71,0:00:22.63,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mình thích cách phim cho ta bước vào\Nđúng lúc cuộc tranh luận đã gần xong.
+Dialogue: 0,0:00:22.63,0:00:24.64,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ai cũng mệt, và chỉ cần\Nmột người nói muộn rồi,
+Dialogue: 0,0:00:24.64,0:00:26.47,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cả phòng bắt đầu tính\Nchuyện hy sinh người khác.
+Dialogue: 0,0:00:26.47,0:00:30.03,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Biệt đội đột kích vừa đáp xuống đã khiến\Nđồng đội ở nhà phải gọi hỏi còn sống không.
+Dialogue: 0,0:00:30.03,0:00:33.21,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rồi giữa khói lửa, một bộ đồ đỏ lò\Ndò xuất hiện bên bộ đồ vàng. Vâng,
+Dialogue: 0,0:00:33.21,0:00:35.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}giao vận mệnh hành tinh cho Đét\NPun và người sói. Yên tâm hẳn.
+Dialogue: 0,0:00:35.83,0:00:38.70,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Tin vui là quả bom vẫn nguyên vẹn.\NTin buồn là họ phải tự kích hoạt,
+Dialogue: 0,0:00:38.70,0:00:41.21,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}trong khi chỉ còn hai mươi bốn\Nphút nữa sẽ xảy ra va chạm.
+Dialogue: 0,0:00:41.21,0:00:42.64,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và lúc nghe chuyện chẳng có chuyến về,
+Dialogue: 0,0:00:42.64,0:00:45.33,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}anh chàng áo đỏ bỗng thấy kế\Nhoạch hôm nay có gì đó sai sai.
+Dialogue: 0,0:00:45.33,0:00:47.65,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đang thắc mắc trường dị nhân\Nlấy đâu ra tiền mua đồ xịn,
+Dialogue: 0,0:00:47.65,0:00:50.69,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}anh bỗng quay về vấn đề cấp bách hơn\Nnhiều. Khoan đã, cái vụ không về ấy,
+Dialogue: 0,0:00:50.69,0:00:53.37,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ý ông là một mình ông ở lại,\Nhay tính luôn cả tôi vào đấy?
+Dialogue: 0,0:00:53.37,0:00:55.93,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Câu trả lời của Lô Gan khiến mọi\Nlời bông đùa lập tức đổi vị.
+Dialogue: 0,0:00:55.93,0:00:57.99,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Họ đến để phá hủy chính Trái\NĐất đang đứng dưới chân.
+Dialogue: 0,0:00:57.99,0:00:59.19,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nghĩa là dù hoàn thành nhiệm vụ,
+Dialogue: 0,0:00:59.19,0:01:02.27,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}hai người có khả năng hồi phục đáng nể\Nnhất đội cũng chẳng còn chỗ nào mà về.
+Dialogue: 0,0:01:02.27,0:01:05.15,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đang đùn đẩy xem ai ở lại lo việc\Nkhó, cả hai nhận ra có khách.
+Dialogue: 0,0:01:05.15,0:01:08.57,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và đây mới là phần ác của kịch bản.\NLúc hành tinh kia còn bé xíu trên bầu trời,
+Dialogue: 0,0:01:08.57,0:01:12.17,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ta có thể dễ dàng đồng ý với các dị nhân.\NGiờ cư dân ở đó đến tận nơi rồi.
+Dialogue: 0,0:01:12.17,0:01:13.40,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một bóng người lao vào cản họ,
+Dialogue: 0,0:01:13.40,0:01:16.39,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}di chuyển linh hoạt đến mức cặp móng\Nvuốt của Lô Gan cũng khó lòng tóm được.
+Dialogue: 0,0:01:16.39,0:01:18.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Với anh chàng vừa xuất hiện,\Ntình hình đơn giản hơn nhiều.
+Dialogue: 0,0:01:18.50,0:01:20.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Có hai vị khách lạ mang thứ\Ncực kỳ nguy hiểm đến nhà mình.
+Dialogue: 0,0:01:20.97,0:01:23.29,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đó là Người Nhện. Ngay khi nhận\Nra thứ đối phương đem tới,
+Dialogue: 0,0:01:23.29,0:01:25.44,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}anh hiểu cuộc thương lượng\Ngiữa hai thế giới đã đổ bể.
+Dialogue: 0,0:01:25.44,0:01:27.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Điều mình để ý là anh vẫn cố nói chuyện.
+Dialogue: 0,0:01:27.23,0:01:30.45,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một người có thể tránh được đòn đánh trong\Ntích tắc lại chịu mất từng giây quý giá
+Dialogue: 0,0:01:30.45,0:01:31.17,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}để thuyết phục họ.
+Dialogue: 0,0:01:31.17,0:01:34.19,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Phía Người Nhện đã chuẩn bị một trường\Nlực để đổi hướng va chạm. Nếu thành công,
+Dialogue: 0,0:01:34.19,0:01:37.40,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cả hai bên đều sẽ sống. Lô Gan cũng\Ncó cả một đội ngũ thiên tài ở nhà,
+Dialogue: 0,0:01:37.40,0:01:40.07,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}và kết luận họ đưa ra lại là\Ncách ấy chẳng có tác dụng gì.
+Dialogue: 0,0:01:40.07,0:01:43.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ai sai sẽ phải trả giá? Nếu Lô Gan nhầm,\Nmột thế giới biến mất oan uổng.
+Dialogue: 0,0:01:43.23,0:01:45.47,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu Người Nhện nhầm, cả hai\Ncùng biến mất. Chỉ có điều,
+Dialogue: 0,0:01:45.47,0:01:47.70,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}muốn biết Người Nhện đúng hay\Nsai thì phải cho anh thử.
+Dialogue: 0,0:01:47.70,0:01:49.57,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mà đó chính là điều Lô Gan không dám làm.
+Dialogue: 0,0:01:49.57,0:01:52.87,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Phía đột kích đã kịp thao tác với quả bom.\NNgười Nhện vẫn cố giành giật từng giây.
+Dialogue: 0,0:01:52.87,0:01:56.17,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ở góc độ của anh, chỉ cần giữ cho thiết\Nbị kia đừng phát nổ thêm một lát,
+Dialogue: 0,0:01:56.17,0:01:58.73,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đồng đội sẽ có cơ hội chứng\Nminh tính toán của họ là đúng.
+Dialogue: 0,0:01:58.73,0:02:01.91,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ở đầu dây bên kia, mệnh lệnh khởi động lá\Nchắn năng lượng cuối cùng cũng được đưa
+Dialogue: 0,0:02:01.91,0:02:04.74,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ra. Từ đầu đến giờ ta chỉ nghe hai\Nnhóm tranh cãi về một giả thuyết.
+Dialogue: 0,0:02:04.74,0:02:06.15,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giờ hệ thống ấy thực sự hoạt động,
+Dialogue: 0,0:02:06.15,0:02:08.27,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}còn ngoài kia hai hành tinh\Nthì vẫn tiến sát vào nhau.
+Dialogue: 0,0:02:08.27,0:02:10.28,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cảnh báo đỏ hiện lên.\NMọi toan tính, lời cam đoan,
+Dialogue: 0,0:02:10.28,0:02:13.21,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cả niềm tin tuyệt đối của hai bên\Ndồn vào một đốm sáng cứ lớn dần.
+Dialogue: 0,0:02:13.21,0:02:15.04,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Người xem cũng mắc đúng cái bẫy như Lô Gan.
+Dialogue: 0,0:02:15.04,0:02:18.33,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mình muốn biết lá chắn có hiệu quả hay không,\Nnhưng lại chẳng dám đợi đến lúc biết.
+Dialogue: 0,0:02:18.33,0:02:19.61,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ánh sáng nuốt chửng cả khung hình.
+Dialogue: 0,0:02:19.61,0:02:22.88,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu bạn đang chờ một màn ăn mừng chiến thắng\Nthì hãy nhìn khuôn mặt của người chứng
+Dialogue: 0,0:02:22.88,0:02:25.79,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}kiến cảnh ấy. Sau tất cả, thứ còn\Nlại trong mắt ông là nỗi kinh hoàng.
+Dialogue: 0,0:02:25.79,0:02:27.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và rồi phim cắt sang một\Nnơi đang hò reo thật sự.
+Dialogue: 0,0:02:27.97,0:02:31.17,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Tại sân bóng chật kín khán giả, người được\Nmời ném quả khai mạc là Rít Rích Chợt,
+Dialogue: 0,0:02:31.17,0:02:32.59,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}bộ óc thông minh bậc nhất hành tinh.
+Dialogue: 0,0:02:32.59,0:02:35.43,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cái hay của cú chuyển cảnh này là\Nta vừa thấy một thế giới chấm dứt,
+Dialogue: 0,0:02:35.43,0:02:37.57,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}còn ở đây điều quan trọng\Nnhất lại là một quả bóng.
+Dialogue: 0,0:02:37.57,0:02:41.28,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mọi người tưởng Rít đang căng thẳng vì cú\Nném. Cả nhà còn cổ vũ để anh tự tin hơn.
+Dialogue: 0,0:02:41.28,0:02:44.63,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng thử nghĩ mà xem, với một người có\Nthể tính chính xác quỹ đạo của các thiên
+Dialogue: 0,0:02:44.63,0:02:47.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}thể, đường bay một quả bóng\Nthì có gì đáng để anh bận tâm?
+Dialogue: 0,0:02:47.23,0:02:50.28,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thứ khiến Rít mất tập trung là một quả\Ncầu khác lớn hơn quả bóng này rất nhiều.
+Dialogue: 0,0:02:50.28,0:02:52.31,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hành tinh của họ đang tiến\Nđến gần một Trái Đất khác.
+Dialogue: 0,0:02:52.31,0:02:55.69,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Màn khai mạc hóa ra là lần cuối cùng gia\Nđình này còn được vô tư đứng giữa tiếng reo
+Dialogue: 0,0:02:55.69,0:02:56.53,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}hò của người hâm mộ.
+Dialogue: 0,0:02:56.53,0:02:59.99,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hiện tượng này được gọi là xâm thực vũ trụ.\NBức ngăn giữa hai thực tại bị phá vỡ,
+Dialogue: 0,0:02:59.99,0:03:01.27,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}khiến hai thế giới va vào nhau.
+Dialogue: 0,0:03:01.27,0:03:04.36,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cứ hình dung hai căn hộ khác tầng\Nbỗng phải tồn tại ở cùng một vị trí.
+Dialogue: 0,0:03:04.36,0:03:06.37,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và họ chỉ còn ba mươi sáu tiếng để xử lý.
+Dialogue: 0,0:03:06.37,0:03:09.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rít định đến tận Lat vê ri a nhờ\Nmột người bạn cũ. Vợ anh, Su,
+Dialogue: 0,0:03:09.23,0:03:12.81,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}vừa nghe đã thấy bất ổn. Người bạn ấy chỉ\Nmất đúng một ngày để thâu tóm cả đất nước,
+Dialogue: 0,0:03:12.81,0:03:14.06,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}rồi cai trị bằng bàn tay sắt.
+Dialogue: 0,0:03:14.06,0:03:16.57,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hẹn cà phê với người này còn\Nkhó chứ nói gì đến nhờ vả.
+Dialogue: 0,0:03:16.57,0:03:18.68,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Có điều người ấy giữ nửa\Nchìa khóa còn thiếu. Với Su,
+Dialogue: 0,0:03:18.68,0:03:21.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}anh bạn thời đại học của chồng đã\Nthay đổi từ ngày gia đình gặp nạn.
+Dialogue: 0,0:03:21.50,0:03:23.62,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rít vẫn nhớ một người tốt,\Nmột nhà khoa học xuất chúng.
+Dialogue: 0,0:03:23.62,0:03:26.27,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hai vợ chồng đang nói về cùng một\Nngười ở hai thời điểm khác nhau.
+Dialogue: 0,0:03:26.27,0:03:28.75,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thứ Su ngại nhất là phần kiến thức\Nnằm ngoài chuyên môn của chồng.
+Dialogue: 0,0:03:28.75,0:03:31.05,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Vích To còn tinh thông ma thuật,\Ndưới trướng có cả phù thủy.
+Dialogue: 0,0:03:31.05,0:03:34.06,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và anh ta từng tìm đến tận nơi gặp\Nbé Phờ Răng Lin. Với một người mẹ,
+Dialogue: 0,0:03:34.06,0:03:35.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}chi tiết cuối cùng đủ để cô mất ngủ rồi.
+Dialogue: 0,0:03:35.83,0:03:37.29,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Trước đây, khi cùng chế tạo đại pháo,
+Dialogue: 0,0:03:37.29,0:03:40.03,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}chính Vích To đòi chia đôi chìa\Nkhóa để chẳng ai tự ý khai hỏa.
+Dialogue: 0,0:03:40.03,0:03:42.40,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rít xem đó là dấu hiệu bạn\Nmình đáng tin. Su hỏi ngược,
+Dialogue: 0,0:03:42.40,0:03:45.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nếu tin nhau như vậy thì tại sao chính\Nanh lại đem phần của mình khóa kín?
+Dialogue: 0,0:03:45.50,0:03:48.04,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rít đặt cược vào bản năng sinh\Ntồn. Nếu vụ va chạm xảy ra,
+Dialogue: 0,0:03:48.04,0:03:50.58,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}mọi sinh linh trong vũ trụ\Nđều bị xóa sổ. Kể cả Vích To.
+Dialogue: 0,0:03:50.58,0:03:52.76,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Lập luận chặt chẽ đến mức\Nchẳng có gì để bắt bẻ,
+Dialogue: 0,0:03:52.76,0:03:55.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}miễn là anh bạn cũ cũng còn\Nthiết tha với cuộc sống như Rít.
+Dialogue: 0,0:03:55.30,0:03:58.80,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Su lại nghĩ Vích To chỉ sợ mất đi người\Nthân. Mà tất cả những gì quý giá nhất,
+Dialogue: 0,0:03:58.80,0:04:01.01,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}anh ta đã mất cả rồi.\NMình thích cái ôm ở đây.
+Dialogue: 0,0:04:01.01,0:04:04.51,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rít đang ôm trong tay lý do khiến anh muốn\Ncứu thế giới và cũng là thứ đối phương
+Dialogue: 0,0:04:04.51,0:04:05.07,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}chẳng còn nữa.
+Dialogue: 0,0:04:05.07,0:04:07.87,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cuối cùng ta được nhìn tận mắt người\Nđàn ông khiến hai vợ chồng bất đồng.
+Dialogue: 0,0:04:07.87,0:04:11.03,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đốc tờ Đum. Phim giấu khuôn mặt ông sau\Nlớp kim loại nhưng lại để lộ đôi mắt.
+Dialogue: 0,0:04:11.03,0:04:13.14,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Từ đây cứ mỗi lần ông nói\Nchuyện với một gia đình,
+Dialogue: 0,0:04:13.14,0:04:15.07,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}hãy thử để ý xem ánh mắt ấy dừng ở ai.
+Dialogue: 0,0:04:15.07,0:04:18.29,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đum lên tiếng trước, thế giới sắp diệt vong\Nmà anh vẫn có thời gian tới thăm ta cơ
+Dialogue: 0,0:04:18.29,0:04:21.18,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}à? Rít đáp lại bằng cách chọc cái ngai\Nmỗi lần gặp lại cao thêm một đoạn.
+Dialogue: 0,0:04:21.18,0:04:24.40,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hiếm ai dám bước vào cung điện của một\Nnhà độc tài rồi mở miệng chê đồ nội thất.
+Dialogue: 0,0:04:24.40,0:04:26.77,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng vừa bàn đến chuyện cứu thế\Ngiới, tiếng cười lập tức tắt.
+Dialogue: 0,0:04:26.77,0:04:28.78,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đum đã có cách riêng để xử lý vụ xâm thực.
+Dialogue: 0,0:04:28.78,0:04:31.15,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rít nghe xong thì lo ngại\Nkế hoạch ấy sẽ gây đại họa.
+Dialogue: 0,0:04:31.15,0:04:34.43,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cái cách hai người hỏi nhau cứ như thể đang\Nphản biện một bài nghiên cứu ở trường.
+Dialogue: 0,0:04:34.43,0:04:36.79,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hóa ra giải pháp của Đum là\Nphá hủy các Trái Đất khác.
+Dialogue: 0,0:04:36.79,0:04:39.15,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rít đáp ngay rằng thế thì kế\Nhoạch của mình tốt hơn thật,
+Dialogue: 0,0:04:39.15,0:04:40.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}bởi dân chúng ở bên đó cũng có quyền sống.
+Dialogue: 0,0:04:40.97,0:04:44.42,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ta vừa xem mười phút đầu phim nên hiểu quá\Nrõ những người vô danh kia trông như thế
+Dialogue: 0,0:04:44.42,0:04:44.60,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nào.
+Dialogue: 0,0:04:44.60,0:04:46.39,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rít biết phương án của\Nmình còn vài biến số,
+Dialogue: 0,0:04:46.39,0:04:48.17,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}và một trong số đó đang\Nngồi ngay trước mặt.
+Dialogue: 0,0:04:48.17,0:04:51.56,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hai người từng chế tạo pháo để bảo vệ hành\Ntinh trước các mối đe dọa từ ngoài vũ
+Dialogue: 0,0:04:51.56,0:04:54.60,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}trụ. Giờ muốn sử dụng nó, Rít phải được\Nchính người đang muốn khai hỏa đồng ý.
+Dialogue: 0,0:04:54.60,0:04:57.47,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đích đến của Rít là cứu cả hai\Nthế giới mà chẳng cần làm hại ai.
+Dialogue: 0,0:04:57.47,0:04:58.73,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mình rất thích nghịch lý ở đây.
+Dialogue: 0,0:04:58.73,0:05:00.89,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Năm xưa chia chìa khóa là\Nđể ngăn một người làm liều.
+Dialogue: 0,0:05:00.89,0:05:04.12,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hôm nay cũng nhờ vậy mà hai kẻ chẳng còn\Nchung quan điểm bắt buộc phải nghe nhau
+Dialogue: 0,0:05:04.12,0:05:04.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nói.
+Dialogue: 0,0:05:04.30,0:05:07.38,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Con tàu rời bệ phóng giữa thành phố.\NVới những người vừa vỗ tay trên sân bóng,
+Dialogue: 0,0:05:07.38,0:05:09.92,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đây có lẽ chỉ là một chuyến\Ncông tác quen thuộc của Bộ Tứ.
+Dialogue: 0,0:05:09.92,0:05:11.74,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Họ đâu biết nếu cuộc gặp sắp tới thất bại,
+Dialogue: 0,0:05:11.74,0:05:13.73,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}thành phố bên dưới sẽ chẳng\Ncòn trận bóng nào nữa.
+Dialogue: 0,0:05:13.73,0:05:16.99,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Còn khoảng hai mươi bốn tiếng. Đội của Rít\Nphải đưa thiết bị tới vị trí thích hợp
+Dialogue: 0,0:05:16.99,0:05:18.99,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}trên cả hai Trái Đất.\NVà để làm được việc đó,
+Dialogue: 0,0:05:18.99,0:05:22.43,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}trước tiên họ phải khiến người ở bên kia\Nchịu tin rằng một con tàu chở theo đại pháo
+Dialogue: 0,0:05:22.43,0:05:23.33,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đang đến trong hòa bình.
+Dialogue: 0,0:05:23.33,0:05:26.02,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rít tìm cách phân biệt vật chất\Nthuộc hai thế giới thông qua tần số.
+Dialogue: 0,0:05:26.02,0:05:27.99,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cứ tưởng tượng giữa một căn\Nphòng toàn người nói chuyện,
+Dialogue: 0,0:05:27.99,0:05:29.42,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}anh lọc bỏ hết giọng của người nhà.
+Dialogue: 0,0:05:29.42,0:05:33.00,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Âm thanh còn sót lại sẽ giúp xác định có\Nvị khách nào đã lẻn vào từ trước hay chưa.
+Dialogue: 0,0:05:33.00,0:05:35.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Kết quả cho thấy có người từ thực\Ntại khác đã đến đây từ rất lâu.
+Dialogue: 0,0:05:35.83,0:05:38.67,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu đang chờ một đạo quân bí mật\Nthì có lẽ bạn sẽ phải dụi mắt.
+Dialogue: 0,0:05:38.67,0:05:42.39,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bởi vấn đề đau đầu nhất của vị khách xuyên\Nvũ trụ này là làm thế nào để dỗ một cậu
+Dialogue: 0,0:05:42.39,0:05:42.57,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nhóc.
+Dialogue: 0,0:05:42.57,0:05:44.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hóa ra người mà Rít tìm thấy lại là Sờ Típ,
+Dialogue: 0,0:05:44.50,0:05:47.48,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}vị đội trưởng từng trao trả những viên\Nđá rồi quyết định ở lại bên Péc Ghi.
+Dialogue: 0,0:05:47.48,0:05:48.89,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sau từng ấy năm chỉ huy đồng đội,
+Dialogue: 0,0:05:48.89,0:05:51.17,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}giờ anh đang bị chính con trai\Nmình chất vấn đến cứng họng.
+Dialogue: 0,0:05:51.17,0:05:54.82,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bố người ta đều có mặt, còn bố mẹ mình cứ\Nru rú trong nhà, hứa lần nào rồi cũng vậy.
+Dialogue: 0,0:05:54.82,0:05:58.12,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Người lớn nghe thế sẽ hiểu hai vợ chồng muốn\Ntránh gây chú ý. Nhưng với một đứa trẻ,
+Dialogue: 0,0:05:58.12,0:06:00.90,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cái nó nhớ là hôm ấy nhìn về phía\Nphụ huynh lại chẳng thấy bố đâu.
+Dialogue: 0,0:06:00.90,0:06:04.60,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh giục con đi ngủ sớm để bố mẹ còn kịp\Ngói món quà sinh nhật mà nó phải giả vờ
+Dialogue: 0,0:06:04.60,0:06:07.06,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}chưa nhìn thấy. Câu đùa nhỏ ấy\Nlàm mình tiếc cho hai bố con.
+Dialogue: 0,0:06:07.06,0:06:09.70,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giá họ được tiếp tục lo xem giấu\Nquà chỗ nào thì tốt biết bao.
+Dialogue: 0,0:06:09.70,0:06:11.62,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Péc Ghi muốn con biết bố mẹ thật sự là ai.
+Dialogue: 0,0:06:11.62,0:06:14.58,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sờ Típ lo cậu bé còn quá nhỏ để\Ngiữ kín một bí mật lớn như vậy.
+Dialogue: 0,0:06:14.58,0:06:17.03,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh đã chứng kiến bao nhiêu\Nthảm họa chỉ vì một lần lơ là.
+Dialogue: 0,0:06:17.03,0:06:19.47,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Còn cô lại đang chứng kiến tuổi\Nthơ của con trôi qua từng ngày.
+Dialogue: 0,0:06:19.47,0:06:21.10,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hai người ôm nhau, và chỉ trong vài giây,
+Dialogue: 0,0:06:21.10,0:06:24.19,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ta hiểu vì sao anh sẵn sàng giấu\Nthân phận cả đời để giữ mái nhà này.
+Dialogue: 0,0:06:24.19,0:06:27.46,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thế rồi những người mà anh sợ sẽ tìm thấy\Ngia đình mình cuối cùng cũng xuất hiện
+Dialogue: 0,0:06:27.46,0:06:28.00,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ngay bên ngoài.
+Dialogue: 0,0:06:28.00,0:06:30.71,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một cánh cổng mở ra. Có tiếng xin\Nlỗi vì đã làm phiền gia đình.
+Dialogue: 0,0:06:30.71,0:06:33.42,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rồi một giọng khác lạnh lùng sửa lại,\Ncăn nhà này đâu thuộc về họ,
+Dialogue: 0,0:06:33.42,0:06:35.40,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}bởi ngay cả vũ trụ này\Ncũng đâu phải của họ.
+Dialogue: 0,0:06:35.40,0:06:37.93,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cùng một lời chào mà đã thấy rõ\Nđoàn khách chia làm hai phe.
+Dialogue: 0,0:06:37.93,0:06:40.18,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Khoan nhìn xem chuyện gì sẽ xảy\Nra với gia đình đội trưởng.
+Dialogue: 0,0:06:40.18,0:06:41.91,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Có một vị khách khác đã cố cảnh báo họ.
+Dialogue: 0,0:06:41.91,0:06:45.37,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Để hiểu vì sao chỉ một đôi vợ chồng và đứa\Ncon lại khiến cả đoàn người phải kéo tới,
+Dialogue: 0,0:06:45.37,0:06:47.10,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ta cần nghe câu chuyện\Ntừ phía anh chàng ấy.
+Dialogue: 0,0:06:47.10,0:06:49.21,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một cuộc gặp mà chỉ cần nhìn\Nthấy người đứng ngoài cửa,
+Dialogue: 0,0:06:49.21,0:06:51.49,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}chủ nhà đã đủ lý do để\Nđóng sập nó lại. Lô Ki,
+Dialogue: 0,0:06:51.49,0:06:54.47,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}vị thần lừa lọc từng khiến cả đội siêu\Nanh hùng phải tập hợp để đối phó,
+Dialogue: 0,0:06:54.47,0:06:56.40,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}giờ lại đến tận nhà chào\Nhỏi hết sức lịch sự.
+Dialogue: 0,0:06:56.40,0:06:58.25,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sờ Típ muốn biết chuyện\Nquái gì đang xảy ra.
+Dialogue: 0,0:06:58.25,0:07:01.39,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Lô Ki thì liên tục nhấn mạnh thời gian\Nchẳng còn bao nhiêu, anh phải tin tôi.
+Dialogue: 0,0:07:01.39,0:07:04.72,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu được chọn một người trong cả vũ trụ để\Ngiao nhiệm vụ khiến đội trưởng tin mình,
+Dialogue: 0,0:07:04.72,0:07:06.20,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}chắc anh này đứng gần cuối danh sách.
+Dialogue: 0,0:07:06.20,0:07:08.51,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hóa ra cả hai đều từng đi\Nchệch khỏi con đường định sẵn.
+Dialogue: 0,0:07:08.51,0:07:11.18,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Lô Ki còn bị cơ quan quản lý\Nthời gian bắt về vì chuyện đó.
+Dialogue: 0,0:07:11.18,0:07:12.42,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sờ Típ biết đến tổ chức này,
+Dialogue: 0,0:07:12.42,0:07:15.62,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nên chỉ cần nghe mấy chữ ấy thôi cũng đủ\Nhiểu chuyện hôm nay nghiêm trọng đến mức
+Dialogue: 0,0:07:15.62,0:07:15.80,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nào.
+Dialogue: 0,0:07:15.80,0:07:18.60,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Lô Ki giải thích công việc hiện\Ngiờ là giữ cho đa vũ trụ cân bằng.
+Dialogue: 0,0:07:18.60,0:07:21.40,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mà cuộc sống của gia đình này đang\Nkhiến thế cân bằng ấy bị đe dọa.
+Dialogue: 0,0:07:21.40,0:07:25.08,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sờ Típ phản ứng ngay. Chẳng lẽ lại có ai đó\Nmuốn bảo vợ chồng anh rằng số phận đã an
+Dialogue: 0,0:07:25.08,0:07:25.43,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}bài rồi?
+Dialogue: 0,0:07:25.43,0:07:28.61,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Tạm thời họ vẫn an toàn. Còn tương lai\Nthì ngay Lô Ki cũng chẳng thể đoán chắc,
+Dialogue: 0,0:07:28.61,0:07:30.38,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}anh chỉ hứa sẽ hết sức bảo vệ cả nhà.
+Dialogue: 0,0:07:30.38,0:07:32.85,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Câu hỏi của Sờ Típ lúc này\Ncũng là điều mình tò mò nhất.
+Dialogue: 0,0:07:32.85,0:07:35.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sau tất cả những gì từng xảy ra,\Nsao anh lại muốn giúp chúng tôi?
+Dialogue: 0,0:07:35.50,0:07:38.12,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Theo Lô Ki, hai người xứng đáng được\Ntự viết tiếp câu chuyện của mình.
+Dialogue: 0,0:07:38.12,0:07:41.26,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh hiểu cảm giác bị người khác viết sẵn\Nkết cục rồi bắt mình phải diễn cho đúng.
+Dialogue: 0,0:07:41.26,0:07:44.58,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Món quà anh muốn trao cho gia đình này cũng\Nchính là thứ anh đã phải đấu tranh mới
+Dialogue: 0,0:07:44.58,0:07:44.93,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}giành được.
+Dialogue: 0,0:07:44.93,0:07:48.02,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng nếu những kẻ kia tìm tới, câu chuyện\Ncó thể kết thúc trước cả khi bắt đầu.
+Dialogue: 0,0:07:48.02,0:07:50.60,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cách Lô Ki hạ giọng ở đây khiến\Nlời cảnh báo đáng tin hơn hẳn.
+Dialogue: 0,0:07:50.60,0:07:52.31,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh biết một điều mà\Ngia đình này chưa biết.
+Dialogue: 0,0:07:52.31,0:07:54.20,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ngoài kia có người đã\Nlần ra dấu vết của họ.
+Dialogue: 0,0:07:54.20,0:07:55.63,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Trở lại cuộc đối mặt với nhóm Rít,
+Dialogue: 0,0:07:55.63,0:07:58.14,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sờ Típ nhấn mạnh vợ chồng anh\Nđã sống kín đáo suốt bao năm.
+Dialogue: 0,0:07:58.14,0:08:00.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Phải chăng nhà khoa học cho rằng\Nchính họ đã gây ra vụ xâm thực?
+Dialogue: 0,0:08:00.83,0:08:03.70,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu đúng vậy thì màn gõ cửa này\Nchẳng khác nào đến tận nhà kết tội.
+Dialogue: 0,0:08:03.70,0:08:06.42,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đáng chú ý là Rít thừa nhận\Nnếu chỉ vì họ có mặt ở đây,
+Dialogue: 0,0:08:06.42,0:08:09.86,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}va chạm đáng lẽ đã xảy ra từ rất lâu.\NTác động của họ có thể cực kỳ nhỏ.
+Dialogue: 0,0:08:09.86,0:08:13.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cái anh muốn tìm hiểu là ngay lúc này vị\Nđội trưởng có còn là mối nguy hay không.
+Dialogue: 0,0:08:13.30,0:08:16.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Vấn đề nằm ở mấy chữ ngay lúc này.\NTrong khi Rít muốn kiểm tra giả thuyết,
+Dialogue: 0,0:08:16.30,0:08:17.71,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}người đi cùng đã sẵn sàng hành động.
+Dialogue: 0,0:08:17.71,0:08:20.88,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một vị khách sống ngoài dòng thời gian bỗng\Ntrở thành quân bài mà ai cũng muốn giành
+Dialogue: 0,0:08:20.88,0:08:22.47,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}lấy trước khi thế giới của mình tan biến.
+Dialogue: 0,0:08:22.47,0:08:25.36,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Péc Ghi lên tiếng bảo vệ chồng.\NAnh ấy đã cứu thế giới bao nhiêu lần.
+Dialogue: 0,0:08:25.36,0:08:26.98,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và câu đáp lại nghe lạnh đến rợn người.
+Dialogue: 0,0:08:26.98,0:08:28.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Có cứu thì cũng đâu phải\Nthế giới của chúng tôi.
+Dialogue: 0,0:08:28.97,0:08:32.22,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bao nhiêu chiến công bỗng chẳng còn giá\Ntrị chỉ vì người được cứu ở bên kia ranh
+Dialogue: 0,0:08:32.22,0:08:32.40,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}giới.
+Dialogue: 0,0:08:32.40,0:08:35.02,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bố có nhiệm vụ phải hoàn thành,\Ncon trai cho bố một miếng bánh nhé.
+Dialogue: 0,0:08:35.02,0:08:36.25,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Lời nhờ vả quá đỗi bình thường,
+Dialogue: 0,0:08:36.25,0:08:39.74,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cho tới khi ta nhớ ra anh còn chưa kịp cùng\Ncon tổ chức trọn vẹn một buổi sinh nhật.
+Dialogue: 0,0:08:39.74,0:08:42.37,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sờ Típ đã dành cả đời để nói\Nlời tạm biệt vội vàng thế này.
+Dialogue: 0,0:08:42.37,0:08:45.74,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh nói yêu con. Còn cậu nhóc cuối cùng\Ncũng nghe được cái tên mà bấy lâu nay bố mẹ
+Dialogue: 0,0:08:45.74,0:08:46.92,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}luôn giấu. Biệt đội siêu anh hùng.
+Dialogue: 0,0:08:46.92,0:08:50.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ước muốn được biết bố làm gì đã thành hiện\Nthực đúng vào lúc cậu chỉ cần bố ở nhà
+Dialogue: 0,0:08:50.30,0:08:50.47,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nhất.
+Dialogue: 0,0:08:50.47,0:08:54.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Còn ở một nơi khác, vị thần sấm từng vào\Nsinh ra tử cùng Lô Ki cũng đang đau đầu vì
+Dialogue: 0,0:08:54.30,0:08:56.67,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}chuyện gia đình. Ngày trước Thor\Nchỉ cần nhấc búa lên rồi đi.
+Dialogue: 0,0:08:56.67,0:08:59.77,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bây giờ trước khi ra trận, anh còn phải\Nchắc chắn ở nhà có người trông con.
+Dialogue: 0,0:08:59.77,0:09:01.81,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mối nguy lần này liên quan\Nđến cả thế giới của họ.
+Dialogue: 0,0:09:01.81,0:09:04.20,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cô bé Lớp nghe người lớn bàn chuyện\Nthì muốn được tham gia ngay.
+Dialogue: 0,0:09:04.20,0:09:06.59,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Con gái nuôi của thần sấm quả\Nnhiên rất giống bố ở một điểm.
+Dialogue: 0,0:09:06.59,0:09:08.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Càng bảo nguy hiểm lại\Ncàng muốn đi xem thử.
+Dialogue: 0,0:09:08.30,0:09:09.54,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng chuyến này con phải ở lại.
+Dialogue: 0,0:09:09.54,0:09:11.66,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Lớp được nhờ trông chừng Van\NKi Ri và những người khác.
+Dialogue: 0,0:09:11.66,0:09:13.96,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mình thích cách người lớn giao\Ncho bé một nhiệm vụ ở nhà.
+Dialogue: 0,0:09:13.96,0:09:16.26,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Với một đứa trẻ cứ nghĩ mình\Nđủ sức đi cứu mọi người,
+Dialogue: 0,0:09:16.26,0:09:18.73,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}được nhờ bảo vệ ai đó dễ chịu\Nhơn bị gạt ra ngoài nhiều.
+Dialogue: 0,0:09:18.73,0:09:21.19,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một lời yêu con nghe rất đỗi\Nquen thuộc. Từ đầu phim tới đây,
+Dialogue: 0,0:09:21.19,0:09:24.71,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đã có mấy người lớn phải tìm cách nói câu\Nnày sao cho lũ trẻ đừng nhận ra mình đang
+Dialogue: 0,0:09:24.71,0:09:27.87,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}sợ. Và đến lượt Thor cũng phải trả lời\Ncâu hỏi khó nhất của một người làm cha.
+Dialogue: 0,0:09:27.87,0:09:30.86,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Tất nhiên bố sẽ về, xong việc là bố\Nvề ngay. Lời hứa của Thor vừa dứt,
+Dialogue: 0,0:09:30.86,0:09:34.56,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}phim đưa ta tới một căn hộ ở Niu Oóc.\NCũng có một ông bố sắp phải đi làm nhiệm vụ,
+Dialogue: 0,0:09:34.56,0:09:37.73,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}chỉ khác là con gái ông đã lớn và thuộc\Nlòng mọi chiêu đánh trống lảng của bố.
+Dialogue: 0,0:09:37.73,0:09:39.15,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đây là Sờ Cốt Lang, tức Người Kiến.
+Dialogue: 0,0:09:39.15,0:09:42.33,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh lúng túng thừa nhận với con gái là chính\Nmình cũng chẳng hiểu chuyện gì đang xảy
+Dialogue: 0,0:09:42.33,0:09:45.51,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ra. Hình ảnh một siêu anh hùng vừa phải\Ngiải thích nguy cơ tận thế vừa loay hoay
+Dialogue: 0,0:09:45.51,0:09:46.57,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}trong bếp làm mình bật cười.
+Dialogue: 0,0:09:46.57,0:09:49.82,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ca Si chỉ muốn bố bảo mấy người bạn siêu\Nanh hùng của bố đừng lôi ông đi nữa.
+Dialogue: 0,0:09:49.82,0:09:51.36,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hay đội trưởng xuống thế luôn cho con đi.
+Dialogue: 0,0:09:51.36,0:09:53.25,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hai bố con còn hẹn nhau ăn một bữa thật to,
+Dialogue: 0,0:09:53.25,0:09:55.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}làm bánh rồi ngồi kể chuyện\Ncho nhau nghe cơ mà.
+Dialogue: 0,0:09:55.13,0:09:57.45,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhớ nhé, bánh phải làm bằng\Ntrứng thật đấy. Ca Si ôm bố,
+Dialogue: 0,0:09:57.45,0:09:59.42,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ước hai người có thể có\Ntrọn một ngày bên nhau.
+Dialogue: 0,0:09:59.42,0:10:01.92,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chiếc bánh nghe như một chi tiết\Nthừa nhưng các bạn hãy nhớ lấy.
+Dialogue: 0,0:10:01.92,0:10:05.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chính nó sẽ trở thành điều quan trọng nhất\Ntrong cuộc gọi giữa hai cha con sau này.
+Dialogue: 0,0:10:05.13,0:10:08.37,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sờ Cốt cũng muốn thế, nhưng hôm nay bố phải\Nlàm thành viên Biệt đội siêu anh hùng.
+Dialogue: 0,0:10:08.37,0:10:11.06,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nghe anh tự hào giới thiệu mới\Nthấy cái tên ấy quý giá thế nào.
+Dialogue: 0,0:10:11.06,0:10:12.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Quý đến mức ở bên kia thành phố,
+Dialogue: 0,0:10:12.50,0:10:14.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}hai nhóm người lớn đang cãi\Nnhau xem ai được phép dùng nó.
+Dialogue: 0,0:10:14.83,0:10:18.26,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Theo một bên, chẳng hiểu sao Sam Uyn Sơn\Ncó khiên mà lại không hiểu cái lý đơn giản
+Dialogue: 0,0:10:18.26,0:10:21.87,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}thế này. Nếu anh lập một đội rồi cũng đặt\Ntên là Biệt đội siêu anh hùng thì người ta
+Dialogue: 0,0:10:21.87,0:10:25.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}biết gọi ai? Vâng, vũ trụ sắp va nhau mà\Ntên thương hiệu vẫn phải phân chia cho rõ.
+Dialogue: 0,0:10:25.30,0:10:27.92,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Trong lúc người ta đang nói về\Nchuyện ra mắt và quyền sử dụng tên,
+Dialogue: 0,0:10:27.92,0:10:31.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ngoài trời đã có thứ cần họ giải quyết ngay.\NLợi thế lớn nhất của đội này là Bóp,
+Dialogue: 0,0:10:31.23,0:10:32.98,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}hay còn được biết đến với cái tên Sen Tri.
+Dialogue: 0,0:10:32.98,0:10:34.90,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một người có sức mạnh gần\Nnhư chẳng thấy giới hạn.
+Dialogue: 0,0:10:34.90,0:10:37.45,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Có điều sức mạnh ấy đi kèm với\Ntình trạng tâm lý rất thất thường.
+Dialogue: 0,0:10:37.45,0:10:40.86,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ép Bóp chiến đấu lúc chưa sẵn sàng có khi\Ncòn nguy hiểm hơn thứ mà họ định nhờ anh
+Dialogue: 0,0:10:40.86,0:10:44.09,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đối phó. Thành ra người mạnh nhất đội cũng\Nlà người mà cả nhóm phải để mắt chăm sóc
+Dialogue: 0,0:10:44.09,0:10:44.43,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}kỹ nhất.
+Dialogue: 0,0:10:44.43,0:10:47.22,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bên Sam đã bắt được tín hiệu một con\Ntàu khác thường đi vào khí quyển.
+Dialogue: 0,0:10:47.22,0:10:49.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Trong mắt người này đó là\Nvật thể chưa xác định.
+Dialogue: 0,0:10:49.13,0:10:51.74,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Trong mắt người khác thì đơn giản\Nlà một con tàu trông cực kỳ ngầu.
+Dialogue: 0,0:10:51.74,0:10:53.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sam chưa kịp tiếp cận đã\Ncó người gọi tới chất vấn.
+Dialogue: 0,0:10:53.83,0:10:57.28,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đích đến ở ngay trước mắt thì con tàu gặp\Nsự cố. Dưới đó là cả thành phố đông người,
+Dialogue: 0,0:10:57.28,0:10:58.84,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}còn trên này hệ thống liên tục báo động.
+Dialogue: 0,0:10:58.84,0:11:02.12,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bây giờ ưu tiên hàng đầu là làm sao để cái\Nkhối khổng lồ này đừng rơi thẳng xuống
+Dialogue: 0,0:11:02.12,0:11:02.63,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}một tòa nhà.
+Dialogue: 0,0:11:02.63,0:11:04.42,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bên trong khoang,\NBen cố giữ mọi thứ ổn định.
+Dialogue: 0,0:11:04.42,0:11:06.38,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và đến đây hai mạch truyện\Nmới thực sự gặp nhau.
+Dialogue: 0,0:11:06.38,0:11:09.58,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thứ Sam đuổi theo từ nãy chính là phương\Ntiện đưa gia đình Rít sang thế giới của
+Dialogue: 0,0:11:09.58,0:11:12.43,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}anh. Màn chào hỏi thân thiện mà họ\Ntập trước trên đường coi như phá sản.
+Dialogue: 0,0:11:12.43,0:11:15.52,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giữa cảnh hỗn loạn, một vị khách cầm\Nbúa xuất hiện và đòi biết họ là ai.
+Dialogue: 0,0:11:15.52,0:11:17.16,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhìn từ phía Thor thì hoàn toàn có lý.
+Dialogue: 0,0:11:17.16,0:11:20.61,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một nhóm người lạ mặt đi tàu xuyên không\Ngian xuất hiện ngay lúc thế giới của anh có
+Dialogue: 0,0:11:20.61,0:11:22.07,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}biến, trên tàu lại chở theo vũ khí.
+Dialogue: 0,0:11:22.07,0:11:24.63,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thế rồi Thor nhìn thấy một người\Nđáng lẽ chẳng thể có mặt ở đây.
+Dialogue: 0,0:11:24.63,0:11:25.99,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Tất cả sự hùng hổ bỗng biến mất.
+Dialogue: 0,0:11:25.99,0:11:29.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đôi khi cái hay nhất của một màn tái\Nngộ là cho người ta vài giây để tự hỏi,
+Dialogue: 0,0:11:29.23,0:11:30.60,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}liệu mình có đang nhìn nhầm hay không?
+Dialogue: 0,0:11:30.60,0:11:32.52,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cuối cùng cũng có người\Nnói rất vui được gặp lại.
+Dialogue: 0,0:11:32.52,0:11:35.85,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sự xuất hiện của Sờ Típ mang đến cho đoàn\Nkhách thứ mà mọi giải thích khoa học của
+Dialogue: 0,0:11:35.85,0:11:37.07,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rít đều khó đem lại ngay được.
+Dialogue: 0,0:11:37.07,0:11:39.87,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một người quen đủ để bên kia chịu\Nhạ vũ khí xuống mà nghe họ nói.
+Dialogue: 0,0:11:39.87,0:11:42.04,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đến phần Rít trình bày kế hoạch.\NNếu bắn vào vật chất,
+Dialogue: 0,0:11:42.04,0:11:44.04,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}khẩu pháo có thể gây ra\Nsức phá hủy khủng khiếp.
+Dialogue: 0,0:11:44.04,0:11:46.40,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng nếu nhắm đúng một điểm trong\Nkhoảng không giữa hai hành tinh,
+Dialogue: 0,0:11:46.40,0:11:49.67,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}năng lượng giải phóng sẽ đẩy chúng ra xa\Nnhau. Khác biệt nằm ở chỗ ngắm vào đâu.
+Dialogue: 0,0:11:49.67,0:11:51.71,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đấy là lý do anh cần sự hợp tác từ bên này.
+Dialogue: 0,0:11:51.71,0:11:54.94,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chỉ nghe đến chuyện có người mang đại pháo\Nđến gần nhà là ai cũng muốn biết nó có
+Dialogue: 0,0:11:54.94,0:11:58.01,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}bắn trúng mình không. Huống chi người nắm\Nquyền khai hỏa cùng anh lại là một ông vua
+Dialogue: 0,0:11:58.01,0:11:59.37,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}chẳng mấy coi trọng mạng sống của họ.
+Dialogue: 0,0:11:59.37,0:12:01.90,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rít và Su có chung niềm tin\Nrằng hai bên có thể phối hợp.
+Dialogue: 0,0:12:01.90,0:12:04.80,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng làm sao biết đối phương sẽ giữ\Nlời khi mọi người còn chẳng quen nhau?
+Dialogue: 0,0:12:04.80,0:12:08.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Câu hỏi nghe hợp lý đến mức Rít cũng khó\Nlòng trả lời thay cho người đã trực tiếp
+Dialogue: 0,0:12:08.23,0:12:09.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}sống cùng các vị anh hùng này.
+Dialogue: 0,0:12:09.50,0:12:12.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sờ Típ đứng ra bảo đảm. Chính nhóm người\Nđang ngồi đây từng bảo vệ gia đình,
+Dialogue: 0,0:12:12.50,0:12:13.74,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}bạn bè và thế giới của anh.
+Dialogue: 0,0:12:13.74,0:12:16.39,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đây mới là lúc việc anh có mặt\Ntrên con tàu phát huy tác dụng.
+Dialogue: 0,0:12:16.39,0:12:19.57,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rít biết cách tách hai hành tinh. Còn anh\Nbiết cách kéo hai nhóm người lại gần nhau.
+Dialogue: 0,0:12:19.57,0:12:23.15,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ba khẩu pháo, vừa đủ để chia đội. Đang bàn\Ngọi ai thì người được nhắc tên đã có mặt.
+Dialogue: 0,0:12:23.15,0:12:26.01,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Tình thế mà cả hai nhóm cố tránh\Ntừ đầu ngày cuối cùng cũng xảy ra.
+Dialogue: 0,0:12:26.01,0:12:29.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hai đội cùng nhận mình là Biệt đội siêu anh\Nhùng nay phải đứng chung một căn phòng.
+Dialogue: 0,0:12:29.23,0:12:31.34,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Còn với Thor, điều khó tin\Nlà Lô Ki vẫn còn sống.
+Dialogue: 0,0:12:31.34,0:12:33.46,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thật ra người em lắm chiêu\Nsống sót thì anh chẳng lạ.
+Dialogue: 0,0:12:33.46,0:12:35.92,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chuyện khiến anh kinh ngạc là cậu\Nấy lại muốn giúp đỡ người khác.
+Dialogue: 0,0:12:35.92,0:12:38.73,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Câu đùa ấy nghe rất đúng kiểu một\Nông anh chưa bao giờ hết thương em.
+Dialogue: 0,0:12:38.73,0:12:40.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Khi nghe về cái cây liên kết các vũ trụ,
+Dialogue: 0,0:12:40.50,0:12:42.98,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thor lập tức nghĩ nếu tìm được\Nem mình thì sẽ có hy vọng.
+Dialogue: 0,0:12:42.98,0:12:45.46,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rắc rối là nơi Lô Ki đang\Nở chẳng có địa chỉ cụ thể.
+Dialogue: 0,0:12:45.46,0:12:47.05,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Muốn gặp người canh giữ mọi dòng thời gian,
+Dialogue: 0,0:12:47.05,0:12:49.00,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}trước hết phải tìm đường ra\Nkhỏi thế giới quen thuộc.
+Dialogue: 0,0:12:49.00,0:12:50.58,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Vị thần sấm nhận phần đi tìm phép màu.
+Dialogue: 0,0:12:50.58,0:12:53.39,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một người chưa muốn quay lại làm anh\Nhùng lại sắp phải lên đường cùng anh.
+Dialogue: 0,0:12:53.39,0:12:55.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mình rất thích cách hai người\Nbạn cũ trò chuyện ở đây.
+Dialogue: 0,0:12:55.50,0:12:58.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chẳng ai cần nhắc nhau ngày trước\Nđã cùng chiến đấu oanh liệt ra sao.
+Dialogue: 0,0:12:58.13,0:13:00.77,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Các phương tiện bắt đầu tách hướng.\NĐể khỏi lẫn giữa từng ấy gương mặt,
+Dialogue: 0,0:13:00.77,0:13:03.05,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cứ nhớ ba việc. Phải kiếm đủ\Nnăng lượng cho những khẩu pháo,
+Dialogue: 0,0:13:03.05,0:13:04.98,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}phải thuyết phục những người\Nđang giữ nó chịu hợp tác,
+Dialogue: 0,0:13:04.98,0:13:07.27,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}và phải tìm được Lô Ki trước\Nkhi mọi thứ lao vào nhau.
+Dialogue: 0,0:13:07.27,0:13:09.66,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhóm của Sam tiếp cận một thế\Ngiới phủ đầy dấu vết tàn phá.
+Dialogue: 0,0:13:09.66,0:13:12.91,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mảnh vỡ ở đây nhiều tới mức chỉ riêng\Nviệc lái tàu qua cũng đã đủ toát mồ hôi.
+Dialogue: 0,0:13:12.91,0:13:14.79,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và khi họ tìm thấy tín\Nhiệu năng lượng cần thiết,
+Dialogue: 0,0:13:14.79,0:13:16.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}khán giả bắt đầu nhận\Nra một nơi quen thuộc.
+Dialogue: 0,0:13:16.50,0:13:19.12,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đây chính là thế giới của những\Ndị nhân chúng ta gặp ở đầu phim.
+Dialogue: 0,0:13:19.12,0:13:22.61,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cái nơi mà Lô Gan cùng Đét Pun đã liều cả\Nmạng để bảo vệ. Nhìn quang cảnh tan hoang,
+Dialogue: 0,0:13:22.61,0:13:25.76,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ta mới thấy khoảng cách giữa hai việc sống\Nsót qua thảm họa và sống tiếp sau thảm
+Dialogue: 0,0:13:25.76,0:13:26.63,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}họa lớn đến mức nào.
+Dialogue: 0,0:13:26.63,0:13:29.69,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sam muốn cả đội tập trung lấy năng lượng\Ncho khẩu pháo. Còn Đum lại tách ra,
+Dialogue: 0,0:13:29.69,0:13:31.12,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}bảo cứ để ông lo việc của mình.
+Dialogue: 0,0:13:31.12,0:13:34.00,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Khuyên một người chuyên sử dụng hắc\Nthuật đừng đi lung tung có vẻ hơi thừa,
+Dialogue: 0,0:13:34.00,0:13:36.33,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nhưng chỉ lát nữa thôi ta\Nsẽ hiểu tại sao Sam lại lo.
+Dialogue: 0,0:13:36.33,0:13:38.01,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Gambit xuất hiện,\Nánh tím rực lên trong tay.
+Dialogue: 0,0:13:38.01,0:13:40.24,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhóm Sam vội giải thích họ\Nchẳng đến để làm hại ai.
+Dialogue: 0,0:13:40.24,0:13:42.48,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh đáp rằng đám người lần\Ntrước cũng nói y như vậy.
+Dialogue: 0,0:13:42.48,0:13:46.01,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chỉ một câu thôi đã khiến toàn bộ lời giải\Nthích được chuẩn bị công phu trở nên vô
+Dialogue: 0,0:13:46.01,0:13:46.20,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}dụng.
+Dialogue: 0,0:13:46.20,0:13:48.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rồi giữa cuộc giằng co, cơ hội\Nnói chuyện cuối cùng cũng tới.
+Dialogue: 0,0:13:48.50,0:13:50.44,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rít cần làm nhiều hơn việc\Nchứng minh mình đủ mạnh.
+Dialogue: 0,0:13:50.44,0:13:52.56,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu đội của anh giành lấy\Nnguồn năng lượng bằng vũ lực,
+Dialogue: 0,0:13:52.56,0:13:55.03,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}họ sẽ trở thành đúng loại khách\Nmà các dị nhân sợ gặp nhất.
+Dialogue: 0,0:13:55.03,0:13:56.66,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh tha thiết đề nghị gác lại tranh chấp,
+Dialogue: 0,0:13:56.66,0:13:59.91,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}giải thích nếu bắn đúng vị trí thì năng\Nlượng sẽ tách các hành tinh ra xa nhau.
+Dialogue: 0,0:13:59.91,0:14:02.80,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Để thành công, mọi người phải tin nhau.\NĐến đây mình chỉ nhớ tới Người Nhện.
+Dialogue: 0,0:14:02.80,0:14:04.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giá như lần đó anh cũng\Nđược người ta nghe hết lời.
+Dialogue: 0,0:14:04.97,0:14:07.64,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Còn ở phía Đum, một nhà ngoại cảm\Nđang cố đọc suy nghĩ của ông.
+Dialogue: 0,0:14:07.64,0:14:11.03,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Người có thể xâm nhập tâm trí kẻ khác bỗng\Nnhận ra chính mình đang bị đối phương dò
+Dialogue: 0,0:14:11.03,0:14:14.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}xét. Đum đã biết về cái giá mà nhóm dị\Nnhân phải trả trong lần va chạm trước.
+Dialogue: 0,0:14:14.23,0:14:17.67,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ông nhắc họ từng tìm đến một Trái Đất có\Nthể đe dọa mình rồi chọn cách ra tay,
+Dialogue: 0,0:14:17.67,0:14:20.56,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}bởi tin rằng phía kia chẳng chịu thỏa\Nhiệp. Nghe cứ như ông đang trách họ.
+Dialogue: 0,0:14:20.56,0:14:24.00,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng điều khủng khiếp là Đum thừa nhận nếu\Nvào hoàn cảnh ấy, ông cũng sẽ làm y hệt.
+Dialogue: 0,0:14:24.00,0:14:26.96,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thứ ông thực sự muốn tìm là một thiết\Nbị có thể dẫn mình tới Siêu Não.
+Dialogue: 0,0:14:26.96,0:14:29.93,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một cỗ máy liên quan đến năng lực ngoại\Ncảm. Vậy là cùng đặt chân tới đây,
+Dialogue: 0,0:14:29.93,0:14:31.67,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}trong khi người khác lo\Ncấp điện cho đại pháo,
+Dialogue: 0,0:14:31.67,0:14:33.93,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đum lại muốn tìm đến những bộ\Nóc mạnh nhất thế giới này.
+Dialogue: 0,0:14:33.93,0:14:36.81,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Quay lại vũ trụ của Bộ Tứ, một đội\Nkhác cũng đang bận tìm năng lượng.
+Dialogue: 0,0:14:36.81,0:14:38.79,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Từ chiếc xe biết bay cho\Ntới kiến trúc thành phố,
+Dialogue: 0,0:14:38.79,0:14:40.77,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}thứ gì ở đây cũng khiến\Nkhách phương xa thích thú.
+Dialogue: 0,0:14:40.77,0:14:43.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đi công tác cứu thế giới mà cứ như được\Ntặng kèm chuyến du lịch tương lai.
+Dialogue: 0,0:14:43.83,0:14:46.42,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Khung cảnh bên dưới thay đổi hẳn\Nkhi cả nhóm tiến về phía vùng nước.
+Dialogue: 0,0:14:46.42,0:14:49.69,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nguồn năng lượng họ cần liên quan đến một\Nthứ vật chất đủ quý để cả những quốc gia
+Dialogue: 0,0:14:49.69,0:14:51.41,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}hùng mạnh nhất cũng phải\Ngiành nhau quyền khai thác.
+Dialogue: 0,0:14:51.41,0:14:53.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và ở đây có đến hai bên\Ncùng nhận chủ quyền.
+Dialogue: 0,0:14:53.30,0:14:55.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một phía là Mờ Ba Ku, vua xứ Oa Kan Đa.
+Dialogue: 0,0:14:55.30,0:14:58.75,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Việc đầu tiên sau màn giới thiệu là xác\Nđịnh xem đám người mới tới thực sự đại diện
+Dialogue: 0,0:14:58.75,0:15:01.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cho ai. Bên kia cũng chẳng chịu lép vế.\NChưa kịp nói cần bao nhiêu năng lượng,
+Dialogue: 0,0:15:01.83,0:15:03.47,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cả nhóm đã vướng vào nghi thức ngoại giao.
+Dialogue: 0,0:15:03.47,0:15:06.14,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Tại sao cứ phải nói chuyện với\Nông ấy? Vì ông ấy là quốc vương.
+Dialogue: 0,0:15:06.14,0:15:09.16,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thế thì bên chúng tôi cũng có quốc\Nvương đây. Và thế là Na Mo tiến lên.
+Dialogue: 0,0:15:09.16,0:15:11.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Buổi thương lượng lấy nguyên liệu vừa\Nđược nâng cấp thành hội nghị thượng đỉnh,
+Dialogue: 0,0:15:11.83,0:15:13.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}với thành phần trung gian chẳng\Nai được học qua ngoại giao.
+Dialogue: 0,0:15:13.97,0:15:17.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mọi người cố chen vào can. Thứ họ cần\Nlà một lượng Vi Bra Ni Um khổng lồ.
+Dialogue: 0,0:15:17.23,0:15:18.87,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Với Oa Kan Đa và vương quốc dưới biển,
+Dialogue: 0,0:15:18.87,0:15:21.05,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}tài nguyên ấy gắn liền với\Nan nguy của cả dân tộc.
+Dialogue: 0,0:15:21.05,0:15:24.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thành ra chỉ nói cho tôi xin một ít\Nđể cứu thế giới thì chẳng ai tin.
+Dialogue: 0,0:15:24.13,0:15:25.39,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cuối cùng cũng có người nói thẳng,
+Dialogue: 0,0:15:25.39,0:15:28.79,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nếu các Trái Đất đâm vào nhau thì chẳng bên\Nnào còn thứ gì để tranh giành. Đơn giản,
+Dialogue: 0,0:15:28.79,0:15:31.48,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}dễ hiểu và hoàn toàn chính xác.\NVấn đề là sau khi giải thích xong,
+Dialogue: 0,0:15:31.48,0:15:34.70,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ông bạn người đá lại vô tư gọi nhà vua\Nbằng một cái tên hết sức thân mật.
+Dialogue: 0,0:15:34.70,0:15:37.86,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Na Mo quay phắt sang hỏi vừa gọi ta\Nlà gì? Ben cố giải thích ở chỗ mình,
+Dialogue: 0,0:15:37.86,0:15:40.67,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}anh với một người giống hệt ông là\Nbạn bè nên mới gọi như vậy. Đấy,
+Dialogue: 0,0:15:40.67,0:15:42.26,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}tai nạn thường gặp khi đi xuyên vũ trụ.
+Dialogue: 0,0:15:42.26,0:15:45.07,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bạn thân của mình ở nhà rất có\Nthể là người chẳng ưa mình ở đây.
+Dialogue: 0,0:15:45.07,0:15:47.12,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}May mà màn làm quen khó\Nđỡ ấy cũng có kết quả.
+Dialogue: 0,0:15:47.12,0:15:48.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Họ đồng ý cung cấp năng\Nlượng cho khẩu pháo.
+Dialogue: 0,0:15:48.83,0:15:51.92,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mình thích cách Ben giải quyết mâu thuẫn\Nbằng một kỷ niệm chẳng hề tồn tại ở thế
+Dialogue: 0,0:15:51.92,0:15:55.00,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}giới này. Ít ra nó cho thấy ở đâu đó,\Nnhững người này có thể trở thành bạn.
+Dialogue: 0,0:15:55.00,0:15:57.33,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sờ Típ bảo con trai anh mà\Nthấy cảnh này thì mê tít.
+Dialogue: 0,0:15:57.33,0:16:00.56,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cô con gái của Thor cũng thích những chuyến\Nphiêu lưu ngoài vũ trụ và đặc biệt khoái
+Dialogue: 0,0:16:00.56,0:16:02.72,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}mấy trận chiến. Nghe hai\Nông bố hào hứng kể về con,
+Dialogue: 0,0:16:02.72,0:16:05.77,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}tự nhiên mình nghĩ giá họ gặp nhau ở\Nbuổi họp phụ huynh thì vui biết mấy.
+Dialogue: 0,0:16:05.77,0:16:08.89,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Điều tệ nhất hai người từng hình dung là\Nmình chẳng thể quay về sau một trận chiến.
+Dialogue: 0,0:16:08.89,0:16:12.01,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bây giờ nỗi sợ ấy đã khác. Đó là bố\Ncủa lũ trẻ sẽ chẳng thể quay về.
+Dialogue: 0,0:16:12.01,0:16:15.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Vẫn là một chuyện thôi, nhưng nghe dưới\Ngóc nhìn của một đứa con thì đau hơn hẳn.
+Dialogue: 0,0:16:15.13,0:16:17.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thế nên ít nhất lần này\Ncả hai phải cùng trở về.
+Dialogue: 0,0:16:17.30,0:16:20.74,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mình thích đoạn đi bộ ấy vì nó cho ta khoảng\Nlặng hiếm hoi giữa bao nhiêu màn chạm
+Dialogue: 0,0:16:20.74,0:16:22.55,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}trán. Trước mặt họ, những\Nnhánh sáng dần hiện ra,
+Dialogue: 0,0:16:22.55,0:16:25.27,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}và câu chuyện hai ông bố phải\Nnhường chỗ cho một câu hỏi lớn hơn.
+Dialogue: 0,0:16:25.27,0:16:28.27,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đây là cái cây mà Lô Ki đã nói\Ntới sao? Mỗi nhánh là một vũ trụ,
+Dialogue: 0,0:16:28.27,0:16:29.69,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}vậy tại sao chỉ còn lại từng này?
+Dialogue: 0,0:16:29.69,0:16:33.22,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cảnh tượng đẹp đến mức phải mất một lúc ta\Nmới nhận ra điều đáng sợ nằm ở phần trống
+Dialogue: 0,0:16:33.22,0:16:35.17,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}trải giữa các nhánh.\NRất nhiều thế giới đã biến mất.
+Dialogue: 0,0:16:35.17,0:16:38.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu quá trình này tiếp tục, rồi sẽ\Nđến lúc chẳng còn gì để bảo vệ nữa.
+Dialogue: 0,0:16:38.13,0:16:40.39,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thor tin em mình sẽ biết câu\Ntrả lời. Nhưng càng đi sâu,
+Dialogue: 0,0:16:40.39,0:16:43.88,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}vẻ háo hức khi tưởng sắp được gặp lại Lô\NKi càng nhường chỗ cho cảm giác có điều gì
+Dialogue: 0,0:16:43.88,0:16:44.40,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đó rất sai.
+Dialogue: 0,0:16:44.40,0:16:47.45,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thứ họ tìm thấy cho thấy có kẻ đã\Nlấy mất trái tim của cây thế giới.
+Dialogue: 0,0:16:47.45,0:16:49.60,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đó là thứ kết nối mọi nhánh\Nvới nhau. Nói cách khác,
+Dialogue: 0,0:16:49.60,0:16:52.64,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}khi những người phía dưới đang cố ngăn\Ntừng cặp hành tinh đâm nhau thì trên này,
+Dialogue: 0,0:16:52.64,0:16:54.43,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}chính thứ giữ chúng tách biệt đã bị lấy đi.
+Dialogue: 0,0:16:54.43,0:16:57.19,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một khoảng sáng khác hẳn màu tím bao\Nquanh họ hé lộ giữa những cành cây.
+Dialogue: 0,0:16:57.19,0:16:59.95,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Muốn biết chuyện gì đã xảy ra ở đây,\Nhai người cần tìm một nhân chứng.
+Dialogue: 0,0:16:59.95,0:17:02.54,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}May là có một tổ chức chuyên lưu\Nlại từng sai lệch của lịch sử.
+Dialogue: 0,0:17:02.54,0:17:04.27,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ít nhất trước kia nó từng làm công việc ấy.
+Dialogue: 0,0:17:04.27,0:17:06.56,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Trong một căn phòng yên tĩnh hơn,\Nhai người bạn già gặp lại.
+Dialogue: 0,0:17:06.56,0:17:08.32,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một người chẳng hề già\Nđi trong mắt người kia.
+Dialogue: 0,0:17:08.32,0:17:10.96,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chỉ cần nhìn ánh sáng qua ô cửa\Nvà nghe giọng nói rất khẽ ấy,
+Dialogue: 0,0:17:10.96,0:17:14.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ta đã biết cuộc trò chuyện sắp tới sẽ\Nkhác hẳn những gì vừa diễn ra ngoài kia.
+Dialogue: 0,0:17:14.13,0:17:16.77,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Khi định buông xuôi, trong đầu tôi\Nlại có một giọng nói. Giọng của anh,
+Dialogue: 0,0:17:16.77,0:17:18.52,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}kẻ chịu khó làm phiền tôi hơn bất cứ ai.
+Dialogue: 0,0:17:18.52,0:17:21.68,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mình nghĩ hiếm tình bạn nào trong phim siêu\Nanh hùng vừa cứng đầu vừa dịu dàng như
+Dialogue: 0,0:17:21.68,0:17:23.43,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}tình bạn giữa giáo sư X và Ma Nhê Tô.
+Dialogue: 0,0:17:23.43,0:17:26.46,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Họ nhớ lần từng nghĩ tất cả sẽ chẳng qua\Nkhỏi. Vốn ghét tập trung đông người,
+Dialogue: 0,0:17:26.46,0:17:29.14,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}sao hôm nay ông lại đến? Vì tôi\Nchẳng muốn thấy bạn mình đau khổ.
+Dialogue: 0,0:17:29.14,0:17:31.10,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cả đời hai người tranh luận\Nvề cách cứu giống loài,
+Dialogue: 0,0:17:31.10,0:17:33.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cuối cùng lý do để quay\Nvề lại đơn giản đến thế.
+Dialogue: 0,0:17:33.23,0:17:36.58,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Trong khi ấy, Thor và Sờ Típ đã tiến tới\Nkhu vực của cơ quan quản lý thời gian.
+Dialogue: 0,0:17:36.58,0:17:38.52,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thứ đập vào mắt họ là một\Nkhung cảnh hoang tàn.
+Dialogue: 0,0:17:38.52,0:17:42.04,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu đây từng là nơi canh giữ trật tự cho\Nmọi thực tại thì xem ra người gây ra chuyện
+Dialogue: 0,0:17:42.04,0:17:43.80,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đã biết chính xác cần\Ntấn công vào đâu trước.
+Dialogue: 0,0:17:43.80,0:17:47.19,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giữa những gì còn sót lại, họ tìm thấy\Nngười có thể giải thích vì sao các thế giới
+Dialogue: 0,0:17:47.19,0:17:50.04,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cứ liên tiếp biến mất. Đây là Mô\NBi Ớt, đồng nghiệp cũ của Lô Ki.
+Dialogue: 0,0:17:50.04,0:17:53.07,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Tiếc là với vẻ ngoài hiện tại, chính\Nông cũng đang rất cần một đội cứu hộ.
+Dialogue: 0,0:17:53.07,0:17:56.53,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ông mang tin xấu. Điều tồi tệ nhất từng có\Nthể hình dung là hai vũ trụ đâm vào nhau.
+Dialogue: 0,0:17:56.53,0:17:59.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Còn bây giờ, những vũ trụ chưa từng\Ntiếp xúc cũng lần lượt biến mất.
+Dialogue: 0,0:17:59.13,0:18:02.24,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Có nghĩa đội của Rít đang chuẩn bị một\Nphương án chỉ giải quyết được một phần rất
+Dialogue: 0,0:18:02.24,0:18:02.93,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nhỏ của tai họa.
+Dialogue: 0,0:18:02.93,0:18:05.51,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Người đứng sau vụ này đang tiến\Nhành một cuộc sát nhập các vũ trụ.
+Dialogue: 0,0:18:05.51,0:18:08.09,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đầu mối ở kho ký ức. Ngặt nỗi\Nkhu đó đã chịu thiệt hại nặng.
+Dialogue: 0,0:18:08.09,0:18:11.53,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cả ba phải chạy đua với thời gian để tìm\Nxem hệ thống còn lưu lại được gì trước khi
+Dialogue: 0,0:18:11.53,0:18:12.57,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}dấu vết cuối cùng tan biến.
+Dialogue: 0,0:18:12.57,0:18:14.81,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mỗi con người là một câu chuyện\Nvà khi câu chuyện kết thúc,
+Dialogue: 0,0:18:14.81,0:18:16.19,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ký ức được đưa về kho lưu trữ.
+Dialogue: 0,0:18:16.19,0:18:19.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Có thể hình dung nơi này như một thư\Nviện chứa cuộc đời của vô số người.
+Dialogue: 0,0:18:19.13,0:18:22.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Muốn biết tai họa bắt đầu từ ai, họ cần\Nmở đúng trang cuối cùng được ghi lại.
+Dialogue: 0,0:18:22.23,0:18:25.24,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đáng tiếc phần lớn kho đã bị phá hủy.\NMô Bi Ớt nhớ tới một khu phụ,
+Dialogue: 0,0:18:25.24,0:18:26.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nơi vẫn còn phòng thí nghiệm ở cuối tầng.
+Dialogue: 0,0:18:26.83,0:18:29.84,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thế là trong lúc ông định dẫn cả đội\Nđi tiếp, Sờ Típ đột ngột dừng lại.
+Dialogue: 0,0:18:29.84,0:18:31.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Có một âm thanh mà dường\Nnhư chỉ mình anh để ý.
+Dialogue: 0,0:18:31.97,0:18:33.87,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh muốn nghe đoạn ký ức\Nđược ghi lại sau cùng.
+Dialogue: 0,0:18:33.87,0:18:36.64,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giữa những âm thanh tưởng chừng hỗn tạp,\Nanh nhận ra đó là một bản nhạc.
+Dialogue: 0,0:18:36.64,0:18:39.41,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chỉ vài nốt là đủ khiến gương mặt\Nngười lính già thay đổi. Bởi với anh,
+Dialogue: 0,0:18:39.41,0:18:41.67,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}bản nhạc ấy gắn với một lời\Nhẹn đã muộn mấy chục năm.
+Dialogue: 0,0:18:41.67,0:18:43.21,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đó là bản nhạc của hai vợ chồng anh.
+Dialogue: 0,0:18:43.21,0:18:45.11,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giờ nhớ lại buổi tối bình\Nyên trong căn nhà nhỏ,
+Dialogue: 0,0:18:45.11,0:18:47.51,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ta mới hiểu vì sao phim để\Ngiai điệu này trở đi trở lại.
+Dialogue: 0,0:18:47.51,0:18:50.78,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chính cái kết hạnh phúc của Sờ Típ lại là\Nđầu mối dẫn vào câu chuyện bất hạnh của
+Dialogue: 0,0:18:50.78,0:18:51.47,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}một gia đình khác.
+Dialogue: 0,0:18:51.47,0:18:53.80,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một mẩu báo hiện ra, Vích To\NVon Đum đoạt giải Nô Ben.
+Dialogue: 0,0:18:53.80,0:18:55.95,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Trước khi trở thành người khiến\Ncả đất nước phải cúi đầu,
+Dialogue: 0,0:18:55.95,0:18:59.36,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ông từng có một cuộc đời mà bất cứ nhà\Nkhoa học nào cũng mơ ước. Có thành tựu,
+Dialogue: 0,0:18:59.36,0:19:01.87,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}có bạn bè, có cả những người cùng\Nmình ăn mừng ngày nhận giải.
+Dialogue: 0,0:19:01.87,0:19:04.43,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ký ức đưa ta về thời điểm chỉ\Ncòn mười phút nữa là khai hỏa.
+Dialogue: 0,0:19:04.43,0:19:06.99,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rít và Vích To từng phối hợp với\Nnhau trong một tình thế tương tự.
+Dialogue: 0,0:19:06.99,0:19:10.24,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sự thân mật khi họ trêu nhau khiến mọi lời\Nbênh vực bạn của Rít trước mặt Su bỗng
+Dialogue: 0,0:19:10.24,0:19:11.27,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}trở nên dễ hiểu hơn hẳn.
+Dialogue: 0,0:19:11.27,0:19:13.48,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giữa lúc Sờ Típ cố ráp các\Nmảnh ký ức lại với nhau,
+Dialogue: 0,0:19:13.48,0:19:15.18,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}người có thể trả lời đã đích thân tìm đến.
+Dialogue: 0,0:19:15.18,0:19:17.56,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đum muốn cho anh biết thứ đang\Nđược lưu trữ ở đây là gì.
+Dialogue: 0,0:19:17.56,0:19:20.79,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và tất nhiên ông chẳng mất từng ấy công\Nsức chỉ để giảng cho đội trưởng một bài về
+Dialogue: 0,0:19:20.79,0:19:21.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}lịch sử.
+Dialogue: 0,0:19:21.13,0:19:23.92,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Theo Đum, những gì họ thấy là\Nbản lưu ký ức của một kẻ ích kỷ.
+Dialogue: 0,0:19:23.92,0:19:27.06,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một người đã được trao cơ hội làm lại,\Nđã nhận phần thưởng sau bao nhiêu hy sinh.
+Dialogue: 0,0:19:27.06,0:19:29.16,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nghe đến đây mình cứ tưởng\Nông đang nói về bản thân.
+Dialogue: 0,0:19:29.16,0:19:30.90,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng ánh mắt ông lại\Nhướng thẳng vào Sờ Típ.
+Dialogue: 0,0:19:30.90,0:19:34.36,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh đã được sống một đời trọn vẹn, thậm\Nchí được già đi sau khi làm xong nhiệm vụ.
+Dialogue: 0,0:19:34.36,0:19:36.19,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Trong mắt Đum, đó đáng\Nlẽ phải là điểm dừng.
+Dialogue: 0,0:19:36.19,0:19:38.92,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mọi việc lẽ ra có thể khép lại\Nkhi những viên đá được trả về.
+Dialogue: 0,0:19:38.92,0:19:40.20,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng anh còn một mong muốn khác.
+Dialogue: 0,0:19:40.20,0:19:41.38,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh muốn ở lại bên Péc Ghi.
+Dialogue: 0,0:19:41.38,0:19:43.58,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cái mà một người xem là phần\Nđời mình xứng đáng được nhận,
+Dialogue: 0,0:19:43.58,0:19:46.62,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}người kia gọi là lòng tham. Đum buộc Sờ\NTíp phải nhìn vào khả năng rằng mỗi ngày
+Dialogue: 0,0:19:46.62,0:19:49.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}hạnh phúc mình có thêm đã được đánh đổi\Nbằng cuộc đời của ai đó ở một nhánh khác.
+Dialogue: 0,0:19:49.83,0:19:52.70,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Năng lượng đâu thể tự nhiên biến mất,\Nnó phải chạy đến một nơi nào đó.
+Dialogue: 0,0:19:52.70,0:19:54.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và trong phiên bản câu chuyện của Đum,
+Dialogue: 0,0:19:54.13,0:19:56.10,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nơi phải hứng lấy hậu quả\Nlại chính là nhà ông.
+Dialogue: 0,0:19:56.10,0:19:58.79,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mình muốn nhấn mạnh đây là lời cáo\Nbuộc của một người đang đau đớn,
+Dialogue: 0,0:19:58.79,0:20:00.40,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}chưa phải kết luận mà Rít đã xác nhận.
+Dialogue: 0,0:20:00.40,0:20:01.95,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh đã cướp đi vợ con tôi, đội trưởng.
+Dialogue: 0,0:20:01.95,0:20:04.53,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cuối cùng ta cũng hiểu tại sao Đum\Nmuốn tìm đúng người đàn ông này.
+Dialogue: 0,0:20:04.53,0:20:06.42,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cơn giận của ông có một địa chỉ rất cụ thể.
+Dialogue: 0,0:20:06.42,0:20:10.03,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đáng sợ ở chỗ mục tiêu trả thù bây giờ đã\Nlớn hơn kẻ ông cho là có lỗi rất nhiều.
+Dialogue: 0,0:20:10.03,0:20:12.69,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ông muốn chính Sờ Típ giúp mình\Nhoàn thành việc phá bỏ trật tự cũ.
+Dialogue: 0,0:20:12.69,0:20:15.87,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bởi nếu cả hệ thống cho phép một người hạnh\Nphúc bằng cách đẩy bất hạnh sang người
+Dialogue: 0,0:20:15.87,0:20:18.88,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}khác, Đum cho rằng nó đáng bị xóa đi.\NNghe qua tưởng ông muốn đòi công bằng,
+Dialogue: 0,0:20:18.88,0:20:20.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cho đến khi ta thấy cách ông làm.
+Dialogue: 0,0:20:20.30,0:20:21.71,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thor cũng bị kéo vào cuộc đối đầu.
+Dialogue: 0,0:20:21.71,0:20:25.42,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hai người bạn vừa mới hứa sẽ trở về với\Ncon nay lại bị một ông bố mất con dồn đến
+Dialogue: 0,0:20:25.42,0:20:28.77,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đường cùng. Bấy giờ mình mới hiểu vì sao\Nphim dành hẳn hai đoạn dài để kể về buổi
+Dialogue: 0,0:20:28.77,0:20:30.53,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}tối trong nhà họ trước\Nkhi cho họ lên đường.
+Dialogue: 0,0:20:30.53,0:20:32.89,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu bạn còn nhớ nửa chiếc\Nchìa khóa mà Đum giữ từ đầu,
+Dialogue: 0,0:20:32.89,0:20:34.34,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đây là lúc nó trở nên quan trọng.
+Dialogue: 0,0:20:34.34,0:20:36.52,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đâu cần đánh bại từng thành\Nviên Biệt đội siêu anh hùng.
+Dialogue: 0,0:20:36.52,0:20:39.79,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chỉ cần để họ hoàn tất mọi công đoạn khó\Nkhăn rồi giành quyền quyết định vào giây
+Dialogue: 0,0:20:39.79,0:20:40.33,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cuối là đủ.
+Dialogue: 0,0:20:40.33,0:20:43.22,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chưa đầy ba tiếng nữa hai Trái Đất\Nsẽ va chạm. Tại các điểm đặt pháo,
+Dialogue: 0,0:20:43.22,0:20:46.46,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}mọi người làm đúng những gì được giao,\Nđưa thiết bị vào vị trí, chuẩn bị nguồn cấp.
+Dialogue: 0,0:20:46.46,0:20:50.07,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chưa ai biết ở đầu kia của hành trình,\Nkẻ được giao giữ an toàn cho họ đã phản bội.
+Dialogue: 0,0:20:50.07,0:20:51.85,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thế rồi cảnh báo truyền\Nvề. Đum đang giở trò.
+Dialogue: 0,0:20:51.85,0:20:53.98,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chính ông ta bị tố là\Nngười gây ra vụ xâm thực.
+Dialogue: 0,0:20:53.98,0:20:56.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Câu nói ấy đảo ngược tất cả\Nnhững gì cả nhóm vẫn tin.
+Dialogue: 0,0:20:56.30,0:20:59.14,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Họ tưởng mình đã thuyết phục được một\Nkẻ hoài nghi tham gia cứu thế giới.
+Dialogue: 0,0:20:59.14,0:21:00.57,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hóa ra ông cần họ làm việc này.
+Dialogue: 0,0:21:00.57,0:21:03.88,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rít phát hiện dao động lạ. Mấy giây đầu\Nvẫn còn người nhầm nó với chuyện rất đời
+Dialogue: 0,0:21:03.88,0:21:05.35,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}thường, cứ nghĩ ai đó đang nghịch ngợm.
+Dialogue: 0,0:21:05.35,0:21:08.48,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Tới lúc nhà khoa học đòi liên lạc với\Ntất cả các nhóm, nụ cười mới tắt.
+Dialogue: 0,0:21:08.48,0:21:10.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Trên bảng điều khiển, tọa độ đang thay đổi.
+Dialogue: 0,0:21:10.13,0:21:11.95,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Những khẩu pháo đã rời\Nkhỏi điểm ngắm ban đầu.
+Dialogue: 0,0:21:11.95,0:21:13.59,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đum còn khóa quyền điều khiển từ bên ngoài.
+Dialogue: 0,0:21:13.59,0:21:15.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hãy nhớ lời Rít giải thích trong phòng họp.
+Dialogue: 0,0:21:15.23,0:21:17.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bắn vào khoảng không sẽ\Nđẩy hai thế giới ra xa.
+Dialogue: 0,0:21:17.23,0:21:20.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Còn nếu đường đạn chạm vật chất thì chính\Nhọ vừa lắp xong một cỗ máy hủy diệt.
+Dialogue: 0,0:21:20.50,0:21:22.81,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rít cố gọi bạn, tha thiết yêu\Ncầu trả lại quyền điều khiển.
+Dialogue: 0,0:21:22.81,0:21:26.19,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nghe cách anh vẫn gọi Vích To, ta biết nhà\Nkhoa học chưa hoàn toàn từ bỏ hy vọng.
+Dialogue: 0,0:21:26.19,0:21:29.57,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chỉ cần bạn mình chịu đáp, biết đâu họ vẫn\Ncòn cơ hội ngồi lại như hai chàng trai
+Dialogue: 0,0:21:29.57,0:21:30.63,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}từng kiểm tra bài cho nhau.
+Dialogue: 0,0:21:30.63,0:21:32.91,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Câu trả lời đến thẳng từ hệ\Nthống. Máy tính đã đổi chủ.
+Dialogue: 0,0:21:32.91,0:21:36.06,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mục tiêu mới nằm ở đâu thì những người từng\Nlắp nó cũng chẳng còn quyền quyết định.
+Dialogue: 0,0:21:36.06,0:21:39.21,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đây là cái giá của một sơ hở rất\Nngười ở Rít. Anh đã tính mọi biến số,
+Dialogue: 0,0:21:39.21,0:21:41.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}trừ chuyện bạn cũ thực sự\Nmuốn thế giới kết thúc.
+Dialogue: 0,0:21:41.13,0:21:44.01,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Khi cảnh báo chương trình phóng khởi động\Nvang lên, cuộc đua chuyển sang đếm ngược.
+Dialogue: 0,0:21:44.01,0:21:46.34,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chẳng còn thời gian ngồi phân\Ntích Đum đã làm thế nào nữa.
+Dialogue: 0,0:21:46.34,0:21:49.75,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bên nào có thể tiếp cận bộ phận điều khiển\Nbên trong nhanh nhất thì bên ấy còn cơ
+Dialogue: 0,0:21:49.75,0:21:50.47,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}hội ngăn phát bắn.
+Dialogue: 0,0:21:50.47,0:21:52.41,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hãy bắt đầu với nhóm Su bên phía Oa Kan Đa.
+Dialogue: 0,0:21:52.41,0:21:55.06,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giờ phút này mới thấy Rít thiết\Nkế hệ thống kiên cố đến mức nào.
+Dialogue: 0,0:21:55.06,0:21:57.35,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đáng tiếc người cần xâm nhập\Nlại chính là chủ nhân của nó.
+Dialogue: 0,0:21:57.35,0:22:00.53,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và mỗi giây họ mất để tìm lối vào là\Nmột giây đồng hồ đếm ngược ngắn đi.
+Dialogue: 0,0:22:00.53,0:22:02.29,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bộ xử lý trung tâm nằm sâu trong hệ thống.
+Dialogue: 0,0:22:02.29,0:22:04.58,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chỉ cần rút được kết nối thì\Nkhẩu pháo sẽ ngừng hoạt động.
+Dialogue: 0,0:22:04.58,0:22:06.34,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nghe đến chữ chỉ cần là mình đã thấy lo.
+Dialogue: 0,0:22:06.34,0:22:08.98,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bởi người vừa đưa ra ý tưởng đang\Nbỏ qua một chi tiết rất nhỏ,
+Dialogue: 0,0:22:08.98,0:22:10.03,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nhỏ theo đúng nghĩa đen luôn.
+Dialogue: 0,0:22:10.03,0:22:13.51,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Khe hở chỉ rộng một phần mười na nô mét.\NXung quanh có hơn trăm mét vật liệu bảo vệ.
+Dialogue: 0,0:22:13.51,0:22:16.46,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đến Ben cũng phải thừa nhận mình có cố\Nhết sức cũng chẳng dễ gì đục thủng.
+Dialogue: 0,0:22:16.46,0:22:19.59,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cái khó với người này lại chính là công\Nviệc thường ngày của một thành viên đội bên
+Dialogue: 0,0:22:19.59,0:22:19.77,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}kia.
+Dialogue: 0,0:22:19.77,0:22:22.32,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thay vì cố xuyên thủng lớp vỏ,\Nsao không tác động từ bên ngoài?
+Dialogue: 0,0:22:22.32,0:22:24.87,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Su có thể tạo trường lực, còn xung\Nquanh khẩu pháo lại đầy nước.
+Dialogue: 0,0:22:24.87,0:22:28.34,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một thứ vốn gây khó khăn suốt từ lúc đặt\Nchân đến đây bỗng trở thành nguồn sức mạnh
+Dialogue: 0,0:22:28.34,0:22:29.80,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}sẵn có, chẳng cần ai đi tìm nữa.
+Dialogue: 0,0:22:29.80,0:22:31.40,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nước bị nung nóng sẽ giãn nở dữ dội.
+Dialogue: 0,0:22:31.40,0:22:34.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu gom đủ nước bao quanh thiết bị\Nrồi giữ nó lại bằng một lớp chắn,
+Dialogue: 0,0:22:34.23,0:22:36.01,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}áp lực sinh ra có thể phá hỏng khẩu pháo.
+Dialogue: 0,0:22:36.01,0:22:39.56,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bài toán còn lại là giữ được khối nước\Nấy đủ lâu và đừng để người ở gần bị cuốn
+Dialogue: 0,0:22:39.56,0:22:39.73,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}theo.
+Dialogue: 0,0:22:39.73,0:22:41.12,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mọi người giục Su cố thêm chút nữa.
+Dialogue: 0,0:22:41.12,0:22:44.05,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ánh sáng bùng lên giữa khối nước khiến ta\Ngần như chẳng nhìn thấy khẩu pháo đâu.
+Dialogue: 0,0:22:44.05,0:22:47.33,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đây là một trong số ít cảnh người xem lại\Ncầu mong cái khiên của siêu anh hùng giữ
+Dialogue: 0,0:22:47.33,0:22:49.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}thật chắc để thứ nằm bên\Ntrong nó bị nghiền nát.
+Dialogue: 0,0:22:49.23,0:22:52.53,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thành công rồi. Lập tức có người tranh thủ\Nnhận công vì đó là ý tưởng của tôi mà.
+Dialogue: 0,0:22:52.53,0:22:55.66,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mình thì thấy điều đáng mừng nhất là giữa\Nmột ngày bao nhiêu tính toán của những bộ
+Dialogue: 0,0:22:55.66,0:22:58.96,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}óc vĩ đại đều thất bại, mấy người vừa chịu\Nngồi nghe nhau nói đã tìm được cách giải
+Dialogue: 0,0:22:58.96,0:22:59.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}quyết.
+Dialogue: 0,0:22:59.13,0:23:00.91,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ở điểm thứ hai nhiệt độ\Nđang tăng chóng mặt,
+Dialogue: 0,0:23:00.91,0:23:02.87,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}trước lúc phóng có thể lên\Ntới chín chục nghìn độ.
+Dialogue: 0,0:23:02.87,0:23:06.07,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Người đủ nhỏ để chui vào tận bên trong\Nđã có mặt. Đó chính là Sờ Cốt Lang,
+Dialogue: 0,0:23:06.07,0:23:08.73,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Người Kiến. Và lần này anh còn\Ncó một cộng sự bé hơn cả mình.
+Dialogue: 0,0:23:08.73,0:23:12.57,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chú rô bốt Hơ Bi đã vào trước để xử lý phần\Nkết nối. Phương án ban đầu nghe rất gọn.
+Dialogue: 0,0:23:12.57,0:23:15.67,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Tranh thủ khi thiết bị chưa nóng đến\Nmức nguy hiểm thì rút dây rồi rời đi.
+Dialogue: 0,0:23:15.67,0:23:17.49,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nào ngờ chờ mãi chẳng\Nthấy tín hiệu hoàn thành,
+Dialogue: 0,0:23:17.49,0:23:19.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sờ Cốt phải hỏi bên trong\Nđang xảy ra chuyện gì.
+Dialogue: 0,0:23:19.50,0:23:22.49,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hơ Bi chẳng thể tự rút kết nối được\Nnữa. Đum đã lập trình lại hệ thống.
+Dialogue: 0,0:23:22.49,0:23:23.90,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sờ Cốt có thể tự tay làm thay,
+Dialogue: 0,0:23:23.90,0:23:26.89,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nhưng tới thời điểm ấy nhiệt độ sẽ\Nvượt xa khả năng chịu đựng của bộ đồ.
+Dialogue: 0,0:23:26.89,0:23:29.70,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Vào được thì dễ, còn muốn bước ra nguyên\Nvẹn lại là chuyện hoàn toàn khác.
+Dialogue: 0,0:23:29.70,0:23:32.11,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh hiểu ngay nếu mình không làm\Nthì bao nhiêu người sẽ gặp chuyện.
+Dialogue: 0,0:23:32.11,0:23:35.39,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Việc đầu tiên Sờ Cốt làm sau khi hiểu\Nđiều đó lại là gọi điện về cho con gái.
+Dialogue: 0,0:23:35.39,0:23:37.63,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Từ đầu phim đến giờ có quá\Nnhiều ông bố phải rời nhà,
+Dialogue: 0,0:23:37.63,0:23:39.70,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nhưng chẳng cuộc gọi nào khiến\Nmình sợ như cuộc gọi này.
+Dialogue: 0,0:23:39.70,0:23:41.98,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Con bé đang hoang mang vì mọi\Nthứ bên ngoài đều đảo lộn.
+Dialogue: 0,0:23:41.98,0:23:45.49,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nó muốn bố gọi lại lúc khác. Sờ Cốt phải\Nvội vàng tìm cách giữ con ở lại đầu dây.
+Dialogue: 0,0:23:45.49,0:23:47.24,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Con bé tưởng bố cần được\Nthông báo tình hình.
+Dialogue: 0,0:23:47.24,0:23:49.17,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Còn anh chỉ muốn được nghe\Ngiọng nó thêm một lát.
+Dialogue: 0,0:23:49.17,0:23:50.89,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sờ Cốt nói ai cũng có lúc mất bình tĩnh,
+Dialogue: 0,0:23:50.89,0:23:53.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}chỉ riêng lần này bố lại có cơ\Nhội làm đúng việc của mình.
+Dialogue: 0,0:23:53.30,0:23:55.19,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nghe đến đây lẽ ra anh có thể nói tạm biệt.
+Dialogue: 0,0:23:55.19,0:23:58.46,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng chắc chẳng có người cha nào muốn con\Nmình sống cả đời với ký ức về tiếng đếm
+Dialogue: 0,0:23:58.46,0:23:58.63,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ngược.
+Dialogue: 0,0:23:58.63,0:24:01.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thế là anh chuyển chủ đề sang\Nmón bánh hai bố con đã hẹn làm.
+Dialogue: 0,0:24:01.30,0:24:04.32,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Con hỏi bố đang nghĩ gì vậy? Thật\Nra từ lúc nghe anh nhắc đến món ăn,
+Dialogue: 0,0:24:04.32,0:24:05.91,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}mình đã bắt đầu mong con bé đừng hiểu.
+Dialogue: 0,0:24:05.91,0:24:08.93,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giá nó cứ tin đây là cuộc gọi dặn\Ndò chuyện bếp núc thì tốt biết mấy.
+Dialogue: 0,0:24:08.93,0:24:12.65,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Lần sau con cứ tự làm mà ăn nhé. Ừ,\Ntất nhiên là được, nhưng bí quyết của bố là gì?
+Dialogue: 0,0:24:12.65,0:24:14.95,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Câu hỏi ấy cho Sờ Cốt một\Nlý do để tiếp tục nói.
+Dialogue: 0,0:24:14.95,0:24:17.25,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và thế là giữa một cỗ máy\Nsắp nung mọi thứ thành tro,
+Dialogue: 0,0:24:17.25,0:24:18.67,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}anh bắt đầu đọc công thức làm bánh.
+Dialogue: 0,0:24:18.67,0:24:21.41,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chẳng có bí quyết gì hết, cứ cho\Nnhiều trứng vào. Con hỏi bao nhiêu,
+Dialogue: 0,0:24:21.41,0:24:22.87,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}anh lại cố giải thích cho ra nhẽ.
+Dialogue: 0,0:24:22.87,0:24:25.24,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bên ngoài kia có người đang tính\Nchính xác đến từng phần giây.
+Dialogue: 0,0:24:25.24,0:24:28.53,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Còn ở đây một ông bố lại đang kéo dài\Nthời gian bằng cách nói về số trứng.
+Dialogue: 0,0:24:28.53,0:24:32.01,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Trang trí cho đẹp, để bọn trẻ có thể dùng\Ntay cầm ăn. Và nhớ nhé, phải ăn ngay,
+Dialogue: 0,0:24:32.01,0:24:34.76,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đừng để tủ lạnh. Nghe cứ như Sờ\NCốt vẫn còn đứng cạnh bàn bếp.
+Dialogue: 0,0:24:34.76,0:24:36.95,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chỉ có điều lần sau lúc con\Nlàm được chiếc bánh ấy,
+Dialogue: 0,0:24:36.95,0:24:38.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}anh sẽ chẳng thể đứng\Nbên cạnh để nếm thử nữa.
+Dialogue: 0,0:24:38.97,0:24:40.63,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Năm, bốn. Bố yêu con. Giữa tiếng đếm ngược,
+Dialogue: 0,0:24:40.63,0:24:43.41,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sờ Cốt kịp nói điều quan trọng nhất\Nrồi thực hiện phần việc của anh.
+Dialogue: 0,0:24:43.41,0:24:46.00,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Có những siêu anh hùng được cả thế\Ngiới chứng kiến lúc cứu người.
+Dialogue: 0,0:24:46.00,0:24:49.33,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Còn người chứng kiến giây phút này chỉ nghe\Nthấy giọng một ông bố dặn con làm bánh.
+Dialogue: 0,0:24:49.33,0:24:52.32,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Vụ nổ nuốt lấy thiết bị. Bên kia đầu\Ndây là một căn phòng quá yên tĩnh.
+Dialogue: 0,0:24:52.32,0:24:54.43,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cô bé chẳng còn cơ hội\Nhỏi thêm một câu nào nữa.
+Dialogue: 0,0:24:54.43,0:24:56.02,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Phim để ta ở lại với khoảng lặng ấy,
+Dialogue: 0,0:24:56.02,0:24:59.53,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đủ lâu để hiểu vừa có một thế giới được\Ncứu và cũng có một thế giới vừa sụp đổ.
+Dialogue: 0,0:24:59.53,0:25:02.63,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hệ thống thông báo những khẩu pháo khác\Nđều đã bị phá hủy. Chỉ còn một khẩu.
+Dialogue: 0,0:25:02.63,0:25:04.82,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ngay khi có người muốn tự\Nmình làm nốt việc còn lại,
+Dialogue: 0,0:25:04.82,0:25:06.09,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cảnh báo khóa mục tiêu vang lên.
+Dialogue: 0,0:25:06.09,0:25:09.55,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mọi hy vọng lúc này dồn về nơi đã phải\Ntrả cái giá khủng khiếp nhất cho cuộc xâm
+Dialogue: 0,0:25:09.55,0:25:10.10,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}thực lần trước.
+Dialogue: 0,0:25:10.10,0:25:12.92,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Trong màn năng lượng đang xoáy quanh thiết\Nbị, một người đứng lên chống lại Đum.
+Dialogue: 0,0:25:12.92,0:25:15.91,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Lần trước thế giới của ông đã chọn phá\Nhủy đối phương để tồn tại. Lần này,
+Dialogue: 0,0:25:15.91,0:25:19.43,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}câu hỏi đặt ra là ông sẽ làm gì khi có\Nkẻ muốn đưa ra quyết định đó thay mình?
+Dialogue: 0,0:25:19.43,0:25:22.74,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đum gọi đối thủ là ông già. Ông đáp,\Nta chẳng phải người thường, ta là dị nhân.
+Dialogue: 0,0:25:22.74,0:25:24.95,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ma Nhê Tô bước vào trận\Nvới một lợi thế hiếm có.
+Dialogue: 0,0:25:24.95,0:25:28.08,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Khẩu pháo được gia cố bằng những lớp kim\Nloại mà người khác chẳng thể xuyên qua.
+Dialogue: 0,0:25:28.08,0:25:29.37,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Với ông, chính chúng là vũ khí.
+Dialogue: 0,0:25:29.37,0:25:30.96,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Khối kiến trúc khổng lồ\Nbắt đầu chuyển động.
+Dialogue: 0,0:25:30.96,0:25:34.33,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Xem cảnh này mới thấy Đum đã đánh giá thấp\Nngười mà ông tưởng sẽ đồng tình với mình.
+Dialogue: 0,0:25:34.33,0:25:37.17,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cùng từng mất mát, cùng sẵn lòng làm\Nchuyện khủng khiếp để bảo vệ người thân,
+Dialogue: 0,0:25:37.17,0:25:39.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nhưng Ma Nhê Tô vẫn còn một\Nngười bạn để lắng nghe.
+Dialogue: 0,0:25:39.30,0:25:41.81,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giữa đám bụi, có tiếng gọi Rít.\NKhẩu pháo hình như đã bắn lệch.
+Dialogue: 0,0:25:41.81,0:25:44.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cứ tưởng vậy là xong, nhưng\Nnhớ lại quy tắc ban đầu đi.
+Dialogue: 0,0:25:44.13,0:25:45.57,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đạn chỉ được phép đi vào khoảng không.
+Dialogue: 0,0:25:45.57,0:25:48.79,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Lệch khỏi một hành tinh chẳng có nghĩa\Ntrên đường đi nó sẽ chẳng chạm phải thứ gì
+Dialogue: 0,0:25:48.79,0:25:48.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}khác.
+Dialogue: 0,0:25:48.97,0:25:52.20,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Muốn tắt nó ngay cũng chẳng được. Mức năng\Nlượng bị đẩy lên cao quá sức tưởng tượng,
+Dialogue: 0,0:25:52.20,0:25:54.00,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}mọi cơ chế can thiệp\Nthông thường đều vô dụng.
+Dialogue: 0,0:25:54.00,0:25:57.24,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và đây là khi những gì Đum lén tìm kiếm\Ntrong căn cứ dị nhân quay trở lại.
+Dialogue: 0,0:25:57.24,0:25:59.40,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Người ta phát hiện dấu vết\Ncủa các bộ phận Siêu Não.
+Dialogue: 0,0:25:59.40,0:26:02.17,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đó là một thiết bị từng được sử dụng\Nđể khuếch đại khả năng ngoại cảm.
+Dialogue: 0,0:26:02.17,0:26:05.45,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đum đã nhìn thấy ở nó một công dụng khác.\NLúc mọi người còn lo kiếm đủ năng lượng,
+Dialogue: 0,0:26:05.45,0:26:07.53,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ông đã tính sẵn cách vượt\Nqua giới hạn của hệ thống.
+Dialogue: 0,0:26:07.53,0:26:09.60,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hai bên chưa từng thực sự\Ntheo đuổi cùng một mục tiêu.
+Dialogue: 0,0:26:09.60,0:26:12.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Quay sang Rít, cuối cùng anh cũng\Ncó dịp đối chất trực tiếp với Đum.
+Dialogue: 0,0:26:12.30,0:26:15.01,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh cố thuyết phục rằng những người\Ncòn sống vẫn có thể được an toàn.
+Dialogue: 0,0:26:15.01,0:26:18.25,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng người bạn cũ chỉ nhắc anh từng chứng\Nkiến một cuộc đời bị phá hỏng và chẳng
+Dialogue: 0,0:26:18.25,0:26:19.33,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}làm gì ngăn nó xảy ra.
+Dialogue: 0,0:26:19.33,0:26:22.48,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Trong mắt Đum, Rít cùng mọi người vẫn thản\Nnhiên tiếp tục sống sau hôm gia đình ông
+Dialogue: 0,0:26:22.48,0:26:25.28,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}tan nát. Anh muốn cứu những người này ư?\NThế còn gia đình tôi thì sao?
+Dialogue: 0,0:26:25.28,0:26:27.90,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Câu hỏi ấy chẳng có đáp án nào\Nkhiến người đang đau nguôi đi được.
+Dialogue: 0,0:26:27.90,0:26:31.09,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đã từng có người khuyên ông nhìn sang những\Nbản thân khác ở các vũ trụ song song.
+Dialogue: 0,0:26:31.09,0:26:33.21,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Biết đâu ở đó ông vẫn còn\Ngia đình. Nhưng với Đum,
+Dialogue: 0,0:26:33.21,0:26:36.40,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}một đứa trẻ giống hệt con mình đang sống\Nhạnh phúc bên một người cha khác đâu có
+Dialogue: 0,0:26:36.40,0:26:37.47,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nghĩa con mình được trở về.
+Dialogue: 0,0:26:37.47,0:26:39.07,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đây là điểm mình thấy Đum thuyết phục nhất.
+Dialogue: 0,0:26:39.07,0:26:41.21,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu ngoài kia có hàng nghìn\Nphiên bản của người ta yêu,
+Dialogue: 0,0:26:41.21,0:26:42.64,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}mất đi một người vẫn đau nguyên vẹn.
+Dialogue: 0,0:26:42.64,0:26:45.85,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng ông lại dùng chính điều ấy để biện\Nminh cho việc tước đi cả nghìn gia đình
+Dialogue: 0,0:26:45.85,0:26:47.63,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}khác. Ông tin ngày mai\NRít cũng sẽ hiểu mình.
+Dialogue: 0,0:26:47.63,0:26:50.24,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh và gia đình đang sống một cuộc\Nđời ăn cắp, giờ phải trả lại.
+Dialogue: 0,0:26:50.24,0:26:52.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cách Đum gọi tên hạnh phúc của\Nngười khác khiến mình rùng mình.
+Dialogue: 0,0:26:52.50,0:26:54.58,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một khi mặc định thứ họ\Nđang có vốn thuộc về ông,
+Dialogue: 0,0:26:54.58,0:26:56.67,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}mọi việc ông làm sau đó\Nbỗng trở thành đi đòi nợ.
+Dialogue: 0,0:26:56.67,0:26:58.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Theo kế hoạch của Đum, khi những\Nthế giới cuối cùng va nhau,
+Dialogue: 0,0:26:58.97,0:27:00.38,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đó sẽ là lúc mọi thứ bắt đầu.
+Dialogue: 0,0:27:00.38,0:27:02.86,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Trái tim thế giới sẽ sinh ra\Nmột thế giới mới thuộc về ông.
+Dialogue: 0,0:27:02.86,0:27:06.04,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hóa ra thứ những người khác xem là thời\Nkhắc phải ngăn chặn bằng mọi giá lại chính
+Dialogue: 0,0:27:06.04,0:27:07.10,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}là thời khắc ông chờ đợi.
+Dialogue: 0,0:27:07.10,0:27:08.90,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Có tiếng gọi Sờ Cốt,\Nchúng tôi đến ngay đây.
+Dialogue: 0,0:27:08.90,0:27:11.42,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sờ Cốt lần này là thủ lĩnh\Nđeo kính đỏ của nhóm dị nhân.
+Dialogue: 0,0:27:11.42,0:27:14.12,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng câu đáp lại là đưa mọi người\Nra khỏi đó, đây là mệnh lệnh.
+Dialogue: 0,0:27:14.12,0:27:17.00,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chỉ mới đoàn tụ được một lúc, những\Nngười còn sống sót lại phải chia tay.
+Dialogue: 0,0:27:17.00,0:27:19.14,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hai luồng sức mạnh giằng co,\Nmàu đỏ phủ kín tầm mắt.
+Dialogue: 0,0:27:19.14,0:27:22.87,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cái khó của việc kể một thảm họa cấp vũ trụ\Nlà con số lớn đến mấy rồi cũng thành vô
+Dialogue: 0,0:27:22.87,0:27:26.25,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nghĩa. Phim kéo ta trở về với giọng một\Nngười đang ra lệnh cho bạn mình bỏ mình lại.
+Dialogue: 0,0:27:26.25,0:27:26.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thế là đủ hiểu.
+Dialogue: 0,0:27:26.97,0:27:29.76,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Péc Ghi. Sờ Típ gọi tên vợ khi\Nbước vào căn nhà của hai người.
+Dialogue: 0,0:27:29.76,0:27:31.44,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Vẫn còn dây trang trí của buổi sinh nhật.
+Dialogue: 0,0:27:31.44,0:27:35.16,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng dưới nền nhà là thứ ánh sáng xanh kỳ\Nlạ. Mới nãy cả nhà còn ríu rít chia bánh,
+Dialogue: 0,0:27:35.16,0:27:36.47,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}giờ gọi mãi chẳng ai trả lời.
+Dialogue: 0,0:27:36.47,0:27:37.88,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh đứng lặng giữa những thứ thân thuộc.
+Dialogue: 0,0:27:37.88,0:27:40.53,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Rồi máy quay đưa ta đến một công\Ntrình khổng lồ đứng giữa núi non,
+Dialogue: 0,0:27:40.53,0:27:42.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}có cả một vệt sáng xanh chạy dọc thân tháp.
+Dialogue: 0,0:27:42.30,0:27:45.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Người anh tìm đang ở một nơi mà với\Nsức mình, cô khó lòng tự thoát ra.
+Dialogue: 0,0:27:45.30,0:27:47.73,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Péc Ghi bị áp giải đi trên\Nmột lối hẹp bắc qua mặt nước.
+Dialogue: 0,0:27:47.73,0:27:49.12,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hai bên là những kẻ đeo mặt nạ,
+Dialogue: 0,0:27:49.12,0:27:51.55,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}phía trước là người đã xé tan\Nbuổi sinh nhật của con trai cô.
+Dialogue: 0,0:27:51.55,0:27:54.33,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và câu đầu tiên cô hỏi cũng là câu\Nmà ông từng phải hỏi người khác.
+Dialogue: 0,0:27:54.33,0:27:56.44,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Con trai tôi đâu? Đum bảo\Nmình cũng từng hỏi câu ấy,
+Dialogue: 0,0:27:56.44,0:27:58.02,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nhưng ngày đó chẳng ai trả lời ông cả.
+Dialogue: 0,0:27:58.02,0:28:00.30,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Vừa buộc tội Sờ Típ vô tâm\Ntrước nỗi đau của người khác,
+Dialogue: 0,0:28:00.30,0:28:02.93,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}giờ ông lại đứng nhìn một người\Nmẹ cầu xin mình cho biết tin con.
+Dialogue: 0,0:28:02.93,0:28:06.01,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Với những người còn lại, sự thật cuối cùng\Ncũng được công khai. Đum đã lừa tất cả.
+Dialogue: 0,0:28:06.01,0:28:09.25,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Có người lập tức hỏi, nhìn bộ dạng hắn như\Nthế mà các anh chẳng nghi ngờ chút nào
+Dialogue: 0,0:28:09.25,0:28:12.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}sao? Câu hỏi buồn cười đến khi Su bắt đầu\Nkể về người bạn trước đây của gia đình.
+Dialogue: 0,0:28:12.50,0:28:14.70,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Vích To từng rất tốt bụng,\Nluôn quan tâm đến người khác.
+Dialogue: 0,0:28:14.70,0:28:18.18,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chồng cô muốn tin sau chiếc mặt nạ kia vẫn\Ncòn người đàn ông ngày nào. Và chính cô,
+Dialogue: 0,0:28:18.18,0:28:19.65,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}dù từng cảnh báo Rít ngay từ đầu,
+Dialogue: 0,0:28:19.65,0:28:22.03,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cũng chẳng thể ngờ người quen\Ncũ lại nỡ làm đến mức này.
+Dialogue: 0,0:28:22.03,0:28:25.38,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Họ thật lòng xin lỗi. Nhưng liệu một câu\Nxin lỗi có đưa Sờ Cốt trở về được không?
+Dialogue: 0,0:28:25.38,0:28:27.49,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mình mừng vì phim để người\Nở lại hỏi thẳng câu ấy.
+Dialogue: 0,0:28:27.49,0:28:29.07,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mỗi lần ai đó lựa chọn tin nhầm người,
+Dialogue: 0,0:28:29.07,0:28:30.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cái giá đâu chỉ do người\Nquyết định gánh chịu.
+Dialogue: 0,0:28:30.83,0:28:33.69,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đum đang giữ trái tim thế giới,\Ndùng nó để tạo ra một thực tại mới.
+Dialogue: 0,0:28:33.69,0:28:37.08,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chỉ còn chờ hai Trái Đất cuối cùng va chạm.\NVậy sao mọi người vẫn ngồi đây cãi nhau?
+Dialogue: 0,0:28:37.08,0:28:40.29,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bởi giữa những người vừa tìm được nguồn\Ngốc tai họa có người vẫn còn tin vào một
+Dialogue: 0,0:28:40.29,0:28:41.00,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}giải pháp rất cũ.
+Dialogue: 0,0:28:41.00,0:28:43.66,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ma Nhê Tô có thể dùng năng lực\Nđể phá hủy Trái Đất đối diện.
+Dialogue: 0,0:28:43.66,0:28:45.62,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Có người hỏi ông đủ sức\Nkhông, có cản được không,
+Dialogue: 0,0:28:45.62,0:28:48.64,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}rồi thậm chí còn tính tới khả năng hợp\Nsức. Một lần nữa trong căn phòng này,
+Dialogue: 0,0:28:48.64,0:28:50.77,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}số phận của những người vắng\Nmặt được đem ra biểu quyết.
+Dialogue: 0,0:28:50.77,0:28:52.88,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thor đưa ra một thông tin\Ncó thể thay đổi tất cả.
+Dialogue: 0,0:28:52.88,0:28:55.87,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đáng lẽ cả hai vũ trụ lần trước đều\Ncứu được. Đum cướp trái tim thế giới,
+Dialogue: 0,0:28:55.87,0:28:59.39,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}làm các thực tại va vào nhau rồi lợi dụng\Nhậu quả để tạo một thế giới nơi mọi thứ
+Dialogue: 0,0:28:59.39,0:29:00.27,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đều nằm trong tay ông.
+Dialogue: 0,0:29:00.27,0:29:04.00,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Vậy tại sao vẫn còn cơ hội? Vì nghi thức\Ncủa Đum có cả lúc bắt đầu lẫn lúc kết thúc.
+Dialogue: 0,0:29:04.00,0:29:06.14,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nó chỉ hoàn tất khi hai\NTrái Đất cuối cùng va chạm.
+Dialogue: 0,0:29:06.14,0:29:09.52,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu giành lại trái tim trước thời điểm ấy\Nthì họ có thể ngăn xâm thực mà chẳng phải
+Dialogue: 0,0:29:09.52,0:29:10.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}hủy diệt bên nào.
+Dialogue: 0,0:29:10.23,0:29:12.94,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Gambit ngắt lời mọi người. Cứ mỗi\Nlần cả đám ngồi lại cùng nghĩ cách,
+Dialogue: 0,0:29:12.94,0:29:15.65,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ai cũng nghĩ lần này sẽ khác.\NNhưng Đum mạnh hơn từng người ở đây.
+Dialogue: 0,0:29:15.65,0:29:19.08,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu đã biết đánh riêng chẳng ai thắng nổi\Nthì làm sao chắc rằng tập hợp lại sẽ thay
+Dialogue: 0,0:29:19.08,0:29:19.80,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đổi được kết quả?
+Dialogue: 0,0:29:19.80,0:29:23.16,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sam bước ra trả lời. Đum đã chia rẽ họ,\Nlấy đi bạn bè, phá hủy nhà cửa,
+Dialogue: 0,0:29:23.16,0:29:26.16,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}dồn họ vào đường cùng. Chỉ có một\Nsai lầm. Ông vẫn để họ sống sót.
+Dialogue: 0,0:29:26.16,0:29:29.33,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và chừng nào còn sống, họ còn có thể\Ntự quyết mình sẽ làm gì tiếp theo.
+Dialogue: 0,0:29:29.33,0:29:32.98,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Họ sẽ chiến đấu cùng nhau. Lúc nãy Sam còn\Nlo Sờ Típ trở về rồi thì chiếc khiên phải
+Dialogue: 0,0:29:32.98,0:29:35.90,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}giao lại cho ai. Đến cảnh này, nhìn\Ncả căn phòng im lặng lắng nghe anh,
+Dialogue: 0,0:29:35.90,0:29:38.63,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}mình nghĩ người được trao khiên đã\Ntự trả lời được câu hỏi đó rồi.
+Dialogue: 0,0:29:38.63,0:29:40.60,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Riêng Thor tìm đến một\Nnơi vắng vẻ và quỳ xuống.
+Dialogue: 0,0:29:40.60,0:29:43.11,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh đã sống đủ lâu để xem cái\Nchết như một chuyện quen thuộc,
+Dialogue: 0,0:29:43.11,0:29:44.90,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nhưng giờ lại thấy một nỗi sợ chưa từng có.
+Dialogue: 0,0:29:44.90,0:29:48.49,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bởi anh vừa được ban cho một đứa con và một\Ncuộc đời bình yên mà anh chẳng muốn đánh
+Dialogue: 0,0:29:48.49,0:29:48.67,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}mất.
+Dialogue: 0,0:29:48.67,0:29:50.72,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh cầu xin cha ban cho\Nmình sức mạnh thêm một lần.
+Dialogue: 0,0:29:50.72,0:29:53.46,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nghe tới đây mình cứ tưởng Thor muốn\Ncó đủ sức đánh bại kẻ mạnh nhất.
+Dialogue: 0,0:29:53.46,0:29:56.38,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng điều anh xin là được bình an\Ntrở về, để có thể ở bên con bé.
+Dialogue: 0,0:29:56.38,0:29:58.43,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Lần này xin cho con thắng\Nvới tư cách một người cha.
+Dialogue: 0,0:29:58.43,0:30:00.96,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giọng người cha gọi con trai,\Nnhắc anh xứng đáng với sức mạnh ấy.
+Dialogue: 0,0:30:00.96,0:30:04.20,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Những gì từng được xem như phần thưởng cho\Nmột chiến binh bây giờ trở thành sự che
+Dialogue: 0,0:30:04.20,0:30:06.36,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}chở dành cho một ông bố.\NVà khi luồng sét giáng xuống,
+Dialogue: 0,0:30:06.36,0:30:08.17,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thor đã sẵn sàng làm điều anh vừa cầu xin.
+Dialogue: 0,0:30:08.17,0:30:10.14,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Tất cả tản ra. Ben vòng\Ntrái, Thor lo lối khác.
+Dialogue: 0,0:30:10.14,0:30:11.93,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mục tiêu là lấy lại trái tim rồi rời đi.
+Dialogue: 0,0:30:11.93,0:30:14.08,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Kế hoạch nghe đơn giản hơn\Nhẳn việc lắp ba khẩu pháo,
+Dialogue: 0,0:30:14.08,0:30:17.49,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nhưng lần này họ phải giật món đồ ấy ngay\Ntrên tay người hiểu rõ công dụng của nó
+Dialogue: 0,0:30:17.49,0:30:17.67,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nhất.
+Dialogue: 0,0:30:17.67,0:30:19.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cuối cùng đã bắt được tín hiệu của Rít.
+Dialogue: 0,0:30:19.23,0:30:21.49,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Người ở đầu bên kia nhận lời\Ntìm cách cứu gia đình anh.
+Dialogue: 0,0:30:21.49,0:30:24.80,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng đến lúc cần một người đủ mạnh để mở\Nlối thì tất cả lại phải trông vào Bóp.
+Dialogue: 0,0:30:24.80,0:30:27.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh rất muốn giúp, chỉ sợ chính\Nmình sẽ khiến tình hình tệ hơn.
+Dialogue: 0,0:30:27.23,0:30:29.16,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu mặt tối kia xuất hiện,\Nchuyện gì sẽ xảy ra?
+Dialogue: 0,0:30:29.16,0:30:31.79,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bóp có thể trở thành một con người\Nmà bản thân chẳng kiểm soát được.
+Dialogue: 0,0:30:31.79,0:30:35.12,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Yêu cầu anh sử dụng năng lực trong hoàn\Ncảnh này chẳng khác nào bảo anh mở cánh cửa
+Dialogue: 0,0:30:35.12,0:30:36.70,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}mà từ lâu anh luôn phải cố ghì chặt.
+Dialogue: 0,0:30:36.70,0:30:38.68,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Người bạn bên cạnh chẳng\Ndám hứa mọi chuyện sẽ ổn.
+Dialogue: 0,0:30:38.68,0:30:42.10,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng có người ở ngay trên kia có thể giúp\NBóp đối mặt với những gì diễn ra trong
+Dialogue: 0,0:30:42.10,0:30:45.52,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đầu. Câu quan trọng nhất vẫn là tôi biết\Ncậu sợ, nhưng tôi ở đây và tôi tin cậu.
+Dialogue: 0,0:30:45.52,0:30:46.60,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Lần này Bóp chịu bước lên.
+Dialogue: 0,0:30:46.60,0:30:49.16,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ánh vàng phủ kín người Bóp.\NSen Tri xuất hiện, lao vào cuộc chiến.
+Dialogue: 0,0:30:49.16,0:30:50.44,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu chỉ so sức mạnh thuần túy,
+Dialogue: 0,0:30:50.44,0:30:53.18,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đây có lẽ là một trong số ít\Nngười có thể khiến Đum chùn bước.
+Dialogue: 0,0:30:53.18,0:30:55.01,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng có một thứ đáng ngại hơn mọi cú đấm,
+Dialogue: 0,0:30:55.01,0:30:57.57,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ấy là điều sẽ xảy ra khi Bóp\Nmất niềm tin vào bản thân.
+Dialogue: 0,0:30:57.57,0:31:00.92,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Từng chút thời gian họ giành được bên ngoài\Nlà cơ hội cho nhóm đột nhập đi sâu thêm
+Dialogue: 0,0:31:00.92,0:31:02.15,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}vào trong. Và cũng ở nơi này,
+Dialogue: 0,0:31:02.15,0:31:04.79,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Su tìm thấy câu trả lời cho\Nđiều cô đã lo lắng từ đầu phim.
+Dialogue: 0,0:31:04.79,0:31:07.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Lý do Đum quan tâm tới con trai cô\Ntừ rất lâu trước khi tai họa ập tới.
+Dialogue: 0,0:31:07.97,0:31:09.94,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đum khuyên Su tốt nhất nên\Ntránh xa người bên cạnh.
+Dialogue: 0,0:31:09.94,0:31:12.26,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Trong căn phòng phủ ánh xanh có\Nmột sự hiện diện khác thường.
+Dialogue: 0,0:31:12.26,0:31:15.31,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Từ đầu Su đã nói điều khiến mình lo\Nngại nhất ở Vích To là ma thuật.
+Dialogue: 0,0:31:15.31,0:31:17.63,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bây giờ cô đang đứng ngay trước\Nbằng chứng cho nỗi lo ấy.
+Dialogue: 0,0:31:17.63,0:31:19.27,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đó là Oan Đa, Phù Thủy Đỏ. Theo Đum,
+Dialogue: 0,0:31:19.27,0:31:21.82,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}người phụ nữ thoạt nhìn vô hại\Nkia có sức mạnh rất khác thường.
+Dialogue: 0,0:31:21.82,0:31:24.91,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cách ông giới thiệu cô như đang giới\Nthiệu một món đồ quý khiến mình lạnh gáy.
+Dialogue: 0,0:31:24.91,0:31:26.73,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Người bước vào đây được\Nphân loại theo công dụng.
+Dialogue: 0,0:31:26.73,0:31:28.34,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ông đưa Su đi xem thứ mình chuẩn bị.
+Dialogue: 0,0:31:28.34,0:31:31.03,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Các khoang sáng dần hiện ra trong\Nkhông gian tối. Từ góc nhìn của Su,
+Dialogue: 0,0:31:31.03,0:31:33.89,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}mỗi nơi ấy có thể là một người\Ntừng có gia đình đang đi tìm họ.
+Dialogue: 0,0:31:33.89,0:31:36.93,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Còn Đum gọi tất cả bằng một cái tên\Nrất hài lòng, bộ sưu tập của ta.
+Dialogue: 0,0:31:36.93,0:31:40.29,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Kẻ thù, đối thủ, cả những kẻ từng phạm\Ntội, được gom về từ khắp các vũ trụ.
+Dialogue: 0,0:31:40.29,0:31:43.27,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu chỉ muốn trả thù Sờ Típ thì\Nông đã chẳng phải làm đến mức ấy.
+Dialogue: 0,0:31:43.27,0:31:46.43,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đum đang tuyển chọn những ai sẽ được\Nsống tiếp sau khi thế giới cũ biến mất.
+Dialogue: 0,0:31:46.43,0:31:49.34,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ông hứa họ sẽ được tái sinh trong vương\Nquốc tương lai. Một cuộc đời khác,
+Dialogue: 0,0:31:49.34,0:31:52.44,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}một khởi đầu khác. Nghe giống điều Lô Ki\Ntừng muốn dành cho gia đình đội trưởng.
+Dialogue: 0,0:31:52.44,0:31:54.07,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chỉ khác một chi tiết cực kỳ quan trọng.
+Dialogue: 0,0:31:54.07,0:31:56.80,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ở đây người được cứu chẳng có quyền\Nquyết định mình sẽ sống thế nào.
+Dialogue: 0,0:31:56.80,0:32:00.01,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Phờ Răng Lin có sức mạnh phi thường,\Ncó thể giúp định hình thứ Đum muốn tạo nên.
+Dialogue: 0,0:32:00.01,0:32:02.15,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Su nhắc ông rằng dù có bao\Nnhiêu năng lực đi nữa,
+Dialogue: 0,0:32:02.15,0:32:03.58,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ông vẫn chỉ là một người bình thường.
+Dialogue: 0,0:32:03.58,0:32:06.43,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đây đâu phải lần đầu cô phải đối\Nphó với kẻ muốn lợi dụng con mình.
+Dialogue: 0,0:32:06.43,0:32:09.70,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Áo giáp, bùa chú, đủ thứ có thể bảo vệ\Nông trước một đòn tấn công từ ngoài.
+Dialogue: 0,0:32:09.70,0:32:12.24,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng có một người hiểu rất rõ\Nkhả năng của lớp chắn vô hình.
+Dialogue: 0,0:32:12.24,0:32:15.69,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Su nhìn thẳng vào Vích To, chậm rãi nhắc\Nông một điều đơn giản đến mức chẳng ai nghĩ
+Dialogue: 0,0:32:15.69,0:32:15.87,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}tới.
+Dialogue: 0,0:32:15.87,0:32:18.74,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ông vẫn phải thở. Và thế là thứ quyền\Nnăng cô thường dùng để chặn đòn,
+Dialogue: 0,0:32:18.74,0:32:21.61,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}bảo vệ người khác bỗng trở thành mối\Nđe dọa ngay bên trong lớp mặt nạ.
+Dialogue: 0,0:32:21.61,0:32:25.03,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mình thích cách phim để một câu nói rất khẽ\Ncủa Su khiến người đang nắm cả thế giới
+Dialogue: 0,0:32:25.03,0:32:25.57,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}phải im lặng.
+Dialogue: 0,0:32:25.57,0:32:28.72,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Tôi chưa từng nghĩ mình sẽ có ngày làm\Nchuyện này. Su hiểu Vích To từng là ai,
+Dialogue: 0,0:32:28.72,0:32:31.88,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}từng có ý nghĩa thế nào đối với chồng cô.\NNhưng ngay khi ông động đến con trai,
+Dialogue: 0,0:32:31.88,0:32:33.81,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}tình bạn năm xưa chẳng còn đủ để cô do dự.
+Dialogue: 0,0:32:33.81,0:32:35.73,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Lúc này chính Đum mới là\Nngười phải lo giữ mạng.
+Dialogue: 0,0:32:35.73,0:32:37.16,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cùng lúc ấy, Sờ Típ cũng tìm tới.
+Dialogue: 0,0:32:37.16,0:32:40.36,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giờ thì người mà Đum muốn gặp nhất cuối\Ncùng đã đứng đúng nơi ông chờ. Bên ngoài,
+Dialogue: 0,0:32:40.36,0:32:42.31,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đồng đội đang dốc toàn\Nlực để mở đường vào đây.
+Dialogue: 0,0:32:42.31,0:32:45.69,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng có khi chính việc đưa đội trưởng vào\Nmới là bước cuối cùng họ vô tình làm giúp
+Dialogue: 0,0:32:45.69,0:32:45.87,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đum.
+Dialogue: 0,0:32:45.87,0:32:48.34,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đum nhắc đến các đội anh hùng\Nvà cả gia đình của đội trưởng.
+Dialogue: 0,0:32:48.34,0:32:49.92,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ông biết dù có lừa được cả thế giới,
+Dialogue: 0,0:32:49.92,0:32:53.10,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sờ Típ cũng chẳng thể lừa chính mình về\Nnhững người thân đã mất vì quyết định năm
+Dialogue: 0,0:32:53.10,0:32:56.10,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ấy. Câu này nghe rất đanh, nhưng mình\Nnghĩ Đum đã cố tình đánh tráo hai chuyện.
+Dialogue: 0,0:32:56.10,0:32:57.31,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giờ mọi vật liệu đã đầy đủ.
+Dialogue: 0,0:32:57.31,0:33:00.25,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thứ duy nhất cần thêm cho nghi thức lại\Nchính là người đang đứng trước mặt ông.
+Dialogue: 0,0:33:00.25,0:33:03.20,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thế là toàn bộ hành trình mà những người\Nhùng tưởng mình chủ động thực hiện bỗng
+Dialogue: 0,0:33:03.20,0:33:05.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}mang một ý nghĩa khác. Họ vừa giao\Ntận tay đối thủ mảnh ghép còn thiếu.
+Dialogue: 0,0:33:05.97,0:33:07.43,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một vệt sáng chạy dọc đường chân trời.
+Dialogue: 0,0:33:07.43,0:33:10.54,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giữa hai hành tinh lúc này chẳng còn\Nđủ chỗ cho bất cứ loại lá chắn nào.
+Dialogue: 0,0:33:10.54,0:33:13.29,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Câu hỏi ở đầu video cuối cùng\Ncũng có lời đáp từ các dị nhân.
+Dialogue: 0,0:33:13.29,0:33:16.40,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Họ chọn cho cả hai bên một cơ hội,\Ndù cơ hội đó nhỏ đến mức nào.
+Dialogue: 0,0:33:16.40,0:33:19.69,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng với Đum, tất cả vừa diễn ra đúng\Nnhư dự tính. Ông trở lại giữa căn phòng,
+Dialogue: 0,0:33:19.69,0:33:21.88,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}yêu cầu đưa Rô Giơ tới gần.\NGiữa những tiếng đổ vỡ,
+Dialogue: 0,0:33:21.88,0:33:25.35,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}chi tiết khiến mình chú ý là ông vẫn muốn\NSờ Típ tận mắt chứng kiến chuyện sắp xảy
+Dialogue: 0,0:33:25.35,0:33:25.53,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ra.
+Dialogue: 0,0:33:25.53,0:33:28.37,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ở chính giữa là nơi nghi thức được\Nchuẩn bị. Sờ Típ lao về phía trước,
+Dialogue: 0,0:33:28.37,0:33:31.03,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cố tìm hai người mà mình đã\Nđánh đổi tất cả để được ở bên.
+Dialogue: 0,0:33:31.03,0:33:34.04,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giờ đây anh chẳng còn nghĩ đến việc liệu\Nmình có thể được tha thứ hay không.
+Dialogue: 0,0:33:34.04,0:33:35.63,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh chỉ muốn biết vợ con còn ổn chứ.
+Dialogue: 0,0:33:35.63,0:33:37.92,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sau bao nhiêu lần nghe Đum nói\Nthay cho những người đã mất,
+Dialogue: 0,0:33:37.92,0:33:40.74,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cuối cùng ta cũng được nghe tiếng Péc\NGhi gọi chồng. Cô bảo anh khoan lại.
+Dialogue: 0,0:33:40.74,0:33:43.03,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ngay trong khoảnh khắc cả hai\Nmong mỏi từ khi bị chia cắt,
+Dialogue: 0,0:33:43.03,0:33:44.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}anh vẫn chẳng thể cứ\Nthế chạy tới ôm lấy cô.
+Dialogue: 0,0:33:44.97,0:33:46.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Em có bị thương không?\NQua những thanh chắn màu đỏ,
+Dialogue: 0,0:33:46.97,0:33:50.42,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Péc Ghi nói cô chẳng thấy con đâu. Sờ Típ\Ncố tiến lại gần. Chỉ một lát nữa thôi,
+Dialogue: 0,0:33:50.42,0:33:54.05,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}bạn sẽ nhận ra vì sao lúc này cần phải\Nnhìn kỹ người đang nói với anh từ phía bên
+Dialogue: 0,0:33:54.05,0:33:54.60,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}kia song chắn.
+Dialogue: 0,0:33:54.60,0:33:56.23,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mọi chuyện đã kết thúc từ nhiều năm trước,
+Dialogue: 0,0:33:56.23,0:33:58.04,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}kể cả sau khi anh giành\Nchiến thắng ngày ấy.
+Dialogue: 0,0:33:58.04,0:34:00.40,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mình nghĩ đây mới là thử thách\Nlớn nhất dành cho Sờ Típ.
+Dialogue: 0,0:34:00.40,0:34:01.67,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu được nghe lại lời từ biệt,
+Dialogue: 0,0:34:01.67,0:34:04.57,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}liệu lần này anh có chịu chấp nhận\Nrằng thời gian của hai người đã hết?
+Dialogue: 0,0:34:04.57,0:34:05.77,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đây chẳng phải Sờ Típ của em.
+Dialogue: 0,0:34:05.77,0:34:08.16,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Người đàn ông ấy từng tin sau\Ntất cả những gì đã hy sinh,
+Dialogue: 0,0:34:08.16,0:34:10.22,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}anh có quyền giữ lại một\Nchút gì đó cho riêng mình.
+Dialogue: 0,0:34:10.22,0:34:13.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nghe tới đây mình lại nhớ cái kết từng\Nkhiến bao khán giả mừng rơi nước mắt.
+Dialogue: 0,0:34:13.13,0:34:14.33,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ai mà chẳng mong anh làm vậy?
+Dialogue: 0,0:34:14.33,0:34:15.73,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Vừa rồi Péc Ghi còn ở phía dưới.
+Dialogue: 0,0:34:15.73,0:34:19.04,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Vậy mà chớp mắt một cái đã có một người\Ngiống hệt cô đứng ngang tầm mắt Sờ Típ.
+Dialogue: 0,0:34:19.04,0:34:21.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Người này liên tục nhắc anh chỉ cần\Nthoáng nghi ngờ là sẽ mất tất cả.
+Dialogue: 0,0:34:21.83,0:34:24.10,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một lời thúc giục nghe rất lạ\Ntừ người vợ luôn hiểu anh.
+Dialogue: 0,0:34:24.10,0:34:27.20,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Tôi nói đúng chứ? Sờ Típ bất ngờ chộp lấy\Nđối phương. Gương mặt Péc Ghi biến mất,
+Dialogue: 0,0:34:27.20,0:34:28.92,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}thay vào đó là một chiếc mặt nạ kim loại.
+Dialogue: 0,0:34:28.92,0:34:31.67,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hóa ra ngay cả hình dáng người anh\Nyêu nhất cũng bị đem ra làm bẫy.
+Dialogue: 0,0:34:31.67,0:34:33.73,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và anh đáp trả bằng tất\Ncả cơn giận đã kìm nén.
+Dialogue: 0,0:34:33.73,0:34:36.08,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một nguồn sức mạnh xé toạc không\Ngian tối. Thần sấm đã tới.
+Dialogue: 0,0:34:36.08,0:34:39.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Người vừa quỳ xuống cầu xin được về bên\Ncon giờ phải đối đầu với kẻ sẵn sàng biến
+Dialogue: 0,0:34:39.50,0:34:40.95,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}mọi đứa trẻ khác thành vật hy sinh.
+Dialogue: 0,0:34:40.95,0:34:43.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu có ai hiểu được cơn giận của\NĐum thì có lẽ đó chính là Thor.
+Dialogue: 0,0:34:43.83,0:34:45.76,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Phép thuật xanh va thẳng\Nvào sức mạnh của vị thần.
+Dialogue: 0,0:34:45.76,0:34:48.04,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đây là lúc lời cầu xin giữa\Nkhu rừng phát huy ý nghĩa.
+Dialogue: 0,0:34:48.04,0:34:50.32,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thor đã chuẩn bị cho mình đủ\Nquyết tâm để dốc toàn lực.
+Dialogue: 0,0:34:50.32,0:34:52.42,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng có một thứ cha anh\Nchẳng thể chuẩn bị thay anh,
+Dialogue: 0,0:34:52.42,0:34:54.00,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đó là gương mặt nằm sau chiếc mặt nạ.
+Dialogue: 0,0:34:54.00,0:34:56.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Lớp kim loại bị tổn hại, để lộ một\Nphần khuôn mặt Vích To. Hãy nhìn Thor.
+Dialogue: 0,0:34:56.97,0:34:59.25,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh vừa có cơ hội mà tất\Ncả chờ đợi từ đầu trận,
+Dialogue: 0,0:34:59.25,0:35:02.04,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}áp sát kẻ thù ở khoảng cách chỉ\Ncần một đòn là có thể định đoạt.
+Dialogue: 0,0:35:02.04,0:35:03.27,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Vậy mà anh lại khựng một nhịp.
+Dialogue: 0,0:35:03.27,0:35:06.91,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Gương mặt ấy giống X Tác. Người bạn cũ đã\Nchấp nhận bỏ lại con gái để những gia đình
+Dialogue: 0,0:35:06.91,0:35:09.82,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}khác được đoàn tụ. Mình thích việc phim\Nđể chính Thor trải qua cú sốc này.
+Dialogue: 0,0:35:09.82,0:35:11.09,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Trong tất cả những người ở đây,
+Dialogue: 0,0:35:11.09,0:35:14.37,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}anh hiểu rõ nhất chuyện chỉ một nhịp do\Ndự có thể khiến mình ân hận bao lâu.
+Dialogue: 0,0:35:14.37,0:35:17.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đum đáp rằng từng ấy phiên bản giống\Nnhau cũng chẳng có gì đáng ngạc nhiên.
+Dialogue: 0,0:35:17.13,0:35:18.69,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đừng nhầm vẻ ngoài với con người thực sự.
+Dialogue: 0,0:35:18.69,0:35:21.29,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Điều trớ trêu là câu ấy cũng có\Nthể dùng để nói với chính ông.
+Dialogue: 0,0:35:21.29,0:35:24.40,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Một thế giới đầy bản sao người thân đâu\Ncó thể thay thế những gì ông đã mất.
+Dialogue: 0,0:35:24.40,0:35:26.86,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đòn phản công của Đum nhắm thẳng\Nvào lời Thor hứa với con gái.
+Dialogue: 0,0:35:26.86,0:35:28.45,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Tôi đã hứa với con bé sẽ trở lại.
+Dialogue: 0,0:35:28.45,0:35:30.91,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nghe giọng anh lúc này mới thấy\Nlời hứa kia quý đến mức nào.
+Dialogue: 0,0:35:30.91,0:35:32.85,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Anh từng sẵn lòng bỏ mạng\Ntrong vô số trận đánh,
+Dialogue: 0,0:35:32.85,0:35:34.43,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nhưng riêng hôm nay thì\Ntuyệt đối không được.
+Dialogue: 0,0:35:34.43,0:35:38.12,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Vũ khí nằm lại dưới đất. Cả cuộc đời phiêu\Nlưu của Thor bỗng thu về lời hẹn sẽ về ăn
+Dialogue: 0,0:35:38.12,0:35:40.92,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}tối. Điều cay đắng là cô bé ở nhà\Ntừng muốn theo anh đi chiến đấu.
+Dialogue: 0,0:35:40.92,0:35:43.03,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Người cha đã làm đủ mọi\Ncách để con được an toàn,
+Dialogue: 0,0:35:43.03,0:35:44.43,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}chỉ thiếu cách đưa mình về bên con.
+Dialogue: 0,0:35:44.43,0:35:46.00,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sờ Típ chứng kiến hậu quả của cuộc chiến.
+Dialogue: 0,0:35:46.00,0:35:49.31,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đum lại nhắc đến điệu nhảy cuối cùng ngày ấy,\Nbảo lẽ ra nhảy xong anh phải quay về.
+Dialogue: 0,0:35:49.31,0:35:53.14,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cứ như mọi đau khổ vừa xảy ra đều có thể\Nđổ hết lên một người chỉ vì đã ở lại lâu
+Dialogue: 0,0:35:53.14,0:35:53.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}hơn một bản nhạc.
+Dialogue: 0,0:35:53.83,0:35:56.26,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Tôi đâu muốn làm hại ai. Nhưng\NĐum chẳng cần một lời xin lỗi.
+Dialogue: 0,0:35:56.26,0:35:58.17,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ông muốn người đàn ông trước\Nmặt phải chịu trừng phạt.
+Dialogue: 0,0:35:58.17,0:36:01.47,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mình nghĩ Sờ Típ có thể nhận trách nhiệm\Ntìm cách sửa hậu quả mà chẳng cần nhận thay
+Dialogue: 0,0:36:01.47,0:36:03.03,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}tội của kẻ vừa xuống tay với bạn mình.
+Dialogue: 0,0:36:03.03,0:36:05.13,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Kế hoạch của Đum gần hoàn tất.\NTheo cách ông ví von,
+Dialogue: 0,0:36:05.13,0:36:07.93,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}các cuộc va chạm đã chuẩn bị đất,\Ncòn trái tim thế giới là hạt giống.
+Dialogue: 0,0:36:07.93,0:36:09.33,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hạt giống cần được tưới để nảy mầm.
+Dialogue: 0,0:36:09.33,0:36:12.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và thứ ông định dùng để đánh thức nó mới\Nlà lý do ông giữ gia đình đội trưởng lại
+Dialogue: 0,0:36:12.83,0:36:13.53,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đến tận bây giờ.
+Dialogue: 0,0:36:13.53,0:36:16.55,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Sờ Típ xin ông tha cho những người khác.\NĐum bỗng nhắc tới tuổi của cậu bé.
+Dialogue: 0,0:36:16.55,0:36:18.85,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Năm nay con trai anh tròn mười\Nhai. Cùng một ngày sinh nhật,
+Dialogue: 0,0:36:18.85,0:36:20.81,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ở căn nhà kia có món quà được giấu vụng về.
+Dialogue: 0,0:36:20.81,0:36:23.47,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Còn ở một căn nhà khác chỉ có một\Nngười cha ngồi đếm thời gian.
+Dialogue: 0,0:36:23.47,0:36:25.59,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Vích To kể bao đêm ngồi một\Nmình trong căn phòng trống,
+Dialogue: 0,0:36:25.59,0:36:28.59,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}viết những tấm thiệp chẳng bao giờ gửi\Nđược. Từ khi con rời khỏi cuộc đời ông,
+Dialogue: 0,0:36:28.59,0:36:29.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}mỗi giây trôi qua ông đều đếm.
+Dialogue: 0,0:36:29.83,0:36:33.37,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chi tiết ấy làm mình hiểu nỗi đau của ông\Nhơn tất cả những đoạn giải thích về các vũ
+Dialogue: 0,0:36:33.37,0:36:33.90,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}trụ cộng lại.
+Dialogue: 0,0:36:33.90,0:36:37.21,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giờ đến lượt ngươi. Đum định biến cuộc\Nsống tiếp theo của Sờ Típ thành một nhà tù
+Dialogue: 0,0:36:37.21,0:36:40.15,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}riêng. Hình phạt ông cho là tương xứng\Nchính là bắt một người cha sống tiếp,
+Dialogue: 0,0:36:40.15,0:36:43.47,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}chứng kiến thế giới vẫn vận hành như thường\Nsau khi điều quý giá nhất của mình đã
+Dialogue: 0,0:36:43.47,0:36:43.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}biến mất.
+Dialogue: 0,0:36:43.83,0:36:47.12,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nghi thức cần một tâm hồn thuần khiết để\Nxây nên thế giới mới. Và Đum đã chọn xong.
+Dialogue: 0,0:36:47.12,0:36:49.54,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Khi nghe ông nói người phải trả\Ngiá hôm nay chẳng phải Sờ Típ,
+Dialogue: 0,0:36:49.54,0:36:52.83,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}mình nghĩ đến thằng bé trách bố hôm nào\Ncũng hứa đi xem mình thi đấu rồi lại chẳng
+Dialogue: 0,0:36:52.83,0:36:53.00,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}đến.
+Dialogue: 0,0:36:53.00,0:36:55.31,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chính con trai anh sẽ trở thành\Nnguồn sáng của thế giới mới.
+Dialogue: 0,0:36:55.31,0:36:57.44,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đum nói về điều ấy như\Nthể đang ban một đặc ân.
+Dialogue: 0,0:36:57.44,0:36:59.03,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Còn người nghe chỉ biết đó là con mình.
+Dialogue: 0,0:36:59.03,0:37:02.05,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Bi kịch của người đàn ông ngồi viết thiệp\Ntrong căn phòng trống cuối cùng được chính
+Dialogue: 0,0:37:02.05,0:37:03.47,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ông lặp lại với một gia đình khác.
+Dialogue: 0,0:37:03.47,0:37:06.05,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hai thế giới tiến sát vào nhau.\NLần đầu phim cho xem cảnh này,
+Dialogue: 0,0:37:06.05,0:37:08.08,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ta còn ngồi đoán ai sẽ\Nbấm nút trước. Lần cuối,
+Dialogue: 0,0:37:08.08,0:37:10.11,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}chẳng ai còn đứng trước\Nmột cái nút để chọn nữa.
+Dialogue: 0,0:37:10.11,0:37:13.62,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Người đang quyết định số phận của mọi người\Nđã chuẩn bị cho phút giây này từ rất lâu
+Dialogue: 0,0:37:13.62,0:37:13.80,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}rồi.
+Dialogue: 0,0:37:13.80,0:37:15.18,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Luồng sáng xanh vọt thẳng lên bầu trời.
+Dialogue: 0,0:37:15.18,0:37:17.78,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đum đã biến sự va chạm thành điểm\Nkhởi đầu cho nghi thức của mình.
+Dialogue: 0,0:37:17.78,0:37:19.68,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cùng một khoảnh khắc,\Nở dưới kia là ngày tận thế,
+Dialogue: 0,0:37:19.68,0:37:22.79,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}còn trong mắt người đứng sau chiếc mặt nạ\Nlại là bình minh đầu tiên của một vương
+Dialogue: 0,0:37:22.79,0:37:22.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}quốc.
+Dialogue: 0,0:37:22.97,0:37:25.87,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thay vào đó, từng phần còn sót lại\Nđược ghép vào nhau. Một nơi chấm dứt,
+Dialogue: 0,0:37:25.87,0:37:29.32,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}một nơi khác bắt đầu ngay trên phần đất ấy.\NNhớ lại bộ sưu tập trong phòng của Đum,
+Dialogue: 0,0:37:29.32,0:37:31.32,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}ta mới thấy ý nghĩa thật\Nsự của những chiếc khoang.
+Dialogue: 0,0:37:31.32,0:37:33.50,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Ông đã chọn cư dân trước\Ncả khi tạo ra vương quốc.
+Dialogue: 0,0:37:33.50,0:37:35.12,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Thuở ban sơ, trời đất chỉ là hư vô.
+Dialogue: 0,0:37:35.12,0:37:38.01,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Phim bỗng chuyển sang giọng kể trang trọng\Nnhư đang đọc một truyền thuyết sáng thế.
+Dialogue: 0,0:37:38.01,0:37:40.36,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Chúng ta vừa tận mắt chứng kiến\Nnhững chuyện khủng khiếp xảy ra.
+Dialogue: 0,0:37:40.36,0:37:42.70,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Vậy mà hãy nghe người dân\Nở thế giới mới kể lại xem,
+Dialogue: 0,0:37:42.70,0:37:43.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}câu chuyện đã đổi khác hoàn toàn.
+Dialogue: 0,0:37:43.97,0:37:46.58,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cả căn phòng đồng thanh cảm tạ\Nngười đã ban sự sống và hy vọng.
+Dialogue: 0,0:37:46.58,0:37:48.85,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Điều ám ảnh nhất với mình là\Ntrông họ bình thản vô cùng.
+Dialogue: 0,0:37:48.85,0:37:51.46,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Cứ như chưa từng có một ngày nào\Nhọ đứng ở hai bên chiến tuyến,
+Dialogue: 0,0:37:51.46,0:37:53.90,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}cố giành giật từng giây để thoát\Nkhỏi chính người đang được ngợi ca.
+Dialogue: 0,0:37:53.90,0:37:55.95,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và nhìn xem ai đang đứng\Ntrong hàng ngũ ấy. Rít,
+Dialogue: 0,0:37:55.95,0:37:57.63,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}người hiểu rõ từng sai số trong kế hoạch,
+Dialogue: 0,0:37:57.63,0:38:00.05,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}từng tin chỉ cần nói chuyện là\Ncó thể thuyết phục bạn mình.
+Dialogue: 0,0:38:00.05,0:38:01.73,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Giờ đây anh cũng khoác lên bộ đồ trắng,
+Dialogue: 0,0:38:01.73,0:38:03.97,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}nhắc đến ngày họ được đánh\Nthức và tìm thấy đường đi.
+Dialogue: 0,0:38:03.97,0:38:07.44,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Đốc tờ Đum đã cứu chúng ta. Chỉ một câu ấy\Nđủ khép lại cả màn tranh luận đầu phim.
+Dialogue: 0,0:38:07.44,0:38:10.75,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Người có quyền kể lại sự kiện đã biến kẻ\Nlàm các thế giới sụp đổ thành ân nhân.
+Dialogue: 0,0:38:10.75,0:38:13.70,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nhưng nét mặt thoáng thay đổi kia khiến\Nmình vẫn muốn giữ lại một chút nghi ngờ.
+Dialogue: 0,0:38:13.70,0:38:16.77,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Liệu họ thật sự quên hết, hay có người\Nđang nhớ ra nhưng chưa dám lên tiếng?
+Dialogue: 0,0:38:16.77,0:38:19.11,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Phim chưa cho ta câu trả lời\Nchắc chắn. Chỉ thấy trên cao,
+Dialogue: 0,0:38:19.11,0:38:22.54,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}người từng chọc bạn vì cái ngai cứ mỗi năm\Nlại cao thêm giờ phải ngước nhìn ông ngồi
+Dialogue: 0,0:38:22.54,0:38:23.80,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}trên chiếc ngai lớn nhất đời mình.
+Dialogue: 0,0:38:23.80,0:38:26.96,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mình chấm phim tám trên mười. Phần giữa có\Nquá nhiều nhóm thay phiên giải thích cùng
+Dialogue: 0,0:38:26.96,0:38:29.57,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}một kế hoạch, vài trận đánh cắt\Nnhanh đến khó theo kịp. Bù lại,
+Dialogue: 0,0:38:29.57,0:38:32.74,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}một công thức làm bánh và những tấm thiệp\Nchưa gửi khiến mình nhớ mãi những con
+Dialogue: 0,0:38:32.74,0:38:33.67,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}người phía sau cuộc chiến.
+Dialogue: 0,0:38:33.67,0:38:36.84,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Nếu được trở về sau điệu nhảy, liệu Sờ\NTíp có nên bước ra khỏi căn nhà ấy?
+Dialogue: 0,0:38:36.84,0:38:38.25,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Mình nghĩ anh có quyền chọn hạnh phúc.
+Dialogue: 0,0:38:38.25,0:38:40.36,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Điều anh nợ người khác là\Nsửa sai khi biết hậu quả.
+Dialogue: 0,0:38:40.36,0:38:43.54,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Còn người biến nỗi đau thành hình phạt cho\Nmột đứa trẻ vẫn phải chịu trách nhiệm về
+Dialogue: 0,0:38:43.54,0:38:44.07,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}lựa chọn đó.
+Dialogue: 0,0:38:44.07,0:38:47.00,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Có một điều mình muốn nghe ý kiến\Ncủa bạn. Nếu đứng ở vị trí Lô Gan,
+Dialogue: 0,0:38:47.00,0:38:50.11,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}bạn sẽ cho Người Nhện bao nhiêu giây để\Nchứng minh lá chắn có tác dụng? Nhớ nhé,
+Dialogue: 0,0:38:50.11,0:38:53.22,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}từng giây bạn cho cậu ấy cũng là từng giây\Ncuối cùng của những người đang chờ bạn
+Dialogue: 0,0:38:53.22,0:38:53.57,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}trở về.
+Dialogue: 0,0:38:53.57,0:38:56.86,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Và khoan tắt máy, cuối bản phim còn tặng\Nchúng ta cảnh một kỵ sĩ cưỡi khủng long.
+Dialogue: 0,0:38:56.86,0:38:59.24,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Theo bạn, ai sẽ là người đầu\Ntiên nhớ ra thế giới cũ?
+Dialogue: 0,0:38:59.24,0:39:00.70,Main,,0,0,0,,{\pos(640,603)\fs44\fnSegoe UI\b1\bord1\shad1\fad(65,0)}Hẹn gặp lại bạn ở Trạm Cày Đêm.
