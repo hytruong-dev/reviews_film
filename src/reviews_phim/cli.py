@@ -18,6 +18,7 @@ from reviews_phim.stages.s1_analyze import analyze_movie
 from reviews_phim.stages.s2_script import validate_and_export_script, write_review_script
 from reviews_phim.stages.s3_voice_sync import generate_tts_for_script, sync_voice
 from reviews_phim.stages.s4_edit import render_review_video
+from reviews_phim.stages.s4b_brand import BrandConfig, brand_video
 from reviews_phim.stages.s5_qa import run_qa
 from reviews_phim.stages.s6_learn import (
     LessonStore,
@@ -247,6 +248,51 @@ def render(
     console.print(
         f"[green]Stage 4 complete[/green] | clips={len(plan.clips)} | output={plan.output_path}"
     )
+
+
+@app.command()
+def brand(
+    source: str = typer.Argument(..., help="Run ID (uses final_review.mp4) or direct path to an input .mp4 file."),
+    top_title: str = typer.Option(..., "--top-title", help="Bold Vietnamese headline shown on the top gold bar."),
+    bottom_title: str = typer.Option(..., "--bottom-title", help="Movie title & episodes shown on the bottom gold bar."),
+    output: Optional[Path] = typer.Option(None, "--output", "-o", help="Output .mp4 path (defaults next to input)."),
+    logo: Optional[Path] = typer.Option(None, "--logo", help="Custom square channel logo PNG (defaults to Trạm Cày Đêm logo)."),
+    bar_height: int = typer.Option(72, "--bar-height", help="Height of top & bottom branded bars in px (72 = Video 1 proven default)."),
+    hflip: bool = typer.Option(True, "--hflip/--no-hflip", help="Mirror video horizontally (proven on Video 1)."),
+    tint: str = typer.Option("warm", "--tint", help="Color grade preset: warm (Video 1 proven), teal-amber, or none."),
+    noise: int = typer.Option(6, "--noise", help="Subtle film grain strength (0 disables)."),
+    crop_h: float = typer.Option(0.765, "--crop-h", help="Vertical crop ratio from top (0.765 cleanly strips bottom hardcoded Vietsub)."),
+    preview: bool = typer.Option(False, "--preview", help="Generate a fast 4-frame 1920x1080 preview JPEG without full render."),
+) -> None:
+    """Stage 4b: Wrap video in Trạm Cày Đêm branded frame (gold title bars, logos, color grade, hflip, film grain)."""
+    settings = AppSettings()
+    src_path = Path(source)
+    if src_path.exists() and src_path.is_file():
+        in_video = src_path
+    else:
+        run_dir = _resolve_run_dir(source, settings)
+        in_video = run_dir / "final_review.mp4"
+    out_video = output or in_video.with_name(f"{in_video.stem}_branded.mp4")
+
+    cfg = BrandConfig(
+        top_title=top_title,
+        bottom_title=bottom_title,
+        logo_path=logo,
+        bar_height=bar_height,
+        hflip=hflip,
+        color_tint=tint,
+        noise_strength=noise,
+        crop_h_ratio=crop_h,
+    )
+    res = brand_video(
+        input_video=in_video,
+        output_video=out_video,
+        cfg=cfg,
+        preview_only=preview,
+        settings=settings,
+    )
+    mode = "Preview" if preview else "Branded video"
+    console.print(f"[green]{mode} complete[/green] | output={res}")
 
 
 @app.command()

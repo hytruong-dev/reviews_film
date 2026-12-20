@@ -67,6 +67,13 @@ Before drafting, choose the title and thumbnail promise, outline the first 30 se
    uv run reviews-phim render <run_id> --no-subtitles
    ```
    (Pass `--subtitles` only if the user explicitly requests burned-in subtitles, and `--bgm "<bgm_path>"` if background music is provided.)
+4. **(Stage 4b — Trạm Cày Đêm Branded Anti-Content-ID Packaging, proven 100% clean on YouTube Video 1):** Wrap the rendered video in the channel's branded gold title bars (`72px` top/bottom), circular channel logos (top-left & bottom-right), bottom-left watermark, `hflip`, clean subtitle-free crop (`0.765`), warm cinematic color grade, and light film grain (`-c:a copy` preserves exact A/V sync):
+   ```powershell
+   # Fast 4-frame visual check first:
+   uv run reviews-phim brand <run_id_or_mp4> --top-title "<Tiêu đề trên>" --bottom-title "<Review Phim: Tên Phim>" --preview
+   # Full render:
+   uv run reviews-phim brand <run_id_or_mp4> --top-title "<Tiêu đề trên>" --bottom-title "<Review Phim: Tên Phim>"
+   ```
 
 ## Stage 5 — Technical, Copyright & Visual QA Gate
 Separately review the actual opening, Shorts, thumbnail and handoff using [the editorial checks](references/noi-dung.md). Report editorial findings independently of technical QA. Do not infer audience performance from a QA score.
