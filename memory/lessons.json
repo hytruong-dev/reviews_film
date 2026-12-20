@@ -12,7 +12,7 @@
       "commentary"
     ],
     "source_run_id": "seed",
-    "times_applied": 105
+    "times_applied": 108
   },
   {
     "lesson_id": "seed-002",
@@ -42,7 +42,7 @@
       "editing"
     ],
     "source_run_id": "seed",
-    "times_applied": 105
+    "times_applied": 108
   },
   {
     "lesson_id": "seed-004",
@@ -57,7 +57,7 @@
       "script"
     ],
     "source_run_id": "seed",
-    "times_applied": 105
+    "times_applied": 108
   },
   {
     "lesson_id": "seed-005",
@@ -87,7 +87,7 @@
       "qa-auto"
     ],
     "source_run_id": "y_sep_la_y_troi_ep03",
-    "times_applied": 103
+    "times_applied": 106
   },
   {
     "lesson_id": "les-8a75431a",
@@ -141,7 +141,7 @@
     "rule_to_follow": "Bắt buộc cắt sub-clip tăng dần đơn điệu theo thứ tự thời gian và khóa đồng bộ thời lượng hình–tiếng theo từng phân đoạn (sai số tích lũy <= 1 khung hình).",
     "tags": [],
     "source_run_id": "manual",
-    "times_applied": 103
+    "times_applied": 106
   },
   {
     "lesson_id": "les-960620bb",
@@ -156,7 +156,7 @@
       "qa-auto"
     ],
     "source_run_id": "y_sep_la_y_troi_ep03_full",
-    "times_applied": 102
+    "times_applied": 105
   },
   {
     "lesson_id": "les-77e08167",
@@ -171,7 +171,7 @@
       "qa-auto"
     ],
     "source_run_id": "y_sep_la_y_troi_ep03_full",
-    "times_applied": 100
+    "times_applied": 103
   },
   {
     "lesson_id": "les-588b64ca",
@@ -212,7 +212,7 @@
     "rule_to_follow": "Luôn phân bổ sub-clip tuyến tính và theo dõi các khoảng source_start_sec..source_end_sec đã dùng trên toàn video để không bao giờ cắt trùng hoặc tua lùi lặp cảnh.",
     "tags": [],
     "source_run_id": "manual",
-    "times_applied": 97
+    "times_applied": 100
   },
   {
     "lesson_id": "les-a28aa746",
@@ -227,7 +227,7 @@
       "qa-auto"
     ],
     "source_run_id": "y_sep_la_y_troi_ep03_full",
-    "times_applied": 96
+    "times_applied": 99
   },
   {
     "lesson_id": "les-3bd00d19",
@@ -275,7 +275,7 @@
     "rule_to_follow": "Mặc định dùng giọng nữ VieNeu-TTS ('Ngọc Huyền') chế độ fast-review (tempo 1.15, cắt khoảng lặng, nén -14.7 LUFS ~335-345 WPM); không bao giờ clone giọng từ video bên thứ ba.",
     "tags": [],
     "source_run_id": "manual",
-    "times_applied": 96
+    "times_applied": 99
   },
   {
     "lesson_id": "les-45025cea",
@@ -301,7 +301,7 @@
     "rule_to_follow": "Bắt buộc khóa visual_cues theo từng cụm câu cho các đoạn nhiều nhịp và chạy đủ per_segment_av_sync, visual_beat_alignment, audio_continuity cùng bộ qa_audit_sheets toàn bộ phân đoạn.",
     "tags": [],
     "source_run_id": "manual",
-    "times_applied": 95
+    "times_applied": 98
   },
   {
     "lesson_id": "les-50bba5b6",
@@ -316,7 +316,7 @@
       "qa-auto"
     ],
     "source_run_id": "tantara_ep01",
-    "times_applied": 48
+    "times_applied": 51
   },
   {
     "lesson_id": "les-c29f9e16",
