@@ -102,7 +102,12 @@ Whenever QA fails or the user gives new feedback:
    uv run reviews-phim optimize-prompts
    ```
 
-## Stage 7 — YouTube Studio Upload & Mandatory Post-Upload Copyright Check
-Whenever uploading a finished review video to YouTube (`Trạm Cày Đêm`):
-1. Upload via Playwright MCP as **Unlisted (`Không công khai`)** first, attach the custom thumbnail + SEO Title/Description/Timestamps/Tags.
-2. Wait for YouTube Studio's server-side **Checks (`Đang kiểm tra...`)** to complete and explicitly verify the `Thông báo` (Restrictions) column shows **`—` (Không phát hiện vấn đề nào)** before switching to **Public (`Công khai`)** — report the exact copyright check result to the user.
+## Stage 7 — YouTube Studio Upload, SEO & Post-Upload Checks
+Whenever uploading, auditing, or optimizing videos on YouTube (`Trạm Cày Đêm`), follow [references/youtube.md](references/youtube.md):
+1. Upload via Playwright MCP (or browser subagent over Chrome DevTools when `chrome://inspect/#remote-debugging` is enabled) as **Unlisted (`Không công khai`)** first, attach the custom thumbnail (safe bottom-right zone `x > 960, y > 580` on `1280×720` kept empty for duration badge + top-left red `REVIEW PHIM • ...` badge), SEO Title (Vietnamese + alt/English title + scope + cast/hook), Description (keyword-rich first 2 paragraphs with common alt phrasings + chapters + credits + clean hashtags), `10–17` movie-specific Tags (zero stray anime/manga default tags), Public **Playlist**, and **End Screen** (related long video + Subscribe in final 20s).
+2. Audit **Channel Keywords** and **Upload Defaults** periodically so off-topic tags never bleed into Suggested videos. When removing chip tags in Studio's Polymer UI, delete sequentially with short pauses and reload to confirm persistence (`Đã lưu thay đổi` / `Đã lưu chế độ cài đặt`).
+3. Wait for YouTube Studio's server-side **Checks (`Đang kiểm tra...`)** to complete and inspect the `Thông báo` (Restrictions) column before switching to **Public (`Công khai`)**:
+   - Report **`—` (Không phát hiện vấn đề nào)** clearly as clean.
+   - Distinguish **`Video đã bị chặn`** (must re-edit/replace) from monetization-only **`Có thể bị hạn chế thu nhập`** where Studio states `Không ảnh hưởng đến phạm vi tiếp cận của video`. Also check Dashboard *Thông báo quan trọng* for old/duplicate blocked uploads without deleting them unless approved.
+4. For Shorts, confirm both **`Video có liên quan`** points to the target long video AND the `https://youtu.be/<long_id>` link sits right under the hook in the Short description.
+5. Never alter existing visibility/schedule dates, **`Sử dụng AI`** (altered content), or thumbnails without explicit user approval. When diagnosing low views, inspect age, 60m velocity, Suggested-video bleed, public search rank, CTR/thumbnail clipping, `SD/HD` status, and Playlist/End Screen wiring before blaming claims.

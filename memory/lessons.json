@@ -606,5 +606,27 @@
     "tags": [],
     "source_run_id": "manual",
     "times_applied": 0
+  },
+  {
+    "lesson_id": "les-9341d072",
+    "created_at": "2026-12-22T02:53:59Z",
+    "stage": "youtube",
+    "severity": "error",
+    "mistake": "Cài đặt từ khóa kênh và thẻ mặc định tải lên còn sót các từ khóa anime/manga lạc đề (review anime, review truyện, anime hay, review manga) khiến video phim Hàn bị đề xuất sai tệp khán giả (như Thám Tử Lừng Danh Conan) và thiếu tên tiếng Anh/diễn viên/Playlist/End Screen.",
+    "rule_to_follow": "Kiểm tra và giữ sạch từ khóa kênh, thẻ mặc định tải lên và thẻ từng video (xóa hết tag anime/manga lạc đề); mỗi bản dài bắt buộc có tên tiếng Anh/biến thể + diễn viên ở tiêu đề/mô tả đầu, 10–17 thẻ đúng phim, Playlist công khai, End Screen 20s cuối, và Short đi kèm gắn cả Video có liên quan lẫn link https://youtu.be/<id> trong mô tả.",
+    "tags": [],
+    "source_run_id": "manual",
+    "times_applied": 0
+  },
+  {
+    "lesson_id": "les-8a2d96fd",
+    "created_at": "2026-12-22T02:54:01Z",
+    "stage": "youtube",
+    "severity": "warning",
+    "mistake": "Thumbnail để chữ tràn xuống góc phải dưới bị nhãn thời lượng YouTube (40:13, 2:03:27, 44:34) che mất chữ và video trọn bộ thiếu nhãn đỏ đồng bộ góc trên trái; đồng thời dễ nhầm lẫn cảnh báo hạn chế thu nhập với chặn hiển thị.",
+    "rule_to_follow": "Chừa trống hoàn toàn vùng góc phải dưới (x > 960, y > 580 trên khung 1280x720) và giữ nhãn đỏ REVIEW PHIM • ... góc trên trái; khi đánh giá bản quyền phải đọc rõ dòng phạm vi tiếp cận trong Studio (tách biệt 'Video đã bị chặn' với 'Có thể bị hạn chế thu nhập' không chặn reach) và luôn kiểm tra tuổi đăng, đề xuất, tìm kiếm, CTR, SD/HD trước khi kết luận.",
+    "tags": [],
+    "source_run_id": "manual",
+    "times_applied": 0
   }
 ]

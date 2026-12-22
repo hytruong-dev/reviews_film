@@ -32,7 +32,7 @@ Chọn tối đa năm xung đột có thật, ví dụ quyết định bất ng�
 ## Tiêu đề, ảnh bìa và kiểm tra trước khi giao
 
 - Soạn 2–3 phương án khi làm trọn gói. Giữ tên phim tiếng Việt, tên gốc nếu hữu ích cho tìm kiếm và đúng phạm vi tập. Đưa ra một lý do cụ thể để xem, tránh phóng đại.
-- Theo mẫu B đã chọn, giữ nhãn đỏ “REVIEW PHIM • TẬP …”, tên phim dễ đọc, nhận diện Trạm Cày Đêm và một câu thu hút ngắn. Với phim lẻ bỏ số tập. Dùng ảnh thật của đúng phim, ưu tiên biểu cảm, tương phản chữ trắng và vàng, chừa góc dưới phải cho thời lượng. Không sao chép nhân vật hoặc câu chữ của phim trước.
+- Theo mẫu B đã chọn, giữ nhãn đỏ “REVIEW PHIM • TẬP …”, tên phim dễ đọc, nhận diện Trạm Cày Đêm và một câu thu hút ngắn. Với phim lẻ bỏ số tập; với bản trọn bộ ghi rõ `FULL ... TẬP`. Dùng ảnh thật của đúng phim, ưu tiên biểu cảm, tương phản chữ trắng và vàng, **chừa trống hoàn toàn góc phải dưới (`x > 960, y > 580` trên khung `1280×720`)** để nhãn thời lượng YouTube (`40:13`, `2:03:27`, `44:34`) không che mất chữ. Không sao chép nhân vật hoặc câu chữ của phim trước.
 - Xem ảnh 1280×720 ở 320×180. Nếu khó đọc, rút câu phụ trước khi thu nhỏ tên phim. Kiểm tra tệp thực tế được trỏ tới trong metadata.
 - Xem trọn Short trên màn hình nhỏ cả khi bật và tắt tiếng. Xem ngay 60 giây đầu bản dài sau Short. Ghi chi tiết mới đầu tiên và thời điểm xuất hiện. Nếu phải xem lại toàn bộ tình huống cũ, sửa đoạn mở.
 - Đo đoạn 001 bằng âm thanh đã xuất. Nếu vượt 14 giây, rút lời, đồng bộ và kiểm tra lại. Nêu rõ phần nào chưa xem hoặc chưa thể đo.
